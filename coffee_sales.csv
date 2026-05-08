@@ -1,0 +1,1201 @@
+receipt_id,branch_location,beverage_name,milk_preference,cup_size,payment_method,order_type,total_price,quantity,preparation_time_minutes,order_timestamp,pickup_timestamp
+ORD 95613,Makati,Cappuccino,None,Medium,GCash,Take Out,213.37,3,2.1,2025-06-23 11:28:00,2025-06-23 11:30:06
+ORD 83721,Quezon City,Cappuccino,Whole Milk,Medium,Cash,Dine In,340.77,1,2.2,2025-03-08 18:21:00,2025-03-08 18:23:12
+ORD 58054,Manila,Espresso,Soy Milk,Medium,Maya,Dine In,177.33,2,12.5,2025-05-12 13:53:00,2025-05-12 14:05:30
+ORD 91757,Taguig,Americano,Whole Milk,Small,QRPh,Take Out,274.29,1,5.1,2025-03-03 18:00:00,2025-03-03 18:05:06
+ORD 15637,Makati,Americano,Almond Milk,Small,Maya,Dine In,144.18,3,2.2,2025-05-29 10:50:00,2025-05-29 10:52:12
+ORD 90108,Quezon City,Cold Brew,Almond Milk,Large,Credit Card,Dine In,226.73,1,5.8,2025-04-14 19:34:00,2025-04-14 19:39:48
+ORD 85670,Manila,Cappuccino,Oat Milk,Large,Debit Card,Dine In,290.18,1,7.5,2025-01-08 11:28:00,2025-01-08 11:35:30
+ORD 55204,Pasig,Espresso,Almond Milk,Large,QRPh,Delivery,261.72,1,8.3,2025-04-16 20:59:00,2025-04-16 21:07:18
+ORD 60225,Taguig,Latte,Whole Milk,Medium,Cash,Dine In,120.58,1,13.1,2025-05-19 09:38:00,2025-05-19 09:51:06
+ORD 82314,Pasig,Latte,Soy Milk,Large,Cash,Dine In,335.03,1,11.3,2025-04-07 11:49:00,2025-04-07 12:00:18
+ORD 26308,Taguig,Americano,Soy Milk,Medium,GCash,Take Out,327.96,1,5.3,2025-02-03 08:17:00,2025-02-03 08:22:18
+ORD 81945,Quezon City,Matcha,None,Medium,QRPh,Take Out,268.37,2,14.3,2025-01-08 17:06:00,2025-01-08 17:20:18
+ORD 67553,Taguig,Matcha,Oat Milk,Small,Debit Card,Dine In,247.99,2,4.9,2025-02-06 11:02:00,2025-02-06 11:06:54
+ORD 64351,Quezon City,Cold Brew,None,Small,GCash,Take Out,230.5,1,14.3,2025-06-16 17:55:00,2025-06-16 18:09:18
+ORD 73127,Makati,Americano,None,Small,GCash,Dine In,337.56,1,3.4,2025-01-30 14:54:00,2025-01-30 14:57:24
+ORD 62657,Pasig,Cappuccino,Whole Milk,Medium,Debit Card,Take Out,192.16,1,9.5,2025-01-16 19:21:00,2025-01-16 19:30:30
+ORD 76416,Makati,Americano,Oat Milk,Medium,Cash,Dine In,124.46,2,14.3,2025-05-11 18:09:00,2025-05-11 18:23:18
+ORD 95808,Quezon City,Latte,None,Medium,Cash,Take Out,315.52,1,4.4,2025-02-13 16:10:00,2025-02-13 16:14:24
+ORD 29970,Pasig,Matcha,Whole Milk,Large,GCash,Take Out,153.09,2,5.0,2025-05-25 12:08:00,2025-05-25 12:13:00
+ORD 94815,Manila,Cold Brew,Almond Milk,Large,GCash,Dine In,209.98,1,10.6,2025-02-15 11:12:00,2025-02-15 11:22:36
+ORD 74536,Makati,Espresso,Almond Milk,Small,Credit Card,Dine In,183.72,2,6.6,2025-01-20 09:32:00,2025-01-20 09:38:36
+ORD 40123,Manila,Americano,None,Small,Credit Card,Take Out,277.87,1,11.5,2025-04-27 19:20:00,2025-04-27 19:31:30
+ORD 53288,Pasig,Matcha,Oat Milk,Medium,QRPh,Take Out,141.68,2,3.1,2025-01-04 08:04:00,2025-01-04 08:07:06
+ORD 27761,Pasig,Matcha,Almond Milk,Small,QRPh,Delivery,140.43,1,13.1,2025-04-06 08:03:00,2025-04-06 08:16:06
+ORD 65636,Manila,Cappuccino,Almond Milk,Small,Credit Card,Dine In,210.84,4,8.5,2025-01-16 15:27:00,2025-01-16 15:35:30
+ORD 97899,Quezon City,Matcha,None,Medium,Credit Card,Take Out,226.52,1,9.1,2025-01-11 17:30:00,2025-01-11 17:39:06
+ORD 17824,Taguig,Latte,None,Small,GCash,Dine In,185.18,2,8.8,2025-02-05 18:55:00,2025-02-05 19:03:48
+ORD 70236,Makati,Latte,Whole Milk,Medium,Cash,Dine In,230.8,1,6.7,2025-03-01 16:57:00,2025-03-01 17:03:42
+ORD 84633,Pasig,Espresso,Almond Milk,Medium,Maya,Dine In,195.19,1,6.6,2025-01-19 11:57:00,2025-01-19 12:03:36
+ORD 77925,Quezon City,Americano,Almond Milk,Large,Credit Card,Take Out,333.31,1,6.0,2025-01-07 18:13:00,2025-01-07 18:19:00
+ORD 67178,Manila,Mocha,Soy Milk,Medium,Maya,Dine In,278.8,1,6.2,2025-01-07 13:06:00,2025-01-07 13:12:12
+ORD 83311,Pasig,Latte,Whole Milk,Small,Credit Card,Take Out,123.09,1,9.4,2025-05-05 07:14:00,2025-05-05 07:23:24
+ORD 79030,Pasig,Espresso,Almond Milk,Small,Credit Card,Take Out,342.38,1,6.0,2025-04-08 13:59:00,2025-04-08 14:05:00
+ORD 51540,Taguig,Cold Brew,Soy Milk,Medium,Maya,Dine In,341.97,1,2.2,2025-01-07 20:55:00,2025-01-07 20:57:12
+ORD 80350,Pasig,Mocha,Whole Milk,Small,QRPh,Take Out,125.13,2,12.2,2025-02-10 16:25:00,2025-02-10 16:37:12
+ORD 41998,Manila,Cold Brew,Almond Milk,Small,GCash,Dine In,321.81,1,12.8,2025-03-14 15:56:00,2025-03-14 16:08:48
+ORD 79999,Quezon City,Espresso,Whole Milk,Small,Cash,Take Out,211.27,2,11.8,2025-02-24 09:16:00,2025-02-24 09:27:48
+ORD 18050,Pasig,Matcha,Whole Milk,Large,Debit Card,Take Out,293.92,1,12.7,2025-03-30 09:19:00,2025-03-30 09:31:42
+ORD 31242,Makati,Latte,Soy Milk,Small,GCash,Dine In,311.77,1,14.6,2025-03-27 13:10:00,2025-03-27 13:24:36
+ORD 50716,Pasig,Cappuccino,Whole Milk,Large,Debit Card,Take Out,149.46,1,13.4,2025-01-29 07:34:00,2025-01-29 07:47:24
+ORD 49293,Pasig,Latte,Whole Milk,Large,GCash,Take Out,234.19,1,11.6,2025-01-21 16:17:00,2025-01-21 16:28:36
+ORD 35144,Pasig,Espresso,Oat Milk,Small,Credit Card,Take Out,146.8,1,4.4,2025-03-05 12:40:00,2025-03-05 12:44:24
+ORD 25653,Pasig,Espresso,Whole Milk,Small,Maya,Take Out,247.17,1,11.4,2025-06-17 14:59:00,2025-06-17 15:10:24
+ORD 61931,Makati,Latte,Almond Milk,Large,Credit Card,Take Out,137.34,2,2.2,2025-06-08 19:23:00,2025-06-08 19:25:12
+ORD 75053,Manila,Mocha,Almond Milk,Small,Maya,Take Out,246.07,1,5.8,2025-06-18 11:42:00,2025-06-18 11:47:48
+ORD 70341,Manila,Espresso,Whole Milk,Large,GCash,Dine In,178.69,1,12.6,2025-05-21 18:25:00,2025-05-21 18:37:36
+ORD 57215,Pasig,Matcha,Whole Milk,Large,Maya,Take Out,143.81,1,14.1,2025-01-30 08:44:00,2025-01-30 08:58:06
+ORD 82500,Pasig,Cold Brew,Oat Milk,Medium,Maya,Dine In,171.62,1,7.1,2025-04-03 10:44:00,2025-04-03 10:51:06
+ORD 41846,Taguig,Latte,None,Medium,Maya,Delivery,344.66,1,12.8,2025-04-19 18:46:00,2025-04-19 18:58:48
+ORD 74115,Taguig,Latte,Oat Milk,Medium,Maya,Take Out,170.17,1,13.1,2025-03-12 13:54:00,2025-03-12 14:07:06
+ORD 82446,Pasig,Matcha,Whole Milk,Large,Maya,Delivery,184.78,1,6.2,2025-04-18 16:08:00,2025-04-18 16:14:12
+ORD 88362,Manila,Latte,Oat Milk,Medium,GCash,Delivery,234.2,1,4.0,2025-01-27 12:43:00,2025-01-27 12:47:00
+ORD 45300,Taguig,Cappuccino,Whole Milk,Small,Maya,Dine In,281.42,1,11.4,2025-03-19 09:00:00,2025-03-19 09:11:24
+ORD 11514,Quezon City,Cold Brew,None,Large,Maya,Take Out,337.5,1,12.1,2025-05-12 12:26:00,2025-05-12 12:38:06
+ORD 75801,Manila,Cappuccino,Almond Milk,Small,Maya,Dine In,303.67,1,10.7,2025-06-22 08:54:00,2025-06-22 09:04:42
+ORD 85581,Taguig,Espresso,Whole Milk,Large,Debit Card,Dine In,224.18,1,7.2,2025-01-30 18:12:00,2025-01-30 18:19:12
+ORD 90114,Taguig,Espresso,None,Small,Cash,Dine In,226.83,1,2.1,2025-03-10 13:32:00,2025-03-10 13:34:06
+ORD 33975,Manila,Cold Brew,Almond Milk,Large,Credit Card,Dine In,322.34,1,11.4,2025-02-07 20:53:00,2025-02-07 21:04:24
+ORD 98567,Taguig,Mocha,Whole Milk,Large,Cash,Dine In,221.86,1,9.1,2025-01-17 09:10:00,2025-01-17 09:19:06
+ORD 35272,Taguig,Espresso,Whole Milk,Large,GCash,Take Out,291.77,1,11.4,2025-04-05 11:31:00,2025-04-05 11:42:24
+ORD 85518,Makati,Cappuccino,Oat Milk,Small,Credit Card,Dine In,347.06,1,10.5,2025-04-19 13:36:00,2025-04-19 13:46:30
+ORD 47496,Quezon City,Latte,Soy Milk,Large,Cash,Take Out,120.58,1,3.2,2025-01-02 14:59:00,2025-01-02 15:02:12
+ORD 87980,Quezon City,Espresso,Oat Milk,Medium,Credit Card,Take Out,286.72,1,5.7,2025-06-29 12:36:00,2025-06-29 12:41:42
+ORD 75494,Makati,Latte,Almond Milk,Small,GCash,Take Out,138.06,1,3.9,2025-01-26 14:03:00,2025-01-26 14:06:54
+ORD 41716,Makati,Mocha,Whole Milk,Medium,GCash,Dine In,178.89,1,9.8,2025-03-04 14:19:00,2025-03-04 14:28:48
+ORD 32199,Taguig,Mocha,None,Medium,GCash,Dine In,268.96,1,13.6,2025-04-01 13:39:00,2025-04-01 13:52:36
+ORD 21008,Quezon City,Cappuccino,Oat Milk,Large,Cash,Take Out,178.07,1,12.4,2025-04-06 12:14:00,2025-04-06 12:26:24
+ORD 25207,Pasig,Cold Brew,Oat Milk,Large,Credit Card,Dine In,164.05,1,9.4,2025-06-05 15:07:00,2025-06-05 15:16:24
+ORD 67416,Makati,Cappuccino,Almond Milk,Large,GCash,Delivery,174.47,2,4.0,2025-05-28 12:32:00,2025-05-28 12:36:00
+ORD 47478,Pasig,Latte,Soy Milk,Small,Cash,Dine In,140.53,1,2.9,2025-05-17 14:52:00,2025-05-17 14:54:54
+ORD 51177,Pasig,Americano,Almond Milk,Medium,Debit Card,Take Out,255.05,1,9.6,2025-02-10 08:31:00,2025-02-10 08:40:36
+ORD 75208,Makati,Espresso,Whole Milk,Large,Debit Card,Dine In,309.44,1,8.0,2025-04-26 07:09:00,2025-04-26 07:17:00
+ORD 67468,Pasig,Latte,Almond Milk,Large,Credit Card,Delivery,308.51,1,10.8,2025-01-09 08:26:00,2025-01-09 08:36:48
+ORD 38577,Manila,Cappuccino,Almond Milk,Large,Maya,Dine In,148.97,1,5.4,2025-05-20 08:37:00,2025-05-20 08:42:24
+ORD 89772,Manila,Mocha,Whole Milk,Large,Maya,Take Out,203.04,2,8.0,2025-06-16 18:00:00,2025-06-16 18:08:00
+ORD 79038,Makati,Cappuccino,Oat Milk,Large,Credit Card,Take Out,210.19,1,13.6,2025-05-11 16:30:00,2025-05-11 16:43:36
+ORD 73156,Quezon City,Matcha,Oat Milk,Large,Credit Card,Dine In,212.04,2,12.6,2025-03-19 20:55:00,2025-03-19 21:07:36
+ORD 14077,Pasig,Mocha,Oat Milk,Large,Credit Card,Dine In,290.74,1,2.9,2025-05-11 13:57:00,2025-05-11 13:59:54
+ORD 53771,Quezon City,Cold Brew,Whole Milk,Medium,Cash,Take Out,190.78,1,5.8,2025-02-26 14:50:00,2025-02-26 14:55:48
+ORD 73616,Quezon City,Cold Brew,Soy Milk,Large,GCash,Dine In,229.95,1,11.6,2025-05-10 20:03:00,2025-05-10 20:14:36
+ORD 78515,Manila,Mocha,Soy Milk,Small,Credit Card,Dine In,237.9,1,10.2,2025-02-12 18:13:00,2025-02-12 18:23:12
+ORD 10453,Pasig,Cold Brew,None,Small,QRPh,Delivery,269.08,2,11.7,2025-04-19 15:31:00,2025-04-19 15:42:42
+ORD 56403,Quezon City,Americano,Almond Milk,Small,QRPh,Dine In,319.88,2,2.4,2025-06-24 09:12:00,2025-06-24 09:14:24
+ORD 99581,Pasig,Cold Brew,Soy Milk,Large,QRPh,Dine In,247.66,1,13.6,2025-02-15 20:30:00,2025-02-15 20:43:36
+ORD 48545,Pasig,Espresso,Almond Milk,Large,Maya,Dine In,225.28,1,5.2,2025-03-31 18:19:00,2025-03-31 18:24:12
+ORD 42675,Quezon City,Mocha,Oat Milk,Small,QRPh,Take Out,138.99,1,11.2,2025-02-23 15:44:00,2025-02-23 15:55:12
+ORD 55242,Manila,Cappuccino,Oat Milk,Large,Maya,Dine In,292.31,4,3.4,2025-04-03 08:52:00,2025-04-03 08:55:24
+ORD 33757,Quezon City,Americano,Almond Milk,Small,QRPh,Delivery,176.92,1,2.1,2025-02-10 16:27:00,2025-02-10 16:29:06
+ORD 59215,Pasig,Espresso,Whole Milk,Large,Credit Card,Delivery,138.25,2,13.9,2025-01-29 14:34:00,2025-01-29 14:47:54
+ORD 53706,Makati,Cold Brew,Whole Milk,Small,Maya,Dine In,255.91,1,6.4,2025-06-17 12:06:00,2025-06-17 12:12:24
+ORD 11443,Manila,Matcha,Oat Milk,Medium,Cash,Take Out,197.85,1,3.6,2025-03-22 10:36:00,2025-03-22 10:39:36
+ORD 14827,Quezon City,Espresso,Almond Milk,Small,QRPh,Take Out,222.49,3,6.5,2025-03-23 14:35:00,2025-03-23 14:41:30
+ORD 47286,Taguig,Latte,Almond Milk,Medium,QRPh,Dine In,140.45,1,10.9,2025-03-02 14:39:00,2025-03-02 14:49:54
+ORD 74621,Makati,Cappuccino,Almond Milk,Large,QRPh,Take Out,216.14,1,13.6,2025-03-22 14:47:00,2025-03-22 15:00:36
+ORD 23116,Makati,Americano,Almond Milk,Small,Debit Card,Dine In,277.34,1,7.8,2025-05-23 20:58:00,2025-05-23 21:05:48
+ORD 87311,Pasig,Latte,None,Medium,Maya,Dine In,174.8,1,3.5,2025-05-04 15:19:00,2025-05-04 15:22:30
+ORD 24132,Makati,Matcha,Soy Milk,Small,GCash,Dine In,275.32,2,2.1,2025-05-18 20:59:00,2025-05-18 21:01:06
+ORD 84997,Makati,Cold Brew,Soy Milk,Small,GCash,Take Out,270.41,1,13.0,2025-02-02 16:15:00,2025-02-02 16:28:00
+ORD 82195,Makati,Mocha,Soy Milk,Large,GCash,Take Out,129.86,1,7.6,2025-02-09 10:18:00,2025-02-09 10:25:36
+ORD 54002,Pasig,Americano,None,Medium,Credit Card,Take Out,174.73,2,2.9,2025-01-02 17:21:00,2025-01-02 17:23:54
+ORD 71913,Pasig,Matcha,Soy Milk,Medium,QRPh,Take Out,197.87,1,2.5,2025-03-17 14:10:00,2025-03-17 14:12:30
+ORD 30630,Quezon City,Matcha,Oat Milk,Medium,Cash,Take Out,343.32,1,6.4,2025-01-05 15:34:00,2025-01-05 15:40:24
+ORD 58424,Quezon City,Matcha,Almond Milk,Large,Cash,Dine In,238.04,1,8.3,2025-01-01 20:35:00,2025-01-01 20:43:18
+ORD 56820,Taguig,Cappuccino,Soy Milk,Large,Credit Card,Take Out,277.61,1,3.0,2025-04-18 11:05:00,2025-04-18 11:08:00
+ORD 97973,Taguig,Cappuccino,Almond Milk,Medium,GCash,Dine In,144.02,1,5.3,2025-05-14 11:15:00,2025-05-14 11:20:18
+ORD 31434,Makati,Cappuccino,None,Medium,QRPh,Dine In,161.03,1,3.2,2025-01-02 07:11:00,2025-01-02 07:14:12
+ORD 23783,Makati,Americano,Whole Milk,Large,Credit Card,Dine In,134.93,1,6.9,2025-03-05 08:34:00,2025-03-05 08:40:54
+ORD 24387,Taguig,Latte,Whole Milk,Small,Debit Card,Dine In,158.94,1,10.3,2025-02-27 11:42:00,2025-02-27 11:52:18
+ORD 72737,Manila,Mocha,Whole Milk,Medium,QRPh,Dine In,152.97,3,3.7,2025-05-18 10:32:00,2025-05-18 10:35:42
+ORD 99724,Manila,Matcha,Soy Milk,Small,QRPh,Take Out,275.06,1,11.1,2025-04-05 13:38:00,2025-04-05 13:49:06
+ORD 27494,Manila,Americano,Oat Milk,Large,GCash,Take Out,189.99,2,9.8,2025-06-26 10:30:00,2025-06-26 10:39:48
+ORD 19077,Makati,Latte,Oat Milk,Large,GCash,Take Out,282.85,1,10.3,2025-04-18 09:55:00,2025-04-18 10:05:18
+ORD 45198,Manila,Matcha,Whole Milk,Medium,QRPh,Dine In,195.68,1,4.0,2025-03-09 12:14:00,2025-03-09 12:18:00
+ORD 44512,Pasig,Cold Brew,Soy Milk,Small,Maya,Dine In,258.3,1,7.5,2025-06-25 17:40:00,2025-06-25 17:47:30
+ORD 69545,Taguig,Cappuccino,None,Medium,QRPh,Take Out,337.7,1,11.4,2025-03-24 17:57:00,2025-03-24 18:08:24
+ORD 98780,Pasig,Cappuccino,Soy Milk,Small,QRPh,Take Out,238.63,1,7.6,2025-01-28 17:35:00,2025-01-28 17:42:36
+ORD 78325,Taguig,Espresso,Soy Milk,Medium,QRPh,Take Out,205.26,1,6.6,2025-05-20 09:20:00,2025-05-20 09:26:36
+ORD 71504,Manila,Americano,Almond Milk,Medium,Cash,Take Out,202.78,1,9.7,2025-01-18 14:01:00,2025-01-18 14:10:42
+ORD 98244,Quezon City,Matcha,Whole Milk,Small,GCash,Take Out,304.92,2,9.5,2025-03-28 19:34:00,2025-03-28 19:43:30
+ORD 57749,Manila,Cold Brew,Whole Milk,Large,Cash,Dine In,349.86,2,6.9,2025-05-17 09:52:00,2025-05-17 09:58:54
+ORD 58174,Pasig,Matcha,Whole Milk,Medium,Debit Card,Dine In,237.23,1,13.4,2025-04-04 08:21:00,2025-04-04 08:34:24
+ORD 13857,Manila,Mocha,None,Large,Debit Card,Take Out,348.83,1,9.7,2025-06-09 13:15:00,2025-06-09 13:24:42
+ORD 32390,Pasig,Americano,Soy Milk,Medium,Cash,Take Out,332.74,2,9.3,2025-03-26 16:46:00,2025-03-26 16:55:18
+ORD 68455,Pasig,Mocha,Whole Milk,Large,Cash,Take Out,150.44,1,12.4,2025-02-23 09:36:00,2025-02-23 09:48:24
+ORD 56769,Taguig,Espresso,Soy Milk,Large,QRPh,Take Out,189.28,1,10.7,2025-01-24 13:25:00,2025-01-24 13:35:42
+ORD 23070,Manila,Americano,Whole Milk,Small,Cash,Take Out,267.99,1,6.2,2025-01-09 16:24:00,2025-01-09 16:30:12
+ORD 71604,Makati,Espresso,Almond Milk,Large,QRPh,Dine In,141.34,2,14.8,2025-04-11 12:08:00,2025-04-11 12:22:48
+ORD 71103,Taguig,Espresso,Almond Milk,Large,QRPh,Dine In,260.64,1,4.6,2025-03-01 15:29:00,2025-03-01 15:33:36
+ORD 93345,Manila,Espresso,Almond Milk,Small,Credit Card,Dine In,189.91,1,5.3,2025-03-22 09:01:00,2025-03-22 09:06:18
+ORD 42506,Taguig,Espresso,Whole Milk,Large,Credit Card,Take Out,267.71,1,13.8,2025-03-18 14:05:00,2025-03-18 14:18:48
+ORD 39464,Pasig,Matcha,Whole Milk,Large,Debit Card,Dine In,186.87,1,3.7,2025-04-28 18:02:00,2025-04-28 18:05:42
+ORD 51202,Makati,Espresso,Oat Milk,Medium,Debit Card,Delivery,150.19,1,10.9,2025-01-15 13:48:00,2025-01-15 13:58:54
+ORD 46655,Quezon City,Matcha,None,Medium,Cash,Dine In,197.77,1,9.8,2025-06-02 09:07:00,2025-06-02 09:16:48
+ORD 60381,Taguig,Americano,Oat Milk,Large,Debit Card,Dine In,286.17,1,12.4,2025-03-03 09:30:00,2025-03-03 09:42:24
+ORD 48744,Makati,Matcha,Oat Milk,Small,Cash,Take Out,269.14,1,4.8,2025-06-24 17:30:00,2025-06-24 17:34:48
+ORD 77893,Pasig,Cold Brew,Soy Milk,Small,QRPh,Dine In,322.36,3,5.1,2025-01-27 11:10:00,2025-01-27 11:15:06
+ORD 73045,Quezon City,Americano,Whole Milk,Small,Maya,Take Out,126.91,1,11.5,2025-06-12 07:04:00,2025-06-12 07:15:30
+ORD 44518,Taguig,Cold Brew,None,Small,GCash,Dine In,126.93,1,5.7,2025-01-09 17:44:00,2025-01-09 17:49:42
+ORD 83505,Makati,Latte,Soy Milk,Large,Cash,Take Out,236.95,1,6.0,2025-06-10 11:09:00,2025-06-10 11:15:00
+ORD 26843,Manila,Espresso,Whole Milk,Large,Cash,Delivery,349.71,1,10.7,2025-01-20 12:04:00,2025-01-20 12:14:42
+ORD 46363,Taguig,Espresso,Soy Milk,Large,QRPh,Take Out,148.09,1,13.7,2025-06-29 07:19:00,2025-06-29 07:32:42
+ORD 92083,Quezon City,Matcha,Almond Milk,Small,Cash,Dine In,141.25,4,11.2,2025-01-08 12:01:00,2025-01-08 12:12:12
+ORD 23627,Makati,Mocha,None,Large,Maya,Dine In,129.11,1,7.9,2025-03-04 14:57:00,2025-03-04 15:04:54
+ORD 68211,Taguig,Americano,Soy Milk,Small,Maya,Take Out,230.92,1,3.2,2025-03-03 14:54:00,2025-03-03 14:57:12
+ORD 47783,Taguig,Espresso,Oat Milk,Medium,QRPh,Dine In,143.69,1,9.8,2025-02-13 07:05:00,2025-02-13 07:14:48
+ORD 69623,Makati,Cappuccino,None,Large,QRPh,Take Out,184.04,1,10.4,2025-03-01 09:09:00,2025-03-01 09:19:24
+ORD 97631,Taguig,Espresso,Almond Milk,Large,Maya,Take Out,194.58,1,13.4,2025-02-14 16:07:00,2025-02-14 16:20:24
+ORD 41066,Quezon City,Espresso,None,Small,Maya,Take Out,140.95,1,11.8,2025-04-23 08:19:00,2025-04-23 08:30:48
+ORD 68250,Taguig,Matcha,None,Small,GCash,Take Out,155.24,1,13.0,2025-06-06 13:54:00,2025-06-06 14:07:00
+ORD 17971,Makati,Americano,None,Large,GCash,Dine In,282.64,1,5.1,2025-04-11 16:31:00,2025-04-11 16:36:06
+ORD 91114,Pasig,Cold Brew,Almond Milk,Large,Debit Card,Dine In,201.12,1,11.2,2025-02-10 19:09:00,2025-02-10 19:20:12
+ORD 58978,Makati,Latte,Soy Milk,Small,Debit Card,Dine In,293.53,2,14.7,2025-02-28 19:08:00,2025-02-28 19:22:42
+ORD 54188,Makati,Latte,Oat Milk,Medium,Cash,Dine In,304.41,1,12.6,2025-04-28 08:55:00,2025-04-28 09:07:36
+ORD 95193,Quezon City,Cold Brew,Whole Milk,Medium,Maya,Delivery,272.18,2,6.2,2025-04-11 18:10:00,2025-04-11 18:16:12
+ORD 14362,Pasig,Mocha,Oat Milk,Small,Credit Card,Take Out,248.38,2,4.3,2025-04-12 17:24:00,2025-04-12 17:28:18
+ORD 56335,Manila,Matcha,None,Large,Credit Card,Take Out,181.55,1,12.3,2025-01-11 14:20:00,2025-01-11 14:32:18
+ORD 49544,Manila,Mocha,Soy Milk,Small,Maya,Take Out,181.54,1,13.5,2025-03-14 16:39:00,2025-03-14 16:52:30
+ORD 81138,Taguig,Cappuccino,Almond Milk,Small,QRPh,Take Out,149.41,1,2.6,2025-05-05 07:33:00,2025-05-05 07:35:36
+ORD 51385,Taguig,Matcha,Whole Milk,Medium,Debit Card,Take Out,229.29,1,14.7,2025-03-01 14:56:00,2025-03-01 15:10:42
+ORD 32855,Pasig,Matcha,Almond Milk,Small,Maya,Dine In,169.15,1,9.6,2025-06-02 14:50:00,2025-06-02 14:59:36
+ORD 70844,Manila,Cappuccino,Almond Milk,Small,QRPh,Delivery,314.06,1,6.3,2025-04-08 13:30:00,2025-04-08 13:36:18
+ORD 33850,Quezon City,Cappuccino,None,Medium,Cash,Take Out,338.34,1,6.5,2025-04-17 08:02:00,2025-04-17 08:08:30
+ORD 31514,Quezon City,Matcha,None,Large,Debit Card,Delivery,134.0,1,2.1,2025-02-10 09:20:00,2025-02-10 09:22:06
+ORD 66873,Pasig,Latte,None,Small,Maya,Take Out,271.89,2,8.4,2025-02-05 21:00:00,2025-02-05 21:08:24
+ORD 51925,Taguig,Americano,Whole Milk,Medium,Maya,Take Out,225.77,3,9.0,2025-06-04 09:32:00,2025-06-04 09:41:00
+ORD 68071,Pasig,Americano,None,Medium,GCash,Dine In,129.31,1,3.5,2025-02-01 11:27:00,2025-02-01 11:30:30
+ORD 78518,Pasig,Cold Brew,None,Medium,GCash,Take Out,141.05,1,3.4,2025-01-24 10:51:00,2025-01-24 10:54:24
+ORD 25053,Manila,Cappuccino,Whole Milk,Medium,QRPh,Dine In,222.34,1,14.9,2025-02-25 20:58:00,2025-02-25 21:12:54
+ORD 93374,Quezon City,Espresso,Almond Milk,Large,QRPh,Take Out,215.71,1,11.9,2025-04-23 14:24:00,2025-04-23 14:35:54
+ORD 21645,Pasig,Americano,Almond Milk,Large,Maya,Take Out,270.67,1,8.3,2025-04-09 10:03:00,2025-04-09 10:11:18
+ORD 62813,Makati,Mocha,Whole Milk,Small,GCash,Take Out,297.75,1,7.5,2025-02-21 16:49:00,2025-02-21 16:56:30
+ORD 92479,Quezon City,Americano,Oat Milk,Small,Cash,Dine In,277.77,3,3.0,2025-02-07 16:55:00,2025-02-07 16:58:00
+ORD 94507,Manila,Mocha,Whole Milk,Medium,GCash,Take Out,276.79,1,13.7,2025-01-25 15:36:00,2025-01-25 15:49:42
+ORD 54384,Manila,Mocha,Whole Milk,Small,GCash,Take Out,159.37,1,12.6,2025-02-09 16:27:00,2025-02-09 16:39:36
+ORD 92328,Taguig,Americano,Whole Milk,Medium,QRPh,Dine In,141.79,1,4.7,2025-02-07 08:11:00,2025-02-07 08:15:42
+ORD 97648,Pasig,Mocha,Oat Milk,Medium,Debit Card,Dine In,260.27,1,12.5,2025-06-23 07:09:00,2025-06-23 07:21:30
+ORD 13699,Makati,Matcha,None,Small,GCash,Take Out,207.1,1,5.2,2025-03-03 18:38:00,2025-03-03 18:43:12
+ORD 75996,Manila,Latte,Almond Milk,Small,GCash,Dine In,193.32,1,12.6,2025-04-19 14:56:00,2025-04-19 15:08:36
+ORD 22367,Manila,Cold Brew,None,Small,GCash,Dine In,306.86,2,14.9,2025-06-09 12:48:00,2025-06-09 13:02:54
+ORD 86407,Taguig,Espresso,None,Small,Credit Card,Dine In,179.36,1,3.4,2025-05-31 08:43:00,2025-05-31 08:46:24
+ORD 64005,Taguig,Mocha,Almond Milk,Large,QRPh,Take Out,192.45,2,14.5,2025-06-17 19:17:00,2025-06-17 19:31:30
+ORD 33421,Makati,Mocha,Whole Milk,Small,Credit Card,Dine In,223.95,1,13.1,2025-05-12 09:27:00,2025-05-12 09:40:06
+ORD 23009,Makati,Latte,Soy Milk,Medium,Cash,Take Out,330.84,3,4.0,2025-02-04 08:13:00,2025-02-04 08:17:00
+ORD 29189,Taguig,Americano,Almond Milk,Large,QRPh,Dine In,301.4,1,8.7,2025-05-13 19:00:00,2025-05-13 19:08:42
+ORD 75275,Quezon City,Cold Brew,Soy Milk,Large,Maya,Take Out,188.72,1,11.9,2025-05-22 07:59:00,2025-05-22 08:10:54
+ORD 97907,Makati,Mocha,Soy Milk,Small,Credit Card,Dine In,340.18,2,14.1,2025-04-14 13:37:00,2025-04-14 13:51:06
+ORD 58698,Taguig,Latte,Soy Milk,Large,Cash,Dine In,297.35,2,10.8,2025-04-11 13:58:00,2025-04-11 14:08:48
+ORD 51931,Taguig,Latte,Whole Milk,Large,GCash,Take Out,163.85,2,12.7,2025-06-12 10:56:00,2025-06-12 11:08:42
+ORD 31417,Pasig,Cold Brew,Soy Milk,Small,Credit Card,Dine In,324.87,1,3.5,2025-06-27 09:50:00,2025-06-27 09:53:30
+ORD 89835,Manila,Cold Brew,Almond Milk,Small,GCash,Dine In,247.18,1,7.9,2025-01-05 10:48:00,2025-01-05 10:55:54
+ORD 38826,Makati,Cappuccino,Oat Milk,Small,Credit Card,Take Out,232.21,2,8.1,2025-03-18 20:14:00,2025-03-18 20:22:06
+ORD 17900,Taguig,Cold Brew,Whole Milk,Large,Maya,Dine In,321.09,1,6.4,2025-02-02 15:52:00,2025-02-02 15:58:24
+ORD 64298,Pasig,Matcha,Oat Milk,Large,Maya,Dine In,279.47,1,5.5,2025-04-15 13:39:00,2025-04-15 13:44:30
+ORD 29335,Quezon City,Mocha,Soy Milk,Small,Maya,Take Out,293.25,2,14.4,2025-04-04 10:55:00,2025-04-04 11:09:24
+ORD 42807,Taguig,Cold Brew,Soy Milk,Large,Cash,Take Out,229.95,2,3.7,2025-02-18 13:12:00,2025-02-18 13:15:42
+ORD 33004,Taguig,Espresso,Oat Milk,Large,Debit Card,Dine In,269.06,1,14.0,2025-03-05 19:10:00,2025-03-05 19:24:00
+ORD 87882,Taguig,Latte,Oat Milk,Small,Cash,Dine In,134.94,2,5.1,2025-02-26 16:40:00,2025-02-26 16:45:06
+ORD 46813,Makati,Americano,Oat Milk,Small,QRPh,Take Out,283.59,1,11.7,2025-06-18 18:59:00,2025-06-18 19:10:42
+ORD 54497,Manila,Americano,None,Large,GCash,Dine In,312.48,1,5.5,2025-06-06 08:42:00,2025-06-06 08:47:30
+ORD 38052,Quezon City,Latte,Soy Milk,Medium,Maya,Dine In,308.66,3,13.9,2025-04-23 18:29:00,2025-04-23 18:42:54
+ORD 23032,Manila,Matcha,Soy Milk,Medium,Cash,Take Out,189.72,1,6.8,2025-04-24 08:37:00,2025-04-24 08:43:48
+ORD 79639,Quezon City,Matcha,Soy Milk,Large,Maya,Take Out,151.37,2,3.0,2025-06-03 15:46:00,2025-06-03 15:49:00
+ORD 93448,Quezon City,Americano,Whole Milk,Large,QRPh,Dine In,183.9,1,5.1,2025-01-15 07:47:00,2025-01-15 07:52:06
+ORD 53165,Pasig,Cappuccino,Whole Milk,Small,Cash,Take Out,301.17,1,4.9,2025-05-02 13:49:00,2025-05-02 13:53:54
+ORD 92781,Pasig,Cappuccino,None,Large,QRPh,Take Out,158.22,3,10.1,2025-05-06 20:56:00,2025-05-06 21:06:06
+ORD 86883,Manila,Espresso,Whole Milk,Medium,Maya,Dine In,171.8,3,5.6,2025-02-04 18:27:00,2025-02-04 18:32:36
+ORD 32026,Pasig,Latte,Soy Milk,Small,Debit Card,Take Out,126.94,2,11.7,2025-05-26 19:41:00,2025-05-26 19:52:42
+ORD 29900,Quezon City,Espresso,Oat Milk,Large,Maya,Delivery,143.61,1,6.8,2025-05-02 20:46:00,2025-05-02 20:52:48
+ORD 82352,Taguig,Cappuccino,Whole Milk,Small,QRPh,Take Out,187.85,1,9.8,2025-03-07 10:19:00,2025-03-07 10:28:48
+ORD 11241,Makati,Espresso,Almond Milk,Large,Cash,Dine In,277.88,1,8.7,2025-06-14 18:45:00,2025-06-14 18:53:42
+ORD 38119,Manila,Cold Brew,Oat Milk,Medium,GCash,Dine In,254.69,1,4.1,2025-06-07 11:50:00,2025-06-07 11:54:06
+ORD 84841,Manila,Cappuccino,Whole Milk,Large,Cash,Take Out,121.49,2,6.6,2025-06-13 08:39:00,2025-06-13 08:45:36
+ORD 57581,Pasig,Cold Brew,Whole Milk,Small,Debit Card,Take Out,319.79,1,8.8,2025-04-27 07:34:00,2025-04-27 07:42:48
+ORD 76218,Pasig,Espresso,Almond Milk,Large,Credit Card,Dine In,230.63,1,4.5,2025-06-18 20:49:00,2025-06-18 20:53:30
+ORD 95731,Pasig,Cold Brew,Soy Milk,Small,Cash,Take Out,131.0,1,4.1,2025-06-14 11:07:00,2025-06-14 11:11:06
+ORD 45913,Quezon City,Latte,Whole Milk,Small,Maya,Dine In,231.92,1,2.9,2025-03-22 16:12:00,2025-03-22 16:14:54
+ORD 27698,Manila,Cappuccino,Oat Milk,Small,Debit Card,Take Out,333.9,2,2.7,2025-06-02 17:14:00,2025-06-02 17:16:42
+ORD 25044,Taguig,Cappuccino,Almond Milk,Large,Credit Card,Take Out,127.18,1,8.3,2025-03-28 13:54:00,2025-03-28 14:02:18
+ORD 74017,Quezon City,Cappuccino,Almond Milk,Medium,QRPh,Dine In,163.75,1,8.8,2025-05-09 16:59:00,2025-05-09 17:07:48
+ORD 59371,Pasig,Latte,Oat Milk,Large,Cash,Dine In,237.79,2,3.1,2025-05-26 07:38:00,2025-05-26 07:41:06
+ORD 37557,Makati,Matcha,Soy Milk,Medium,Credit Card,Take Out,136.79,2,7.6,2025-04-01 07:27:00,2025-04-01 07:34:36
+ORD 63107,Pasig,Matcha,Whole Milk,Medium,Maya,Dine In,302.91,2,5.9,2025-06-29 14:16:00,2025-06-29 14:21:54
+ORD 77534,Makati,Cold Brew,Soy Milk,Large,Maya,Dine In,191.75,2,11.3,2025-03-10 16:59:00,2025-03-10 17:10:18
+ORD 49770,Quezon City,Cappuccino,Oat Milk,Small,QRPh,Delivery,339.78,1,13.9,2025-05-28 10:07:00,2025-05-28 10:20:54
+ORD 35839,Taguig,Mocha,None,Small,Credit Card,Take Out,142.26,1,2.8,2025-06-06 14:30:00,2025-06-06 14:32:48
+ORD 63615,Quezon City,Espresso,Almond Milk,Large,Debit Card,Take Out,209.86,1,2.3,2025-04-24 07:20:00,2025-04-24 07:22:18
+ORD 75054,Quezon City,Matcha,Whole Milk,Large,Credit Card,Take Out,271.78,1,3.0,2025-01-19 14:17:00,2025-01-19 14:20:00
+ORD 73098,Pasig,Mocha,None,Large,Cash,Take Out,291.92,1,13.1,2025-01-07 10:26:00,2025-01-07 10:39:06
+ORD 10806,Makati,Espresso,Oat Milk,Small,GCash,Dine In,233.36,3,13.6,2025-01-22 09:30:00,2025-01-22 09:43:36
+ORD 81109,Quezon City,Cold Brew,None,Medium,QRPh,Take Out,322.03,3,2.2,2025-05-23 19:12:00,2025-05-23 19:14:12
+ORD 99604,Pasig,Matcha,Oat Milk,Large,Maya,Dine In,229.53,1,13.9,2025-04-13 19:54:00,2025-04-13 20:07:54
+ORD 20842,Pasig,Americano,None,Small,Cash,Take Out,140.52,1,2.6,2025-06-06 17:13:00,2025-06-06 17:15:36
+ORD 51196,Makati,Cappuccino,None,Large,GCash,Dine In,296.25,1,11.1,2025-06-17 10:59:00,2025-06-17 11:10:06
+ORD 99945,Taguig,Cold Brew,Almond Milk,Small,GCash,Take Out,135.54,2,4.6,2025-06-12 14:48:00,2025-06-12 14:52:36
+ORD 72685,Pasig,Americano,Almond Milk,Large,Cash,Dine In,314.15,1,3.6,2025-02-16 08:17:00,2025-02-16 08:20:36
+ORD 46086,Taguig,Americano,Oat Milk,Small,QRPh,Dine In,164.7,4,5.0,2025-02-24 15:42:00,2025-02-24 15:47:00
+ORD 80590,Taguig,Latte,Oat Milk,Large,Cash,Dine In,144.44,1,9.1,2025-02-03 18:34:00,2025-02-03 18:43:06
+ORD 82155,Manila,Americano,Soy Milk,Medium,Credit Card,Take Out,186.74,1,13.3,2025-02-18 14:56:00,2025-02-18 15:09:18
+ORD 93227,Pasig,Cold Brew,Oat Milk,Small,Cash,Delivery,283.24,2,13.0,2025-02-10 20:35:00,2025-02-10 20:48:00
+ORD 68923,Quezon City,Cold Brew,Oat Milk,Medium,GCash,Take Out,347.38,3,5.3,2025-05-17 17:05:00,2025-05-17 17:10:18
+ORD 83685,Pasig,Espresso,Whole Milk,Small,Maya,Take Out,328.01,1,6.5,2025-01-31 20:52:00,2025-01-31 20:58:30
+ORD 47165,Makati,Cappuccino,Almond Milk,Small,Debit Card,Dine In,322.49,2,13.7,2025-02-14 17:01:00,2025-02-14 17:14:42
+ORD 80969,Makati,Mocha,Almond Milk,Small,Maya,Take Out,220.08,1,7.0,2025-03-23 17:20:00,2025-03-23 17:27:00
+ORD 30284,Pasig,Espresso,None,Small,QRPh,Take Out,141.15,1,8.2,2025-05-27 19:49:00,2025-05-27 19:57:12
+ORD 15124,Taguig,Cold Brew,Soy Milk,Large,GCash,Take Out,243.17,1,7.2,2025-04-13 12:52:00,2025-04-13 12:59:12
+ORD 18130,Pasig,Latte,Oat Milk,Small,GCash,Dine In,288.83,1,4.7,2025-03-31 09:10:00,2025-03-31 09:14:42
+ORD 36024,Taguig,Cold Brew,Oat Milk,Large,GCash,Take Out,168.7,1,9.4,2025-02-04 07:16:00,2025-02-04 07:25:24
+ORD 94379,Taguig,Cold Brew,Whole Milk,Medium,QRPh,Take Out,267.32,1,3.0,2025-06-26 15:21:00,2025-06-26 15:24:00
+ORD 42266,Pasig,Espresso,Whole Milk,Small,QRPh,Dine In,180.22,3,15.0,2025-03-16 14:22:00,2025-03-16 14:37:00
+ORD 47792,Makati,Latte,Oat Milk,Medium,Credit Card,Take Out,270.56,1,5.7,2025-05-15 12:23:00,2025-05-15 12:28:42
+ORD 91751,Manila,Cold Brew,Oat Milk,Small,QRPh,Take Out,278.37,1,10.7,2025-05-31 14:48:00,2025-05-31 14:58:42
+ORD 93601,Quezon City,Cappuccino,Almond Milk,Small,Cash,Take Out,133.15,1,13.0,2025-03-25 08:54:00,2025-03-25 09:07:00
+ORD 15695,Taguig,Cold Brew,Oat Milk,Small,Maya,Take Out,202.17,1,3.1,2025-03-09 09:31:00,2025-03-09 09:34:06
+ORD 32262,Manila,Americano,Almond Milk,Large,Maya,Dine In,179.38,2,6.1,2025-04-29 11:36:00,2025-04-29 11:42:06
+ORD 37424,Makati,Espresso,Soy Milk,Small,Credit Card,Dine In,233.87,1,7.6,2025-06-23 15:57:00,2025-06-23 16:04:36
+ORD 37676,Makati,Latte,Almond Milk,Large,GCash,Take Out,194.78,1,14.1,2025-05-18 19:31:00,2025-05-18 19:45:06
+ORD 20925,Makati,Cappuccino,None,Medium,Cash,Dine In,241.53,1,7.9,2025-05-24 13:39:00,2025-05-24 13:46:54
+ORD 14236,Makati,Cappuccino,Whole Milk,Medium,Maya,Dine In,317.65,2,12.1,2025-06-07 08:52:00,2025-06-07 09:04:06
+ORD 78290,Quezon City,Mocha,None,Medium,Credit Card,Take Out,286.65,1,13.6,2025-06-18 08:52:00,2025-06-18 09:05:36
+ORD 19637,Pasig,Mocha,Almond Milk,Medium,Debit Card,Take Out,232.86,2,10.2,2025-03-20 18:43:00,2025-03-20 18:53:12
+ORD 98762,Quezon City,Mocha,Whole Milk,Large,Debit Card,Take Out,281.93,2,6.8,2025-01-25 16:10:00,2025-01-25 16:16:48
+ORD 84730,Taguig,Americano,Soy Milk,Large,GCash,Dine In,261.18,1,11.8,2025-06-17 07:46:00,2025-06-17 07:57:48
+ORD 42664,Taguig,Americano,Soy Milk,Medium,Maya,Dine In,213.06,1,11.4,2025-06-29 19:31:00,2025-06-29 19:42:24
+ORD 60431,Taguig,Mocha,Oat Milk,Large,Cash,Dine In,314.91,1,2.2,2025-05-06 14:23:00,2025-05-06 14:25:12
+ORD 60369,Manila,Americano,Oat Milk,Large,Debit Card,Take Out,314.24,1,14.6,2025-02-07 16:46:00,2025-02-07 17:00:36
+ORD 74719,Quezon City,Espresso,Whole Milk,Small,Debit Card,Dine In,127.14,1,13.8,2025-02-13 11:06:00,2025-02-13 11:19:48
+ORD 81794,Quezon City,Matcha,Soy Milk,Small,GCash,Dine In,267.5,1,3.1,2025-06-19 11:19:00,2025-06-19 11:22:06
+ORD 68334,Manila,Espresso,None,Medium,QRPh,Dine In,146.2,2,9.1,2025-02-07 11:55:00,2025-02-07 12:04:06
+ORD 64780,Manila,Cold Brew,Whole Milk,Large,Debit Card,Take Out,295.38,1,4.1,2025-05-14 11:51:00,2025-05-14 11:55:06
+ORD 11868,Pasig,Matcha,None,Large,Debit Card,Dine In,153.01,2,11.2,2025-01-29 14:11:00,2025-01-29 14:22:12
+ORD 10276,Makati,Americano,Whole Milk,Medium,Debit Card,Dine In,236.99,2,2.2,2025-05-29 13:49:00,2025-05-29 13:51:12
+ORD 24643,Makati,Espresso,None,Large,GCash,Delivery,190.62,1,2.3,2025-05-05 17:22:00,2025-05-05 17:24:18
+ORD 48559,Manila,Cappuccino,None,Small,Maya,Take Out,164.42,1,3.0,2025-01-27 12:52:00,2025-01-27 12:55:00
+ORD 11117,Manila,Espresso,Soy Milk,Large,Credit Card,Take Out,273.37,1,11.6,2025-02-05 08:16:00,2025-02-05 08:27:36
+ORD 63935,Manila,Cold Brew,Soy Milk,Large,Credit Card,Take Out,342.62,1,3.6,2025-06-12 07:27:00,2025-06-12 07:30:36
+ORD 98956,Pasig,Espresso,Whole Milk,Large,QRPh,Take Out,305.05,2,7.7,2025-05-18 16:33:00,2025-05-18 16:40:42
+ORD 30075,Manila,Cappuccino,None,Small,Maya,Take Out,201.59,1,12.8,2025-04-08 16:15:00,2025-04-08 16:27:48
+ORD 80666,Quezon City,Espresso,Soy Milk,Medium,Cash,Delivery,314.85,2,11.8,2025-02-14 16:00:00,2025-02-14 16:11:48
+ORD 15928,Manila,Matcha,Soy Milk,Large,GCash,Dine In,200.65,1,11.6,2025-04-11 19:07:00,2025-04-11 19:18:36
+ORD 66226,Taguig,Espresso,Almond Milk,Large,Cash,Dine In,323.53,1,14.8,2025-05-08 17:32:00,2025-05-08 17:46:48
+ORD 15227,Taguig,Espresso,Soy Milk,Small,Maya,Take Out,281.38,1,2.1,2025-05-26 17:40:00,2025-05-26 17:42:06
+ORD 60585,Pasig,Espresso,Almond Milk,Large,GCash,Take Out,184.49,2,7.7,2025-02-10 11:40:00,2025-02-10 11:47:42
+ORD 72564,Pasig,Matcha,Almond Milk,Large,QRPh,Dine In,294.87,1,2.7,2025-06-10 10:57:00,2025-06-10 10:59:42
+ORD 62197,Pasig,Matcha,Soy Milk,Large,GCash,Take Out,123.46,1,10.1,2025-01-24 13:17:00,2025-01-24 13:27:06
+ORD 30654,Makati,Mocha,Almond Milk,Medium,Cash,Take Out,229.49,1,12.2,2025-04-20 20:54:00,2025-04-20 21:06:12
+ORD 44695,Manila,Mocha,Oat Milk,Large,QRPh,Dine In,144.64,1,6.9,2025-03-28 08:00:00,2025-03-28 08:06:54
+ORD 99454,Quezon City,Cold Brew,None,Small,Cash,Dine In,200.18,1,8.7,2025-02-26 19:17:00,2025-02-26 19:25:42
+ORD 55315,Makati,Latte,Almond Milk,Medium,Debit Card,Dine In,228.17,1,5.5,2025-03-09 07:42:00,2025-03-09 07:47:30
+ORD 81519,Makati,Cappuccino,None,Small,Credit Card,Dine In,177.86,1,15.0,2025-02-05 19:23:00,2025-02-05 19:38:00
+ORD 68742,Taguig,Cold Brew,Almond Milk,Large,GCash,Delivery,234.5,1,13.3,2025-05-23 10:26:00,2025-05-23 10:39:18
+ORD 16864,Pasig,Espresso,Soy Milk,Large,Maya,Take Out,305.93,1,5.1,2025-03-31 07:13:00,2025-03-31 07:18:06
+ORD 49752,Taguig,Matcha,Whole Milk,Large,GCash,Take Out,139.36,1,13.8,2025-04-28 07:30:00,2025-04-28 07:43:48
+ORD 75669,Makati,Matcha,Almond Milk,Large,QRPh,Dine In,191.32,2,10.4,2025-01-20 10:31:00,2025-01-20 10:41:24
+ORD 45291,Pasig,Espresso,Whole Milk,Medium,Debit Card,Take Out,174.0,2,14.0,2025-05-08 13:43:00,2025-05-08 13:57:00
+ORD 53400,Makati,Cappuccino,None,Small,Cash,Take Out,312.1,1,11.1,2025-05-12 15:42:00,2025-05-12 15:53:06
+ORD 68985,Manila,Espresso,Soy Milk,Large,Maya,Take Out,129.02,1,11.2,2025-04-29 18:37:00,2025-04-29 18:48:12
+ORD 37476,Makati,Matcha,Oat Milk,Large,Credit Card,Delivery,317.12,2,11.5,2025-04-03 14:58:00,2025-04-03 15:09:30
+ORD 27422,Manila,Espresso,None,Medium,Debit Card,Take Out,214.16,1,12.8,2025-01-20 11:25:00,2025-01-20 11:37:48
+ORD 57001,Quezon City,Espresso,Oat Milk,Small,Debit Card,Dine In,146.78,1,12.7,2025-05-26 07:46:00,2025-05-26 07:58:42
+ORD 33055,Taguig,Matcha,Almond Milk,Medium,Credit Card,Take Out,327.47,1,7.1,2025-05-19 17:58:00,2025-05-19 18:05:06
+ORD 48944,Manila,Matcha,Soy Milk,Small,Credit Card,Dine In,211.62,1,12.6,2025-01-17 13:42:00,2025-01-17 13:54:36
+ORD 86488,Quezon City,Mocha,Almond Milk,Small,GCash,Dine In,163.5,1,6.1,2025-01-17 07:14:00,2025-01-17 07:20:06
+ORD 45058,Pasig,Cappuccino,Whole Milk,Medium,QRPh,Dine In,138.09,1,12.1,2025-06-10 15:49:00,2025-06-10 16:01:06
+ORD 19426,Makati,Espresso,Oat Milk,Small,GCash,Delivery,136.39,2,11.7,2025-04-12 18:44:00,2025-04-12 18:55:42
+ORD 30611,Taguig,Cappuccino,Almond Milk,Medium,Cash,Take Out,341.27,1,3.7,2025-04-22 08:00:00,2025-04-22 08:03:42
+ORD 15696,Quezon City,Cold Brew,None,Large,GCash,Dine In,318.43,2,7.9,2025-05-28 14:10:00,2025-05-28 14:17:54
+ORD 90677,Makati,Latte,None,Large,QRPh,Take Out,130.23,1,9.3,2025-05-10 12:33:00,2025-05-10 12:42:18
+ORD 16301,Manila,Cold Brew,Whole Milk,Medium,QRPh,Take Out,211.28,2,6.6,2025-05-22 10:26:00,2025-05-22 10:32:36
+ORD 19053,Quezon City,Mocha,Soy Milk,Medium,Debit Card,Dine In,292.09,1,8.1,2025-05-24 16:05:00,2025-05-24 16:13:06
+ORD 93460,Pasig,Espresso,None,Small,GCash,Delivery,323.01,1,5.7,2025-05-05 13:10:00,2025-05-05 13:15:42
+ORD 50822,Manila,Latte,Almond Milk,Small,Maya,Delivery,160.7,1,3.9,2025-03-23 08:57:00,2025-03-23 09:00:54
+ORD 89132,Taguig,Cappuccino,Oat Milk,Medium,GCash,Take Out,307.74,2,6.4,2025-03-01 11:36:00,2025-03-01 11:42:24
+ORD 47354,Quezon City,Mocha,Almond Milk,Large,GCash,Dine In,251.93,1,9.5,2025-06-29 18:07:00,2025-06-29 18:16:30
+ORD 90905,Quezon City,Latte,Soy Milk,Large,Credit Card,Take Out,148.61,1,11.6,2025-03-04 12:35:00,2025-03-04 12:46:36
+ORD 69154,Taguig,Matcha,Almond Milk,Large,QRPh,Dine In,158.88,1,6.7,2025-06-15 19:14:00,2025-06-15 19:20:42
+ORD 37352,Quezon City,Latte,Whole Milk,Medium,Cash,Dine In,270.02,1,6.3,2025-06-03 17:51:00,2025-06-03 17:57:18
+ORD 84440,Pasig,Latte,Oat Milk,Medium,Debit Card,Delivery,248.18,3,6.3,2025-06-18 10:19:00,2025-06-18 10:25:18
+ORD 55488,Taguig,Cold Brew,None,Medium,Debit Card,Dine In,207.74,1,3.0,2025-06-04 16:20:00,2025-06-04 16:23:00
+ORD 22902,Quezon City,Matcha,Almond Milk,Small,Credit Card,Take Out,145.03,1,4.8,2025-06-19 20:19:00,2025-06-19 20:23:48
+ORD 16460,Manila,Cold Brew,Oat Milk,Large,GCash,Dine In,171.5,1,2.9,2025-06-18 13:43:00,2025-06-18 13:45:54
+ORD 22737,Pasig,Latte,None,Small,Cash,Dine In,165.07,1,13.7,2025-01-30 09:31:00,2025-01-30 09:44:42
+ORD 80689,Makati,Mocha,Whole Milk,Small,Credit Card,Take Out,228.54,1,5.0,2025-02-12 18:22:00,2025-02-12 18:27:00
+ORD 91994,Taguig,Espresso,Almond Milk,Small,Credit Card,Dine In,321.2,2,11.0,2025-06-20 07:17:00,2025-06-20 07:28:00
+ORD 59249,Taguig,Cappuccino,Whole Milk,Large,Cash,Take Out,174.19,1,7.9,2025-05-01 14:35:00,2025-05-01 14:42:54
+ORD 47588,Taguig,Latte,None,Medium,Maya,Dine In,240.74,2,3.6,2025-02-19 07:25:00,2025-02-19 07:28:36
+ORD 49913,Makati,Cold Brew,None,Large,Debit Card,Delivery,218.25,1,14.9,2025-02-24 14:10:00,2025-02-24 14:24:54
+ORD 78568,Taguig,Latte,Whole Milk,Medium,Credit Card,Dine In,127.31,1,4.0,2025-04-28 18:03:00,2025-04-28 18:07:00
+ORD 63481,Taguig,Cappuccino,None,Small,Debit Card,Dine In,278.35,1,9.0,2025-01-09 11:10:00,2025-01-09 11:19:00
+ORD 81424,Manila,Mocha,Whole Milk,Small,Cash,Dine In,336.45,1,6.2,2025-04-21 13:15:00,2025-04-21 13:21:12
+ORD 16837,Quezon City,Americano,None,Large,Credit Card,Take Out,200.6,1,7.1,2025-05-31 08:27:00,2025-05-31 08:34:06
+ORD 51945,Pasig,Mocha,Oat Milk,Large,Debit Card,Delivery,161.91,1,13.5,2025-04-23 12:22:00,2025-04-23 12:35:30
+ORD 41563,Quezon City,Cappuccino,None,Medium,Debit Card,Dine In,192.58,1,8.2,2025-06-03 17:04:00,2025-06-03 17:12:12
+ORD 97369,Quezon City,Americano,Soy Milk,Small,Debit Card,Take Out,259.28,1,2.7,2025-04-07 18:58:00,2025-04-07 19:00:42
+ORD 57932,Pasig,Latte,Almond Milk,Small,Debit Card,Dine In,332.84,1,7.9,2025-06-28 10:43:00,2025-06-28 10:50:54
+ORD 71883,Makati,Espresso,None,Small,Maya,Take Out,278.35,1,10.7,2025-06-13 13:56:00,2025-06-13 14:06:42
+ORD 44363,Pasig,Matcha,Almond Milk,Small,Cash,Dine In,169.05,2,5.2,2025-06-10 11:26:00,2025-06-10 11:31:12
+ORD 48169,Makati,Matcha,Whole Milk,Large,Cash,Take Out,243.04,1,4.9,2025-06-05 14:36:00,2025-06-05 14:40:54
+ORD 95331,Pasig,Espresso,None,Large,Credit Card,Dine In,278.33,1,11.0,2025-01-21 17:06:00,2025-01-21 17:17:00
+ORD 50115,Quezon City,Americano,Soy Milk,Medium,QRPh,Take Out,318.91,1,9.0,2025-06-24 15:46:00,2025-06-24 15:55:00
+ORD 37397,Quezon City,Americano,Soy Milk,Small,QRPh,Take Out,174.39,1,14.5,2025-02-04 17:07:00,2025-02-04 17:21:30
+ORD 25196,Taguig,Cappuccino,Almond Milk,Large,Cash,Dine In,328.45,3,7.0,2025-04-28 12:29:00,2025-04-28 12:36:00
+ORD 49103,Quezon City,Cold Brew,Oat Milk,Large,Cash,Dine In,207.64,1,5.5,2025-03-19 08:52:00,2025-03-19 08:57:30
+ORD 72085,Manila,Matcha,Whole Milk,Small,Maya,Dine In,346.26,2,6.2,2025-06-23 18:19:00,2025-06-23 18:25:12
+ORD 98178,Pasig,Cold Brew,None,Medium,Maya,Take Out,241.6,1,9.6,2025-05-06 12:15:00,2025-05-06 12:24:36
+ORD 89455,Quezon City,Cold Brew,Whole Milk,Large,Maya,Dine In,273.87,1,5.1,2025-01-27 12:33:00,2025-01-27 12:38:06
+ORD 11132,Manila,Espresso,Soy Milk,Medium,Debit Card,Take Out,267.34,1,6.9,2025-04-25 08:06:00,2025-04-25 08:12:54
+ORD 60334,Pasig,Americano,Soy Milk,Small,Cash,Take Out,337.83,1,11.1,2025-03-06 15:39:00,2025-03-06 15:50:06
+ORD 36615,Manila,Americano,Almond Milk,Large,Cash,Dine In,344.68,2,7.1,2025-02-23 08:29:00,2025-02-23 08:36:06
+ORD 73310,Manila,Cappuccino,Whole Milk,Medium,Credit Card,Take Out,160.56,2,7.5,2025-02-19 09:44:00,2025-02-19 09:51:30
+ORD 73304,Manila,Cappuccino,Almond Milk,Small,Credit Card,Take Out,171.53,1,13.4,2025-03-30 08:40:00,2025-03-30 08:53:24
+ORD 43275,Manila,Americano,Almond Milk,Medium,Credit Card,Dine In,224.52,1,6.6,2025-04-25 09:53:00,2025-04-25 09:59:36
+ORD 42181,Manila,Latte,Whole Milk,Medium,GCash,Dine In,326.15,2,2.2,2025-05-25 07:53:00,2025-05-25 07:55:12
+ORD 54862,Quezon City,Matcha,Soy Milk,Medium,Debit Card,Dine In,341.71,2,8.7,2025-01-21 17:49:00,2025-01-21 17:57:42
+ORD 84569,Taguig,Americano,Soy Milk,Medium,GCash,Dine In,320.2,3,4.4,2025-06-17 11:09:00,2025-06-17 11:13:24
+ORD 93102,Makati,Matcha,None,Large,Credit Card,Dine In,203.68,1,10.8,2025-03-14 16:09:00,2025-03-14 16:19:48
+ORD 68222,Taguig,Latte,Oat Milk,Large,GCash,Dine In,193.65,1,3.3,2025-02-01 07:50:00,2025-02-01 07:53:18
+ORD 59886,Quezon City,Cappuccino,None,Small,Debit Card,Dine In,212.42,1,7.0,2025-05-09 17:37:00,2025-05-09 17:44:00
+ORD 74398,Quezon City,Espresso,None,Small,Debit Card,Dine In,268.5,1,8.6,2025-03-24 20:28:00,2025-03-24 20:36:36
+ORD 41638,Taguig,Matcha,None,Large,Credit Card,Take Out,245.74,1,5.5,2025-06-01 19:54:00,2025-06-01 19:59:30
+ORD 73555,Pasig,Latte,Soy Milk,Large,Debit Card,Take Out,121.4,2,6.1,2025-04-12 17:48:00,2025-04-12 17:54:06
+ORD 56123,Makati,Espresso,Almond Milk,Medium,Credit Card,Take Out,221.31,2,11.9,2025-05-26 16:49:00,2025-05-26 17:00:54
+ORD 60753,Manila,Cold Brew,None,Small,Cash,Take Out,271.25,4,10.3,2025-01-11 12:11:00,2025-01-11 12:21:18
+ORD 98158,Taguig,Mocha,Almond Milk,Medium,QRPh,Delivery,168.46,1,6.8,2025-06-28 12:42:00,2025-06-28 12:48:48
+ORD 66355,Makati,Matcha,Soy Milk,Medium,Debit Card,Take Out,320.03,1,12.9,2025-06-06 16:55:00,2025-06-06 17:07:54
+ORD 62635,Taguig,Americano,Almond Milk,Medium,GCash,Take Out,211.52,1,3.2,2025-06-03 09:35:00,2025-06-03 09:38:12
+ORD 99167,Quezon City,Latte,Soy Milk,Large,Debit Card,Dine In,194.51,1,6.4,2025-03-28 10:40:00,2025-03-28 10:46:24
+ORD 17166,Quezon City,Americano,Soy Milk,Large,Debit Card,Take Out,234.27,1,12.6,2025-01-19 15:45:00,2025-01-19 15:57:36
+ORD 96058,Taguig,Mocha,Whole Milk,Small,GCash,Dine In,147.68,2,10.4,2025-03-07 07:45:00,2025-03-07 07:55:24
+ORD 38056,Quezon City,Cappuccino,Soy Milk,Small,Debit Card,Take Out,136.9,1,9.3,2025-03-29 08:17:00,2025-03-29 08:26:18
+ORD 46284,Makati,Cappuccino,None,Medium,QRPh,Delivery,267.25,1,6.3,2025-04-21 07:43:00,2025-04-21 07:49:18
+ORD 65190,Pasig,Espresso,None,Medium,Cash,Dine In,267.44,1,8.5,2025-02-27 15:32:00,2025-02-27 15:40:30
+ORD 63304,Pasig,Americano,Whole Milk,Medium,QRPh,Dine In,137.75,1,3.8,2025-01-01 08:41:00,2025-01-01 08:44:48
+ORD 14693,Quezon City,Americano,Soy Milk,Medium,Maya,Take Out,263.61,1,7.3,2025-04-03 11:21:00,2025-04-03 11:28:18
+ORD 63007,Pasig,Matcha,None,Large,Maya,Take Out,158.59,1,5.2,2025-02-07 18:20:00,2025-02-07 18:25:12
+ORD 43710,Quezon City,Cold Brew,Almond Milk,Medium,QRPh,Take Out,146.47,1,5.1,2025-01-31 13:20:00,2025-01-31 13:25:06
+ORD 70766,Manila,Matcha,Oat Milk,Small,Credit Card,Dine In,347.34,2,5.1,2025-05-21 16:31:00,2025-05-21 16:36:06
+ORD 48566,Taguig,Latte,None,Large,GCash,Dine In,143.21,3,6.4,2025-01-08 12:16:00,2025-01-08 12:22:24
+ORD 29285,Pasig,Americano,Soy Milk,Large,Credit Card,Take Out,153.6,1,14.3,2025-06-26 19:35:00,2025-06-26 19:49:18
+ORD 46095,Manila,Cappuccino,Whole Milk,Medium,Credit Card,Take Out,287.12,2,8.5,2025-02-04 18:31:00,2025-02-04 18:39:30
+ORD 91206,Makati,Cold Brew,Almond Milk,Small,GCash,Dine In,163.99,1,11.2,2025-02-25 17:36:00,2025-02-25 17:47:12
+ORD 12709,Pasig,Matcha,Soy Milk,Large,Cash,Take Out,228.3,1,10.2,2025-03-25 16:13:00,2025-03-25 16:23:12
+ORD 57005,Manila,Latte,Whole Milk,Large,Credit Card,Delivery,270.83,1,12.3,2025-03-29 08:02:00,2025-03-29 08:14:18
+ORD 67865,Quezon City,Matcha,Oat Milk,Small,Cash,Dine In,153.63,1,8.9,2025-01-05 14:38:00,2025-01-05 14:46:54
+ORD 88864,Quezon City,Americano,None,Small,GCash,Take Out,281.44,1,8.5,2025-02-15 10:08:00,2025-02-15 10:16:30
+ORD 25112,Makati,Americano,Whole Milk,Medium,Maya,Take Out,219.31,1,9.9,2025-06-15 08:02:00,2025-06-15 08:11:54
+ORD 46995,Quezon City,Americano,Oat Milk,Medium,Maya,Take Out,158.73,3,5.3,2025-06-02 12:00:00,2025-06-02 12:05:18
+ORD 48952,Quezon City,Cold Brew,Oat Milk,Large,Cash,Take Out,239.01,1,11.5,2025-06-16 09:57:00,2025-06-16 10:08:30
+ORD 24252,Quezon City,Mocha,Soy Milk,Small,QRPh,Dine In,299.86,2,12.9,2025-02-04 13:21:00,2025-02-04 13:33:54
+ORD 35653,Pasig,Espresso,None,Medium,Maya,Delivery,170.22,1,7.4,2025-05-27 11:04:00,2025-05-27 11:11:24
+ORD 96858,Pasig,Latte,Soy Milk,Large,QRPh,Take Out,313.25,1,9.8,2025-04-29 18:27:00,2025-04-29 18:36:48
+ORD 72039,Pasig,Latte,Soy Milk,Medium,Debit Card,Take Out,148.68,1,7.0,2025-04-13 16:05:00,2025-04-13 16:12:00
+ORD 38878,Quezon City,Espresso,Whole Milk,Medium,Maya,Take Out,340.14,1,10.8,2025-05-23 10:14:00,2025-05-23 10:24:48
+ORD 90816,Manila,Cold Brew,Almond Milk,Large,QRPh,Dine In,259.87,1,7.6,2025-01-03 14:25:00,2025-01-03 14:32:36
+ORD 28567,Quezon City,Cappuccino,Almond Milk,Medium,GCash,Take Out,186.16,1,9.3,2025-04-27 11:10:00,2025-04-27 11:19:18
+ORD 30170,Quezon City,Matcha,Oat Milk,Medium,Cash,Dine In,185.7,4,10.4,2025-01-07 10:49:00,2025-01-07 10:59:24
+ORD 56287,Quezon City,Mocha,Almond Milk,Large,QRPh,Take Out,332.27,1,10.2,2025-02-08 12:45:00,2025-02-08 12:55:12
+ORD 48215,Makati,Americano,Almond Milk,Small,GCash,Take Out,309.98,1,13.1,2025-02-21 11:17:00,2025-02-21 11:30:06
+ORD 53520,Taguig,Mocha,Soy Milk,Small,QRPh,Dine In,190.97,1,4.9,2025-02-22 09:17:00,2025-02-22 09:21:54
+ORD 43841,Quezon City,Cold Brew,Almond Milk,Large,Credit Card,Delivery,341.4,1,11.8,2025-04-23 20:38:00,2025-04-23 20:49:48
+ORD 40320,Manila,Matcha,Almond Milk,Medium,Maya,Dine In,295.14,1,9.9,2025-01-23 15:42:00,2025-01-23 15:51:54
+ORD 18266,Quezon City,Cold Brew,Oat Milk,Medium,Cash,Dine In,277.4,1,10.2,2025-05-22 19:37:00,2025-05-22 19:47:12
+ORD 19056,Manila,Mocha,Oat Milk,Medium,Credit Card,Dine In,148.24,1,9.3,2025-04-10 16:43:00,2025-04-10 16:52:18
+ORD 52034,Manila,Matcha,Almond Milk,Small,Cash,Delivery,344.27,1,6.8,2025-02-13 14:17:00,2025-02-13 14:23:48
+ORD 82235,Pasig,Latte,Oat Milk,Large,GCash,Dine In,284.53,4,11.1,2025-05-21 16:52:00,2025-05-21 17:03:06
+ORD 51748,Makati,Mocha,Almond Milk,Medium,QRPh,Dine In,185.26,1,9.7,2025-05-19 11:23:00,2025-05-19 11:32:42
+ORD 16898,Quezon City,Cold Brew,Almond Milk,Medium,Debit Card,Take Out,223.37,1,6.4,2025-05-30 11:13:00,2025-05-30 11:19:24
+ORD 24069,Pasig,Cold Brew,Whole Milk,Large,Maya,Dine In,247.1,2,8.4,2025-01-22 07:28:00,2025-01-22 07:36:24
+ORD 67117,Manila,Cappuccino,Soy Milk,Large,Cash,Dine In,306.1,2,12.3,2025-04-04 12:16:00,2025-04-04 12:28:18
+ORD 65871,Quezon City,Latte,Soy Milk,Small,QRPh,Dine In,299.06,2,8.0,2025-01-02 15:50:00,2025-01-02 15:58:00
+ORD 50046,Manila,Latte,Oat Milk,Small,GCash,Delivery,270.41,1,11.8,2025-02-02 12:57:00,2025-02-02 13:08:48
+ORD 79362,Manila,Cappuccino,Oat Milk,Large,Maya,Take Out,141.63,1,3.7,2025-05-09 19:39:00,2025-05-09 19:42:42
+ORD 94741,Quezon City,Mocha,None,Small,Debit Card,Take Out,201.66,2,12.3,2025-05-06 14:42:00,2025-05-06 14:54:18
+ORD 21820,Quezon City,Cappuccino,Soy Milk,Medium,Cash,Dine In,212.04,3,7.7,2025-04-05 13:19:00,2025-04-05 13:26:42
+ORD 90193,Makati,Cold Brew,Whole Milk,Large,Cash,Take Out,287.66,3,12.6,2025-04-20 10:07:00,2025-04-20 10:19:36
+ORD 73035,Makati,Espresso,Oat Milk,Large,Debit Card,Dine In,153.17,1,6.3,2025-05-10 14:00:00,2025-05-10 14:06:18
+ORD 13703,Quezon City,Latte,None,Large,Credit Card,Take Out,146.25,1,7.9,2025-01-19 13:09:00,2025-01-19 13:16:54
+ORD 69641,Pasig,Espresso,Oat Milk,Medium,Debit Card,Dine In,121.23,4,6.0,2025-03-14 19:07:00,2025-03-14 19:13:00
+ORD 23905,Pasig,Espresso,Almond Milk,Medium,GCash,Take Out,298.19,2,12.0,2025-05-11 08:35:00,2025-05-11 08:47:00
+ORD 99606,Taguig,Cold Brew,Whole Milk,Medium,Cash,Dine In,131.53,3,4.7,2025-05-03 17:26:00,2025-05-03 17:30:42
+ORD 85139,Taguig,Matcha,None,Medium,Debit Card,Dine In,324.55,2,4.1,2025-05-09 16:18:00,2025-05-09 16:22:06
+ORD 27904,Pasig,Latte,Almond Milk,Large,Debit Card,Take Out,150.35,2,14.8,2025-06-21 10:48:00,2025-06-21 11:02:48
+ORD 95501,Taguig,Latte,None,Large,QRPh,Dine In,125.44,1,8.9,2025-02-19 18:57:00,2025-02-19 19:05:54
+ORD 74725,Makati,Matcha,Whole Milk,Small,Cash,Take Out,334.99,3,4.0,2025-05-09 18:05:00,2025-05-09 18:09:00
+ORD 30925,Quezon City,Cappuccino,Soy Milk,Small,GCash,Take Out,147.7,1,14.3,2025-06-17 15:14:00,2025-06-17 15:28:18
+ORD 62952,Manila,Latte,None,Small,Cash,Dine In,304.35,1,11.3,2025-05-14 11:44:00,2025-05-14 11:55:18
+ORD 13185,Quezon City,Americano,Oat Milk,Medium,Credit Card,Take Out,218.51,1,10.6,2025-05-29 12:29:00,2025-05-29 12:39:36
+ORD 65328,Manila,Americano,Almond Milk,Medium,GCash,Dine In,239.12,2,6.5,2025-02-03 07:07:00,2025-02-03 07:13:30
+ORD 72010,Makati,Cappuccino,Whole Milk,Medium,QRPh,Delivery,195.52,2,6.3,2025-06-05 16:43:00,2025-06-05 16:49:18
+ORD 52997,Quezon City,Espresso,Oat Milk,Small,Cash,Take Out,169.71,1,7.2,2025-04-23 16:52:00,2025-04-23 16:59:12
+ORD 33308,Quezon City,Cold Brew,Almond Milk,Small,Credit Card,Dine In,299.75,1,8.2,2025-06-04 18:23:00,2025-06-04 18:31:12
+ORD 53288,Pasig,Mocha,None,Medium,Maya,Delivery,263.47,1,8.2,2025-02-14 15:49:00,2025-02-14 15:57:12
+ORD 24400,Taguig,Mocha,Whole Milk,Medium,Debit Card,Take Out,239.97,1,8.5,2025-06-11 14:00:00,2025-06-11 14:08:30
+ORD 90662,Quezon City,Matcha,Oat Milk,Large,Cash,Take Out,325.62,2,7.2,2025-03-29 12:21:00,2025-03-29 12:28:12
+ORD 97508,Quezon City,Matcha,Soy Milk,Medium,Cash,Dine In,127.48,2,9.8,2025-05-25 17:00:00,2025-05-25 17:09:48
+ORD 41479,Quezon City,Matcha,Whole Milk,Small,GCash,Dine In,240.58,1,13.0,2025-05-24 18:48:00,2025-05-24 19:01:00
+ORD 56999,Quezon City,Americano,Whole Milk,Small,Debit Card,Take Out,178.6,1,12.4,2025-05-13 19:04:00,2025-05-13 19:16:24
+ORD 82374,Manila,Matcha,Soy Milk,Large,Credit Card,Take Out,346.69,1,3.9,2025-03-19 11:01:00,2025-03-19 11:04:54
+ORD 95847,Pasig,Matcha,Soy Milk,Medium,Cash,Take Out,305.67,1,11.5,2025-02-20 20:14:00,2025-02-20 20:25:30
+ORD 25069,Makati,Cold Brew,Whole Milk,Large,GCash,Take Out,294.66,3,10.5,2025-01-30 08:53:00,2025-01-30 09:03:30
+ORD 59824,Quezon City,Latte,Whole Milk,Large,GCash,Take Out,172.16,2,13.9,2025-03-08 17:06:00,2025-03-08 17:19:54
+ORD 52150,Taguig,Matcha,None,Small,QRPh,Dine In,330.45,1,14.7,2025-05-20 14:24:00,2025-05-20 14:38:42
+ORD 11459,Quezon City,Mocha,Oat Milk,Medium,Credit Card,Take Out,252.86,1,10.7,2025-01-24 15:09:00,2025-01-24 15:19:42
+ORD 47380,Taguig,Latte,Soy Milk,Large,GCash,Dine In,166.53,1,7.4,2025-04-01 15:56:00,2025-04-01 16:03:24
+ORD 86204,Manila,Cold Brew,Oat Milk,Large,GCash,Take Out,202.4,2,13.9,2025-06-27 19:40:00,2025-06-27 19:53:54
+ORD 87030,Quezon City,Latte,Soy Milk,Small,GCash,Take Out,259.43,1,14.9,2025-02-01 14:12:00,2025-02-01 14:26:54
+ORD 92427,Taguig,Espresso,None,Large,Debit Card,Dine In,333.35,1,3.7,2025-02-25 12:35:00,2025-02-25 12:38:42
+ORD 51325,Taguig,Latte,None,Large,Credit Card,Take Out,123.39,1,6.9,2025-01-04 16:42:00,2025-01-04 16:48:54
+ORD 42733,Manila,Mocha,Whole Milk,Medium,Cash,Delivery,196.74,2,14.3,2025-05-04 17:52:00,2025-05-04 18:06:18
+ORD 30666,Quezon City,Latte,Almond Milk,Large,GCash,Take Out,223.94,3,2.6,2025-03-03 11:48:00,2025-03-03 11:50:36
+ORD 53945,Taguig,Mocha,Whole Milk,Medium,Maya,Take Out,252.49,2,8.9,2025-02-27 07:23:00,2025-02-27 07:31:54
+ORD 90307,Manila,Cappuccino,Soy Milk,Small,QRPh,Dine In,318.7,1,14.2,2025-04-08 08:01:00,2025-04-08 08:15:12
+ORD 91585,Makati,Matcha,Whole Milk,Large,QRPh,Dine In,220.8,1,7.0,2025-04-23 17:49:00,2025-04-23 17:56:00
+ORD 97157,Manila,Cold Brew,None,Large,QRPh,Take Out,331.55,1,3.4,2025-05-06 15:15:00,2025-05-06 15:18:24
+ORD 21561,Makati,Latte,Almond Milk,Medium,Maya,Dine In,213.95,1,3.2,2025-04-11 12:25:00,2025-04-11 12:28:12
+ORD 60629,Pasig,Mocha,Soy Milk,Medium,Cash,Dine In,339.53,1,14.7,2025-05-03 08:18:00,2025-05-03 08:32:42
+ORD 38352,Taguig,Cappuccino,Whole Milk,Small,Cash,Take Out,281.18,3,4.8,2025-04-18 09:50:00,2025-04-18 09:54:48
+ORD 37487,Manila,Matcha,Almond Milk,Medium,QRPh,Dine In,316.95,2,2.8,2025-02-16 09:54:00,2025-02-16 09:56:48
+ORD 39553,Taguig,Espresso,Oat Milk,Medium,Maya,Dine In,252.85,1,5.0,2025-04-25 11:53:00,2025-04-25 11:58:00
+ORD 85428,Taguig,Espresso,Oat Milk,Large,Cash,Take Out,260.05,2,2.3,2025-05-04 17:23:00,2025-05-04 17:25:18
+ORD 52701,Pasig,Americano,Whole Milk,Large,Cash,Dine In,343.15,1,13.2,2025-06-13 16:51:00,2025-06-13 17:04:12
+ORD 87478,Pasig,Cold Brew,Almond Milk,Large,Cash,Dine In,320.66,1,14.4,2025-05-22 13:52:00,2025-05-22 14:06:24
+ORD 47984,Manila,Matcha,Oat Milk,Small,Credit Card,Take Out,258.79,2,8.7,2025-03-14 19:10:00,2025-03-14 19:18:42
+ORD 34837,Taguig,Americano,None,Medium,QRPh,Take Out,180.66,1,4.7,2025-04-17 13:18:00,2025-04-17 13:22:42
+ORD 98186,Quezon City,Latte,Soy Milk,Medium,Debit Card,Take Out,298.76,3,8.5,2025-01-24 07:49:00,2025-01-24 07:57:30
+ORD 97517,Makati,Latte,Almond Milk,Large,Cash,Dine In,338.82,3,9.6,2025-06-11 07:01:00,2025-06-11 07:10:36
+ORD 71080,Taguig,Cappuccino,Oat Milk,Medium,Debit Card,Take Out,326.18,3,8.8,2025-03-01 13:53:00,2025-03-01 14:01:48
+ORD 72993,Pasig,Espresso,Whole Milk,Large,QRPh,Take Out,304.41,4,2.9,2025-04-04 11:47:00,2025-04-04 11:49:54
+ORD 59493,Manila,Americano,Oat Milk,Small,Maya,Take Out,223.06,3,6.8,2025-06-21 17:55:00,2025-06-21 18:01:48
+ORD 77045,Taguig,Espresso,Almond Milk,Medium,QRPh,Dine In,146.45,3,4.6,2025-03-25 20:13:00,2025-03-25 20:17:36
+ORD 41700,Manila,Cappuccino,Soy Milk,Medium,Credit Card,Take Out,220.04,1,6.4,2025-04-02 13:13:00,2025-04-02 13:19:24
+ORD 76229,Makati,Matcha,Whole Milk,Small,GCash,Delivery,337.67,1,5.8,2025-03-12 11:14:00,2025-03-12 11:19:48
+ORD 24669,Taguig,Americano,Oat Milk,Medium,Maya,Take Out,142.62,2,14.4,2025-06-06 07:46:00,2025-06-06 08:00:24
+ORD 97702,Quezon City,Latte,Soy Milk,Small,GCash,Take Out,210.51,2,10.8,2025-06-26 15:34:00,2025-06-26 15:44:48
+ORD 16008,Taguig,Cold Brew,Whole Milk,Small,GCash,Take Out,332.03,1,4.5,2025-05-20 08:31:00,2025-05-20 08:35:30
+ORD 14652,Makati,Mocha,Almond Milk,Small,QRPh,Take Out,148.0,1,4.5,2025-01-18 12:38:00,2025-01-18 12:42:30
+ORD 25194,Makati,Cold Brew,Almond Milk,Medium,Maya,Take Out,224.83,1,9.4,2025-03-27 20:53:00,2025-03-27 21:02:24
+ORD 91078,Manila,Cold Brew,Soy Milk,Medium,Cash,Dine In,167.6,1,2.1,2025-02-23 17:17:00,2025-02-23 17:19:06
+ORD 95580,Quezon City,Cappuccino,None,Large,GCash,Take Out,262.51,1,10.5,2025-06-30 16:27:00,2025-06-30 16:37:30
+ORD 90949,Pasig,Mocha,Almond Milk,Large,QRPh,Take Out,259.06,2,6.1,2025-06-05 13:36:00,2025-06-05 13:42:06
+ORD 40021,Quezon City,Cold Brew,Soy Milk,Medium,Maya,Take Out,301.42,1,12.2,2025-05-08 11:51:00,2025-05-08 12:03:12
+ORD 88887,Manila,Cold Brew,None,Small,GCash,Take Out,273.05,1,13.6,2025-03-30 09:38:00,2025-03-30 09:51:36
+ORD 90882,Manila,Americano,Soy Milk,Large,Cash,Take Out,304.9,4,8.8,2025-06-08 12:44:00,2025-06-08 12:52:48
+ORD 80562,Taguig,Latte,Almond Milk,Small,QRPh,Delivery,123.44,2,11.5,2025-06-25 13:34:00,2025-06-25 13:45:30
+ORD 14186,Taguig,Cold Brew,None,Large,QRPh,Take Out,294.99,1,8.0,2025-03-15 14:29:00,2025-03-15 14:37:00
+ORD 99933,Manila,Latte,None,Large,GCash,Take Out,339.96,1,6.1,2025-02-07 16:05:00,2025-02-07 16:11:06
+ORD 20325,Quezon City,Americano,Whole Milk,Small,QRPh,Delivery,292.17,2,6.9,2025-04-21 08:55:00,2025-04-21 09:01:54
+ORD 60724,Quezon City,Latte,Oat Milk,Small,QRPh,Take Out,140.09,1,10.4,2025-02-28 17:51:00,2025-02-28 18:01:24
+ORD 19357,Makati,Cappuccino,Almond Milk,Medium,Cash,Take Out,272.53,2,6.2,2025-02-05 15:51:00,2025-02-05 15:57:12
+ORD 10058,Taguig,Latte,Oat Milk,Large,Maya,Dine In,193.96,1,5.0,2025-03-31 17:36:00,2025-03-31 17:41:00
+ORD 90890,Quezon City,Latte,Almond Milk,Small,Debit Card,Dine In,258.81,2,10.6,2025-04-07 10:51:00,2025-04-07 11:01:36
+ORD 82363,Taguig,Cold Brew,Soy Milk,Medium,Cash,Delivery,290.78,1,10.3,2025-03-28 19:41:00,2025-03-28 19:51:18
+ORD 74514,Quezon City,Cappuccino,Oat Milk,Small,Cash,Take Out,189.19,1,11.4,2025-06-03 12:35:00,2025-06-03 12:46:24
+ORD 57975,Quezon City,Matcha,Whole Milk,Small,Cash,Take Out,335.87,1,5.6,2025-05-11 10:09:00,2025-05-11 10:14:36
+ORD 83282,Makati,Espresso,Soy Milk,Small,Credit Card,Dine In,301.08,1,14.9,2025-03-10 16:32:00,2025-03-10 16:46:54
+ORD 72784,Quezon City,Cold Brew,Soy Milk,Large,Debit Card,Dine In,174.38,1,2.1,2025-04-19 10:55:00,2025-04-19 10:57:06
+ORD 64442,Taguig,Cold Brew,Whole Milk,Small,Cash,Take Out,277.57,1,2.3,2025-04-13 20:35:00,2025-04-13 20:37:18
+ORD 37213,Quezon City,Espresso,Almond Milk,Medium,Credit Card,Take Out,166.71,1,14.5,2025-02-14 15:00:00,2025-02-14 15:14:30
+ORD 31328,Taguig,Matcha,Oat Milk,Small,Debit Card,Take Out,186.34,1,14.7,2025-01-26 09:05:00,2025-01-26 09:19:42
+ORD 76605,Makati,Cold Brew,Soy Milk,Large,Maya,Take Out,287.76,3,14.0,2025-04-11 11:42:00,2025-04-11 11:56:00
+ORD 43870,Manila,Latte,Whole Milk,Small,Maya,Dine In,327.05,1,7.4,2025-05-08 10:31:00,2025-05-08 10:38:24
+ORD 18019,Manila,Matcha,Almond Milk,Large,Credit Card,Dine In,207.79,1,13.3,2025-06-12 13:55:00,2025-06-12 14:08:18
+ORD 23433,Taguig,Cold Brew,Oat Milk,Small,Debit Card,Dine In,313.74,1,4.3,2025-02-09 09:51:00,2025-02-09 09:55:18
+ORD 64109,Pasig,Matcha,None,Medium,Debit Card,Take Out,123.62,2,7.1,2025-03-09 12:04:00,2025-03-09 12:11:06
+ORD 35234,Pasig,Matcha,None,Medium,QRPh,Take Out,189.26,2,3.2,2025-02-21 07:49:00,2025-02-21 07:52:12
+ORD 59788,Taguig,Matcha,Almond Milk,Medium,GCash,Dine In,166.14,1,6.6,2025-04-16 17:41:00,2025-04-16 17:47:36
+ORD 58319,Pasig,Espresso,Almond Milk,Medium,Maya,Take Out,236.04,2,13.4,2025-01-20 13:46:00,2025-01-20 13:59:24
+ORD 71430,Pasig,Americano,Oat Milk,Large,Debit Card,Take Out,212.19,1,5.9,2025-05-17 17:07:00,2025-05-17 17:12:54
+ORD 90036,Taguig,Matcha,None,Medium,GCash,Take Out,207.47,1,10.8,2025-04-17 18:24:00,2025-04-17 18:34:48
+ORD 76690,Taguig,Latte,None,Small,Credit Card,Take Out,123.34,1,2.3,2025-06-03 18:06:00,2025-06-03 18:08:18
+ORD 42656,Quezon City,Cold Brew,Soy Milk,Medium,GCash,Take Out,240.66,1,14.3,2025-05-09 14:12:00,2025-05-09 14:26:18
+ORD 16855,Manila,Espresso,None,Medium,Debit Card,Take Out,214.54,4,11.8,2025-02-05 16:19:00,2025-02-05 16:30:48
+ORD 69842,Pasig,Cappuccino,Soy Milk,Medium,Cash,Delivery,245.31,1,4.1,2025-04-16 16:37:00,2025-04-16 16:41:06
+ORD 50001,Pasig,Mocha,Whole Milk,Small,Debit Card,Take Out,218.11,1,4.3,2025-01-26 20:12:00,2025-01-26 20:16:18
+ORD 18162,Makati,Matcha,Almond Milk,Large,GCash,Take Out,280.55,1,13.8,2025-03-18 17:42:00,2025-03-18 17:55:48
+ORD 78287,Manila,Cappuccino,Almond Milk,Small,Cash,Delivery,175.92,1,5.9,2025-01-25 16:49:00,2025-01-25 16:54:54
+ORD 36071,Manila,Americano,Soy Milk,Large,GCash,Dine In,296.44,4,14.2,2025-06-15 15:14:00,2025-06-15 15:28:12
+ORD 38299,Pasig,Matcha,Whole Milk,Large,Maya,Take Out,145.73,1,7.3,2025-02-20 08:35:00,2025-02-20 08:42:18
+ORD 73486,Quezon City,Mocha,None,Medium,Debit Card,Dine In,206.11,1,4.9,2025-06-13 16:27:00,2025-06-13 16:31:54
+ORD 27672,Makati,Mocha,Soy Milk,Small,Maya,Take Out,342.12,2,9.0,2025-06-18 07:46:00,2025-06-18 07:55:00
+ORD 55388,Taguig,Cappuccino,None,Small,Cash,Dine In,272.54,1,13.2,2025-05-31 08:52:00,2025-05-31 09:05:12
+ORD 78131,Taguig,Matcha,Oat Milk,Small,Maya,Dine In,154.04,1,9.8,2025-04-19 09:12:00,2025-04-19 09:21:48
+ORD 68946,Taguig,Matcha,Soy Milk,Large,Debit Card,Dine In,281.24,2,13.3,2025-01-05 10:56:00,2025-01-05 11:09:18
+ORD 59850,Pasig,Matcha,Almond Milk,Small,Maya,Take Out,243.46,2,6.7,2025-03-04 20:39:00,2025-03-04 20:45:42
+ORD 64845,Manila,Americano,Whole Milk,Small,Cash,Dine In,175.07,1,8.5,2025-05-27 19:38:00,2025-05-27 19:46:30
+ORD 33470,Pasig,Espresso,Soy Milk,Small,Maya,Dine In,140.65,1,4.4,2025-06-08 10:26:00,2025-06-08 10:30:24
+ORD 88093,Manila,Latte,Almond Milk,Medium,Maya,Dine In,251.48,1,10.5,2025-01-20 20:37:00,2025-01-20 20:47:30
+ORD 96455,Manila,Matcha,Soy Milk,Large,Debit Card,Dine In,236.03,1,11.0,2025-02-26 19:13:00,2025-02-26 19:24:00
+ORD 44360,Taguig,Espresso,Whole Milk,Small,Credit Card,Take Out,127.0,1,5.1,2025-06-10 17:37:00,2025-06-10 17:42:06
+ORD 25424,Manila,Espresso,Whole Milk,Medium,Credit Card,Take Out,262.16,1,9.4,2025-04-20 16:52:00,2025-04-20 17:01:24
+ORD 73295,Manila,Matcha,None,Small,Debit Card,Dine In,330.31,3,4.1,2025-02-01 07:31:00,2025-02-01 07:35:06
+ORD 83107,Manila,Americano,Almond Milk,Large,GCash,Delivery,314.4,2,14.3,2025-01-05 18:50:00,2025-01-05 19:04:18
+ORD 85967,Makati,Matcha,Whole Milk,Medium,GCash,Dine In,262.59,1,14.0,2025-05-25 15:08:00,2025-05-25 15:22:00
+ORD 82410,Manila,Espresso,Almond Milk,Large,Credit Card,Take Out,213.85,1,8.7,2025-01-26 13:05:00,2025-01-26 13:13:42
+ORD 26011,Quezon City,Cappuccino,Whole Milk,Large,Credit Card,Take Out,162.73,1,5.7,2025-06-30 13:14:00,2025-06-30 13:19:42
+ORD 46920,Makati,Espresso,Oat Milk,Medium,Cash,Take Out,258.96,1,14.8,2025-03-17 12:53:00,2025-03-17 13:07:48
+ORD 49093,Quezon City,Americano,Soy Milk,Small,Debit Card,Delivery,290.2,1,6.8,2025-04-12 11:01:00,2025-04-12 11:07:48
+ORD 48194,Taguig,Matcha,Oat Milk,Small,Debit Card,Take Out,167.78,1,14.8,2025-03-10 15:38:00,2025-03-10 15:52:48
+ORD 83030,Quezon City,Latte,Oat Milk,Large,Credit Card,Dine In,162.24,1,6.0,2025-04-02 09:11:00,2025-04-02 09:17:00
+ORD 63696,Pasig,Mocha,None,Small,QRPh,Dine In,204.89,1,14.0,2025-01-26 12:09:00,2025-01-26 12:23:00
+ORD 15518,Quezon City,Cappuccino,None,Small,GCash,Take Out,203.05,1,8.5,2025-06-12 18:44:00,2025-06-12 18:52:30
+ORD 59845,Manila,Americano,None,Large,Maya,Delivery,325.09,1,3.3,2025-05-17 12:32:00,2025-05-17 12:35:18
+ORD 15850,Manila,Latte,Whole Milk,Small,Credit Card,Take Out,296.15,1,14.5,2025-01-17 11:52:00,2025-01-17 12:06:30
+ORD 89333,Taguig,Mocha,Soy Milk,Large,Credit Card,Dine In,336.22,1,10.6,2025-06-18 16:49:00,2025-06-18 16:59:36
+ORD 94872,Makati,Latte,None,Small,Credit Card,Take Out,326.25,1,3.5,2025-05-24 14:54:00,2025-05-24 14:57:30
+ORD 91259,Makati,Americano,Soy Milk,Large,GCash,Dine In,322.84,1,6.4,2025-01-31 20:09:00,2025-01-31 20:15:24
+ORD 81018,Manila,Americano,Whole Milk,Large,Cash,Delivery,231.54,1,14.0,2025-03-24 19:20:00,2025-03-24 19:34:00
+ORD 44638,Manila,Mocha,Oat Milk,Large,Maya,Dine In,191.39,1,9.9,2025-02-10 17:12:00,2025-02-10 17:21:54
+ORD 40691,Quezon City,Cappuccino,Whole Milk,Large,Credit Card,Take Out,202.86,1,12.4,2025-06-12 12:43:00,2025-06-12 12:55:24
+ORD 76326,Taguig,Cold Brew,None,Large,GCash,Dine In,203.78,1,14.2,2025-03-25 17:44:00,2025-03-25 17:58:12
+ORD 17241,Pasig,Matcha,Oat Milk,Medium,Cash,Take Out,322.58,1,7.9,2025-05-26 11:49:00,2025-05-26 11:56:54
+ORD 57797,Taguig,Mocha,None,Medium,Maya,Dine In,132.11,1,7.3,2025-01-02 08:06:00,2025-01-02 08:13:18
+ORD 77853,Makati,Cappuccino,Almond Milk,Small,QRPh,Take Out,133.78,1,14.9,2025-03-25 19:05:00,2025-03-25 19:19:54
+ORD 91528,Taguig,Americano,Whole Milk,Small,QRPh,Take Out,279.09,1,2.2,2025-01-22 19:49:00,2025-01-22 19:51:12
+ORD 32431,Taguig,Latte,Oat Milk,Medium,QRPh,Take Out,205.99,3,2.8,2025-05-18 19:40:00,2025-05-18 19:42:48
+ORD 56673,Taguig,Americano,None,Medium,QRPh,Dine In,311.22,1,8.7,2025-03-12 07:20:00,2025-03-12 07:28:42
+ORD 69332,Manila,Latte,Soy Milk,Small,Credit Card,Take Out,256.33,1,6.4,2025-06-28 19:53:00,2025-06-28 19:59:24
+ORD 24092,Pasig,Americano,Whole Milk,Large,Cash,Dine In,310.73,2,2.1,2025-06-18 15:42:00,2025-06-18 15:44:06
+ORD 30735,Taguig,Cappuccino,Whole Milk,Large,GCash,Dine In,120.18,1,14.9,2025-01-07 11:57:00,2025-01-07 12:11:54
+ORD 78512,Taguig,Matcha,Soy Milk,Large,Credit Card,Dine In,203.43,2,8.4,2025-01-06 14:35:00,2025-01-06 14:43:24
+ORD 58104,Manila,Mocha,Soy Milk,Large,Maya,Take Out,192.36,1,6.2,2025-02-25 17:53:00,2025-02-25 17:59:12
+ORD 87528,Taguig,Espresso,Soy Milk,Small,Credit Card,Take Out,155.9,1,5.5,2025-03-26 07:47:00,2025-03-26 07:52:30
+ORD 68721,Quezon City,Cold Brew,Soy Milk,Medium,Cash,Take Out,347.06,1,7.7,2025-05-02 16:02:00,2025-05-02 16:09:42
+ORD 37047,Pasig,Cappuccino,Almond Milk,Medium,Cash,Dine In,240.15,1,9.5,2025-03-05 14:00:00,2025-03-05 14:09:30
+ORD 49308,Taguig,Latte,Oat Milk,Large,Credit Card,Take Out,125.22,2,11.8,2025-06-28 19:56:00,2025-06-28 20:07:48
+ORD 45733,Taguig,Latte,Almond Milk,Small,Debit Card,Delivery,257.99,1,5.5,2025-03-02 15:23:00,2025-03-02 15:28:30
+ORD 41643,Taguig,Espresso,Soy Milk,Small,Credit Card,Take Out,212.39,2,14.4,2025-03-21 07:41:00,2025-03-21 07:55:24
+ORD 16009,Pasig,Cappuccino,Almond Milk,Medium,Credit Card,Take Out,333.15,1,14.0,2025-01-15 11:33:00,2025-01-15 11:47:00
+ORD 45804,Makati,Espresso,Oat Milk,Medium,Maya,Take Out,216.6,1,7.8,2025-06-18 09:19:00,2025-06-18 09:26:48
+ORD 44579,Pasig,Latte,Soy Milk,Small,GCash,Delivery,206.7,2,11.5,2025-03-16 09:31:00,2025-03-16 09:42:30
+ORD 69969,Makati,Mocha,Whole Milk,Large,GCash,Take Out,331.76,1,12.2,2025-05-03 16:00:00,2025-05-03 16:12:12
+ORD 88028,Quezon City,Espresso,Whole Milk,Medium,Credit Card,Delivery,231.71,1,4.9,2025-03-19 18:03:00,2025-03-19 18:07:54
+ORD 62825,Pasig,Mocha,Whole Milk,Large,GCash,Take Out,306.38,1,3.0,2025-06-07 14:05:00,2025-06-07 14:08:00
+ORD 49450,Quezon City,Cappuccino,Soy Milk,Small,Debit Card,Dine In,327.43,2,13.7,2025-06-04 17:30:00,2025-06-04 17:43:42
+ORD 34669,Pasig,Cappuccino,Almond Milk,Large,QRPh,Take Out,238.42,1,7.1,2025-06-17 15:08:00,2025-06-17 15:15:06
+ORD 18264,Makati,Matcha,Almond Milk,Small,Cash,Delivery,302.89,1,2.5,2025-04-23 19:56:00,2025-04-23 19:58:30
+ORD 83351,Quezon City,Cold Brew,Whole Milk,Large,Cash,Delivery,343.31,3,4.3,2025-02-24 14:40:00,2025-02-24 14:44:18
+ORD 86493,Pasig,Matcha,Oat Milk,Large,Cash,Delivery,230.32,1,3.8,2025-05-14 14:21:00,2025-05-14 14:24:48
+ORD 29230,Quezon City,Espresso,Oat Milk,Large,Cash,Take Out,276.2,4,5.6,2025-01-15 19:54:00,2025-01-15 19:59:36
+ORD 68919,Makati,Cappuccino,Oat Milk,Small,QRPh,Dine In,140.96,1,14.3,2025-04-28 17:49:00,2025-04-28 18:03:18
+ORD 58100,Pasig,Cappuccino,Whole Milk,Medium,QRPh,Take Out,127.82,1,6.0,2025-01-26 16:22:00,2025-01-26 16:28:00
+ORD 28718,Manila,Espresso,Whole Milk,Medium,Maya,Dine In,290.28,2,7.2,2025-01-12 16:15:00,2025-01-12 16:22:12
+ORD 43133,Manila,Cappuccino,Oat Milk,Large,Maya,Dine In,224.98,3,12.1,2025-04-08 17:43:00,2025-04-08 17:55:06
+ORD 95131,Quezon City,Latte,None,Medium,Credit Card,Take Out,163.63,2,9.1,2025-02-22 20:17:00,2025-02-22 20:26:06
+ORD 47160,Quezon City,Cappuccino,None,Medium,QRPh,Take Out,331.88,1,13.7,2025-05-05 14:01:00,2025-05-05 14:14:42
+ORD 20299,Quezon City,Americano,Soy Milk,Small,Debit Card,Take Out,189.46,1,9.4,2025-03-07 17:50:00,2025-03-07 17:59:24
+ORD 17459,Makati,Mocha,Almond Milk,Small,GCash,Dine In,193.04,1,7.7,2025-02-23 20:47:00,2025-02-23 20:54:42
+ORD 89808,Makati,Matcha,Oat Milk,Small,Debit Card,Dine In,346.63,1,8.8,2025-01-23 10:30:00,2025-01-23 10:38:48
+ORD 97692,Taguig,Matcha,Almond Milk,Large,Maya,Take Out,312.81,4,8.4,2025-01-10 13:16:00,2025-01-10 13:24:24
+ORD 18824,Quezon City,Matcha,Soy Milk,Small,Maya,Delivery,217.66,1,9.4,2025-01-14 20:39:00,2025-01-14 20:48:24
+ORD 16406,Quezon City,Latte,Oat Milk,Medium,QRPh,Dine In,320.79,2,7.0,2025-01-15 14:39:00,2025-01-15 14:46:00
+ORD 65533,Quezon City,Espresso,Almond Milk,Medium,GCash,Take Out,331.4,1,5.9,2025-06-23 17:37:00,2025-06-23 17:42:54
+ORD 21465,Manila,Cold Brew,Soy Milk,Medium,GCash,Dine In,345.21,1,5.4,2025-05-26 15:27:00,2025-05-26 15:32:24
+ORD 14598,Makati,Espresso,Oat Milk,Large,GCash,Take Out,265.82,3,2.4,2025-02-06 15:25:00,2025-02-06 15:27:24
+ORD 38324,Quezon City,Espresso,None,Medium,Credit Card,Take Out,323.78,1,11.5,2025-02-26 18:42:00,2025-02-26 18:53:30
+ORD 76549,Makati,Espresso,Whole Milk,Medium,Debit Card,Dine In,127.9,1,13.7,2025-02-12 08:25:00,2025-02-12 08:38:42
+ORD 41344,Manila,Cold Brew,Soy Milk,Medium,Debit Card,Dine In,176.12,2,2.2,2025-01-06 14:53:00,2025-01-06 14:55:12
+ORD 87368,Quezon City,Cold Brew,Almond Milk,Medium,QRPh,Take Out,173.6,2,9.4,2025-02-01 11:54:00,2025-02-01 12:03:24
+ORD 29240,Makati,Americano,None,Large,QRPh,Delivery,217.88,2,5.5,2025-06-24 20:58:00,2025-06-24 21:03:30
+ORD 29994,Makati,Mocha,None,Large,QRPh,Dine In,129.95,1,10.9,2025-01-11 18:18:00,2025-01-11 18:28:54
+ORD 36441,Quezon City,Cappuccino,Whole Milk,Medium,Credit Card,Take Out,237.36,1,10.0,2025-01-24 15:25:00,2025-01-24 15:35:00
+ORD 39558,Taguig,Matcha,None,Medium,GCash,Dine In,266.64,4,13.7,2025-03-31 16:24:00,2025-03-31 16:37:42
+ORD 64913,Taguig,Latte,Oat Milk,Medium,GCash,Dine In,167.65,1,7.6,2025-03-16 19:44:00,2025-03-16 19:51:36
+ORD 88027,Quezon City,Cappuccino,Almond Milk,Large,Cash,Dine In,339.54,2,3.3,2025-04-01 09:58:00,2025-04-01 10:01:18
+ORD 10163,Manila,Matcha,Oat Milk,Medium,Debit Card,Take Out,175.13,1,3.8,2025-05-08 14:16:00,2025-05-08 14:19:48
+ORD 17703,Quezon City,Mocha,Whole Milk,Large,Maya,Take Out,121.07,3,6.8,2025-02-05 16:46:00,2025-02-05 16:52:48
+ORD 31004,Taguig,Americano,Soy Milk,Large,Credit Card,Take Out,181.43,1,4.9,2025-05-08 10:29:00,2025-05-08 10:33:54
+ORD 91710,Quezon City,Espresso,Soy Milk,Medium,Maya,Dine In,220.58,1,7.0,2025-02-21 18:56:00,2025-02-21 19:03:00
+ORD 39298,Makati,Cold Brew,None,Medium,GCash,Take Out,218.92,1,4.5,2025-05-28 19:32:00,2025-05-28 19:36:30
+ORD 66427,Makati,Americano,None,Large,GCash,Dine In,132.95,2,4.0,2025-01-08 07:36:00,2025-01-08 07:40:00
+ORD 11634,Makati,Americano,Soy Milk,Large,Maya,Take Out,346.1,2,9.7,2025-02-02 07:09:00,2025-02-02 07:18:42
+ORD 91581,Quezon City,Cappuccino,Almond Milk,Small,Debit Card,Delivery,125.64,1,12.2,2025-05-20 12:52:00,2025-05-20 13:04:12
+ORD 11551,Manila,Matcha,Oat Milk,Large,Cash,Dine In,235.35,2,10.2,2025-01-12 10:44:00,2025-01-12 10:54:12
+ORD 39468,Manila,Espresso,Oat Milk,Medium,QRPh,Take Out,168.24,2,9.7,2025-03-30 18:10:00,2025-03-30 18:19:42
+ORD 88915,Taguig,Cold Brew,Oat Milk,Large,Maya,Dine In,268.24,1,2.1,2025-05-11 12:02:00,2025-05-11 12:04:06
+ORD 59886,Taguig,Matcha,Soy Milk,Small,Credit Card,Take Out,184.63,1,6.8,2025-01-01 12:47:00,2025-01-01 12:53:48
+ORD 80825,Quezon City,Americano,Whole Milk,Medium,QRPh,Dine In,148.42,1,12.3,2025-01-26 10:53:00,2025-01-26 11:05:18
+ORD 76116,Quezon City,Espresso,Oat Milk,Small,Debit Card,Dine In,191.34,1,2.6,2025-06-10 13:50:00,2025-06-10 13:52:36
+ORD 66497,Taguig,Cold Brew,Oat Milk,Small,Maya,Take Out,168.97,1,10.3,2025-02-16 10:45:00,2025-02-16 10:55:18
+ORD 88662,Makati,Latte,Oat Milk,Large,Maya,Dine In,132.56,1,14.8,2025-02-05 15:37:00,2025-02-05 15:51:48
+ORD 62235,Makati,Espresso,Almond Milk,Large,Cash,Take Out,295.15,2,2.0,2025-06-07 14:16:00,2025-06-07 14:18:00
+ORD 30377,Pasig,Latte,Soy Milk,Large,Credit Card,Dine In,170.46,1,2.8,2025-05-17 07:28:00,2025-05-17 07:30:48
+ORD 81885,Makati,Cold Brew,Soy Milk,Medium,QRPh,Dine In,264.53,1,3.6,2025-06-25 20:36:00,2025-06-25 20:39:36
+ORD 74365,Quezon City,Americano,None,Large,Cash,Take Out,138.78,1,4.6,2025-06-12 20:26:00,2025-06-12 20:30:36
+ORD 34138,Pasig,Cappuccino,Soy Milk,Medium,GCash,Take Out,197.88,1,9.2,2025-03-12 13:38:00,2025-03-12 13:47:12
+ORD 90575,Makati,Americano,Oat Milk,Large,Cash,Take Out,131.59,2,6.2,2025-01-04 17:35:00,2025-01-04 17:41:12
+ORD 66417,Manila,Espresso,Almond Milk,Medium,GCash,Take Out,290.27,2,6.7,2025-03-02 08:34:00,2025-03-02 08:40:42
+ORD 34641,Quezon City,Cold Brew,Soy Milk,Small,Cash,Take Out,178.52,1,3.8,2025-01-13 09:10:00,2025-01-13 09:13:48
+ORD 43236,Taguig,Cold Brew,Soy Milk,Small,Maya,Dine In,298.14,2,4.0,2025-03-24 08:23:00,2025-03-24 08:27:00
+ORD 51310,Taguig,Latte,None,Medium,QRPh,Take Out,309.45,1,9.9,2025-05-03 10:08:00,2025-05-03 10:17:54
+ORD 76171,Taguig,Cappuccino,Whole Milk,Medium,Debit Card,Take Out,237.3,1,8.9,2025-01-22 16:58:00,2025-01-22 17:06:54
+ORD 72803,Taguig,Cold Brew,Almond Milk,Medium,Credit Card,Take Out,200.96,1,6.4,2025-02-23 13:27:00,2025-02-23 13:33:24
+ORD 22569,Makati,Americano,None,Medium,Credit Card,Dine In,343.06,1,9.5,2025-04-15 18:58:00,2025-04-15 19:07:30
+ORD 29339,Manila,Latte,Oat Milk,Large,GCash,Take Out,269.02,1,10.7,2025-04-24 13:05:00,2025-04-24 13:15:42
+ORD 55867,Taguig,Matcha,Oat Milk,Large,GCash,Delivery,228.85,1,7.1,2025-04-08 14:21:00,2025-04-08 14:28:06
+ORD 37097,Makati,Latte,Whole Milk,Small,Maya,Delivery,166.85,3,12.8,2025-01-20 07:36:00,2025-01-20 07:48:48
+ORD 36598,Makati,Latte,None,Small,QRPh,Take Out,187.22,1,4.7,2025-05-10 08:24:00,2025-05-10 08:28:42
+ORD 68833,Quezon City,Latte,Oat Milk,Small,Debit Card,Take Out,210.39,1,6.8,2025-01-08 14:32:00,2025-01-08 14:38:48
+ORD 96450,Makati,Americano,Soy Milk,Medium,Credit Card,Take Out,173.28,1,2.5,2025-04-23 11:00:00,2025-04-23 11:02:30
+ORD 35628,Taguig,Americano,None,Large,Maya,Dine In,174.94,2,2.4,2025-06-23 13:58:00,2025-06-23 14:00:24
+ORD 50664,Makati,Americano,None,Medium,Cash,Take Out,346.87,1,5.5,2025-03-07 18:13:00,2025-03-07 18:18:30
+ORD 19530,Pasig,Mocha,Whole Milk,Small,GCash,Take Out,242.61,1,5.3,2025-05-25 18:47:00,2025-05-25 18:52:18
+ORD 17898,Quezon City,Mocha,Oat Milk,Large,QRPh,Take Out,200.34,1,9.7,2025-02-22 15:01:00,2025-02-22 15:10:42
+ORD 25648,Quezon City,Espresso,None,Medium,GCash,Take Out,186.98,1,4.9,2025-01-29 15:58:00,2025-01-29 16:02:54
+ORD 46544,Quezon City,Mocha,Soy Milk,Medium,Cash,Take Out,291.88,3,10.4,2025-03-08 08:45:00,2025-03-08 08:55:24
+ORD 94455,Pasig,Americano,None,Small,Debit Card,Take Out,349.64,1,6.8,2025-01-20 17:22:00,2025-01-20 17:28:48
+ORD 48898,Manila,Cold Brew,Oat Milk,Medium,QRPh,Dine In,190.38,2,9.1,2025-05-25 14:25:00,2025-05-25 14:34:06
+ORD 14566,Makati,Mocha,Almond Milk,Small,Cash,Take Out,303.24,1,3.0,2025-01-11 08:15:00,2025-01-11 08:18:00
+ORD 24027,Quezon City,Latte,Oat Milk,Small,Credit Card,Take Out,209.92,1,13.8,2025-02-07 12:48:00,2025-02-07 13:01:48
+ORD 27113,Quezon City,Cappuccino,Almond Milk,Small,Cash,Dine In,160.8,1,7.3,2025-03-02 15:34:00,2025-03-02 15:41:18
+ORD 37248,Manila,Americano,Whole Milk,Medium,Credit Card,Take Out,248.4,1,14.3,2025-04-24 18:37:00,2025-04-24 18:51:18
+ORD 70513,Makati,Espresso,Soy Milk,Small,Debit Card,Take Out,151.63,2,2.1,2025-06-30 19:25:00,2025-06-30 19:27:06
+ORD 88811,Taguig,Latte,None,Large,Credit Card,Dine In,160.62,1,2.5,2025-01-25 10:00:00,2025-01-25 10:02:30
+ORD 14169,Pasig,Americano,Oat Milk,Small,Maya,Take Out,317.87,1,7.0,2025-06-09 09:39:00,2025-06-09 09:46:00
+ORD 78581,Manila,Latte,Soy Milk,Large,GCash,Dine In,330.2,1,10.8,2025-04-08 07:31:00,2025-04-08 07:41:48
+ORD 66207,Manila,Americano,Oat Milk,Small,Debit Card,Take Out,161.31,2,14.0,2025-01-26 10:58:00,2025-01-26 11:12:00
+ORD 55254,Quezon City,Espresso,Soy Milk,Small,Debit Card,Dine In,279.93,1,7.8,2025-05-25 17:21:00,2025-05-25 17:28:48
+ORD 92412,Makati,Cappuccino,Oat Milk,Small,Cash,Dine In,132.85,1,7.2,2025-06-13 10:09:00,2025-06-13 10:16:12
+ORD 18778,Makati,Latte,Almond Milk,Large,Cash,Take Out,165.9,1,9.2,2025-06-29 12:26:00,2025-06-29 12:35:12
+ORD 24456,Taguig,Cold Brew,Whole Milk,Small,Cash,Take Out,203.58,1,8.0,2025-02-07 11:44:00,2025-02-07 11:52:00
+ORD 83909,Manila,Matcha,Almond Milk,Small,GCash,Dine In,143.98,1,11.6,2025-04-14 19:14:00,2025-04-14 19:25:36
+ORD 58069,Quezon City,Mocha,Whole Milk,Large,Debit Card,Take Out,147.01,1,7.4,2025-04-18 12:07:00,2025-04-18 12:14:24
+ORD 96013,Pasig,Latte,None,Large,Maya,Dine In,148.93,1,4.3,2025-03-16 20:36:00,2025-03-16 20:40:18
+ORD 15932,Pasig,Latte,Oat Milk,Small,QRPh,Dine In,216.89,2,7.2,2025-03-08 14:41:00,2025-03-08 14:48:12
+ORD 81363,Quezon City,Matcha,None,Small,GCash,Take Out,262.97,2,8.6,2025-02-04 16:13:00,2025-02-04 16:21:36
+ORD 74834,Pasig,Cold Brew,Soy Milk,Small,QRPh,Dine In,309.3,1,4.5,2025-04-22 12:42:00,2025-04-22 12:46:30
+ORD 68982,Quezon City,Mocha,Soy Milk,Medium,Credit Card,Take Out,174.53,3,9.5,2025-03-06 08:33:00,2025-03-06 08:42:30
+ORD 30829,Manila,Latte,None,Small,Cash,Dine In,272.32,2,11.0,2025-03-28 20:12:00,2025-03-28 20:23:00
+ORD 56726,Makati,Mocha,Soy Milk,Large,Cash,Delivery,278.28,1,14.8,2025-03-07 20:29:00,2025-03-07 20:43:48
+ORD 78137,Makati,Latte,Soy Milk,Medium,Credit Card,Dine In,236.36,1,6.3,2025-06-22 15:48:00,2025-06-22 15:54:18
+ORD 29552,Makati,Cappuccino,Almond Milk,Medium,Maya,Take Out,335.97,2,14.1,2025-05-22 20:48:00,2025-05-22 21:02:06
+ORD 28828,Quezon City,Cappuccino,Almond Milk,Large,Maya,Take Out,306.96,2,12.7,2025-05-09 08:45:00,2025-05-09 08:57:42
+ORD 88041,Makati,Cold Brew,None,Small,QRPh,Take Out,305.66,1,8.0,2025-01-07 17:57:00,2025-01-07 18:05:00
+ORD 74073,Quezon City,Cold Brew,Whole Milk,Medium,QRPh,Take Out,207.14,1,3.4,2025-04-26 15:55:00,2025-04-26 15:58:24
+ORD 75150,Makati,Matcha,Whole Milk,Small,Cash,Dine In,230.83,1,3.7,2025-06-18 16:44:00,2025-06-18 16:47:42
+ORD 95263,Quezon City,Latte,Soy Milk,Large,Credit Card,Dine In,254.74,2,5.6,2025-01-18 10:51:00,2025-01-18 10:56:36
+ORD 22434,Taguig,Cappuccino,Oat Milk,Large,GCash,Dine In,270.53,2,7.1,2025-04-29 15:40:00,2025-04-29 15:47:06
+ORD 40197,Manila,Espresso,Almond Milk,Medium,Maya,Take Out,148.91,2,2.3,2025-02-19 14:00:00,2025-02-19 14:02:18
+ORD 89382,Quezon City,Cold Brew,Almond Milk,Large,Cash,Dine In,126.68,1,12.1,2025-01-17 11:50:00,2025-01-17 12:02:06
+ORD 70766,Taguig,Latte,Whole Milk,Medium,Credit Card,Take Out,193.27,1,14.2,2025-06-08 18:14:00,2025-06-08 18:28:12
+ORD 78236,Pasig,Espresso,Soy Milk,Large,QRPh,Take Out,182.3,3,7.6,2025-02-27 14:35:00,2025-02-27 14:42:36
+ORD 77655,Manila,Cappuccino,Oat Milk,Large,QRPh,Take Out,293.96,2,2.5,2025-03-24 09:14:00,2025-03-24 09:16:30
+ORD 98014,Makati,Cold Brew,Soy Milk,Medium,Debit Card,Take Out,267.83,2,9.2,2025-03-27 14:02:00,2025-03-27 14:11:12
+ORD 25213,Manila,Cold Brew,Soy Milk,Medium,QRPh,Dine In,138.3,1,7.4,2025-05-02 09:19:00,2025-05-02 09:26:24
+ORD 41966,Quezon City,Latte,None,Large,Cash,Dine In,129.26,1,14.7,2025-03-17 19:38:00,2025-03-17 19:52:42
+ORD 35549,Taguig,Cold Brew,Whole Milk,Small,Maya,Dine In,121.08,2,6.8,2025-06-09 14:58:00,2025-06-09 15:04:48
+ORD 77241,Taguig,Americano,None,Medium,QRPh,Delivery,269.27,1,10.7,2025-03-08 17:28:00,2025-03-08 17:38:42
+ORD 59872,Quezon City,Cappuccino,None,Large,Maya,Dine In,310.66,1,11.1,2025-05-13 12:25:00,2025-05-13 12:36:06
+ORD 72533,Quezon City,Mocha,Oat Milk,Large,Cash,Take Out,304.49,1,14.2,2025-02-17 20:10:00,2025-02-17 20:24:12
+ORD 88382,Quezon City,Espresso,Almond Milk,Medium,Debit Card,Delivery,314.87,3,2.4,2025-05-22 12:06:00,2025-05-22 12:08:24
+ORD 31679,Pasig,Latte,Oat Milk,Medium,Credit Card,Dine In,185.32,1,9.1,2025-05-02 11:38:00,2025-05-02 11:47:06
+ORD 88600,Makati,Matcha,Almond Milk,Small,Cash,Take Out,217.91,1,3.5,2025-02-10 09:04:00,2025-02-10 09:07:30
+ORD 17156,Manila,Latte,None,Large,GCash,Dine In,306.34,3,8.0,2025-01-10 12:24:00,2025-01-10 12:32:00
+ORD 18175,Pasig,Cappuccino,Soy Milk,Large,Debit Card,Take Out,317.15,1,12.4,2025-05-12 15:20:00,2025-05-12 15:32:24
+ORD 65041,Pasig,Espresso,Almond Milk,Medium,GCash,Take Out,124.34,1,9.0,2025-02-19 09:57:00,2025-02-19 10:06:00
+ORD 75005,Pasig,Cold Brew,Oat Milk,Medium,QRPh,Take Out,319.27,1,4.7,2025-01-17 10:19:00,2025-01-17 10:23:42
+ORD 64355,Pasig,Cappuccino,Soy Milk,Large,GCash,Dine In,343.25,1,5.5,2025-04-24 12:06:00,2025-04-24 12:11:30
+ORD 95754,Pasig,Mocha,Almond Milk,Medium,QRPh,Take Out,345.07,1,4.4,2025-02-13 19:25:00,2025-02-13 19:29:24
+ORD 27094,Manila,Mocha,Almond Milk,Small,Maya,Take Out,307.59,1,2.1,2025-03-28 14:11:00,2025-03-28 14:13:06
+ORD 81477,Quezon City,Cappuccino,Whole Milk,Medium,Debit Card,Dine In,137.31,1,3.2,2025-01-08 14:15:00,2025-01-08 14:18:12
+ORD 29847,Manila,Matcha,Whole Milk,Medium,QRPh,Dine In,264.48,1,2.1,2025-03-31 09:08:00,2025-03-31 09:10:06
+ORD 84734,Makati,Mocha,Almond Milk,Medium,Debit Card,Dine In,330.57,1,5.7,2025-05-20 20:05:00,2025-05-20 20:10:42
+ORD 12917,Pasig,Cold Brew,Almond Milk,Large,Maya,Take Out,168.18,1,4.0,2025-06-16 14:32:00,2025-06-16 14:36:00
+ORD 18347,Pasig,Cold Brew,None,Medium,Debit Card,Dine In,173.7,1,13.7,2025-04-07 10:40:00,2025-04-07 10:53:42
+ORD 53647,Manila,Latte,Oat Milk,Medium,Debit Card,Take Out,288.27,1,5.2,2025-02-14 10:21:00,2025-02-14 10:26:12
+ORD 30191,Makati,Matcha,Oat Milk,Medium,GCash,Dine In,345.78,1,9.7,2025-06-21 16:35:00,2025-06-21 16:44:42
+ORD 84482,Manila,Matcha,Soy Milk,Medium,Maya,Take Out,333.16,1,2.1,2025-05-20 07:26:00,2025-05-20 07:28:06
+ORD 97238,Quezon City,Cold Brew,Whole Milk,Medium,Debit Card,Dine In,290.6,1,6.1,2025-04-28 15:47:00,2025-04-28 15:53:06
+ORD 89262,Makati,Matcha,Oat Milk,Large,Cash,Take Out,158.75,1,10.6,2025-03-06 12:03:00,2025-03-06 12:13:36
+ORD 23810,Taguig,Americano,Whole Milk,Small,Cash,Delivery,240.9,1,5.2,2025-01-27 14:34:00,2025-01-27 14:39:12
+ORD 27494,Taguig,Latte,Whole Milk,Small,Credit Card,Dine In,270.65,1,6.2,2025-01-28 08:29:00,2025-01-28 08:35:12
+ORD 31950,Quezon City,Cappuccino,Oat Milk,Large,GCash,Take Out,183.07,1,10.8,2025-02-18 12:48:00,2025-02-18 12:58:48
+ORD 37368,Manila,Mocha,Oat Milk,Small,Debit Card,Take Out,276.67,1,14.5,2025-05-12 09:04:00,2025-05-12 09:18:30
+ORD 82758,Pasig,Matcha,None,Large,Debit Card,Dine In,180.98,2,5.5,2025-05-20 11:26:00,2025-05-20 11:31:30
+ORD 64049,Manila,Americano,Oat Milk,Small,Credit Card,Dine In,254.3,1,3.5,2025-03-14 18:20:00,2025-03-14 18:23:30
+ORD 98693,Manila,Espresso,Whole Milk,Medium,Maya,Take Out,120.13,1,9.2,2025-05-02 12:48:00,2025-05-02 12:57:12
+ORD 52393,Manila,Mocha,Soy Milk,Large,Maya,Take Out,170.46,1,13.4,2025-05-01 09:05:00,2025-05-01 09:18:24
+ORD 58349,Manila,Latte,Soy Milk,Medium,GCash,Dine In,333.12,1,10.1,2025-05-17 17:18:00,2025-05-17 17:28:06
+ORD 21358,Makati,Matcha,Soy Milk,Large,Debit Card,Dine In,241.49,3,3.3,2025-03-25 15:43:00,2025-03-25 15:46:18
+ORD 48401,Taguig,Latte,Whole Milk,Medium,GCash,Dine In,181.01,1,6.7,2025-03-03 12:24:00,2025-03-03 12:30:42
+ORD 28638,Pasig,Cappuccino,Whole Milk,Large,QRPh,Take Out,292.3,1,11.7,2025-01-20 12:07:00,2025-01-20 12:18:42
+ORD 85743,Pasig,Cappuccino,Soy Milk,Medium,Maya,Dine In,295.59,1,8.4,2025-05-16 07:05:00,2025-05-16 07:13:24
+ORD 85948,Pasig,Cold Brew,None,Large,QRPh,Delivery,253.26,3,4.4,2025-02-11 13:48:00,2025-02-11 13:52:24
+ORD 22519,Pasig,Matcha,None,Medium,Credit Card,Take Out,134.49,1,7.9,2025-06-04 14:02:00,2025-06-04 14:09:54
+ORD 99526,Makati,Matcha,Almond Milk,Medium,Maya,Take Out,221.04,1,7.1,2025-03-09 08:35:00,2025-03-09 08:42:06
+ORD 35608,Manila,Latte,None,Small,Cash,Delivery,276.38,1,14.9,2025-04-17 15:23:00,2025-04-17 15:37:54
+ORD 19912,Makati,Cold Brew,Almond Milk,Medium,Cash,Take Out,219.8,1,8.2,2025-05-24 10:41:00,2025-05-24 10:49:12
+ORD 48977,Pasig,Mocha,Oat Milk,Large,Cash,Dine In,300.24,2,4.7,2025-06-01 14:27:00,2025-06-01 14:31:42
+ORD 82281,Quezon City,Cold Brew,Whole Milk,Small,GCash,Dine In,338.07,1,4.0,2025-02-01 09:48:00,2025-02-01 09:52:00
+ORD 76857,Manila,Matcha,Whole Milk,Medium,Maya,Dine In,258.64,1,5.6,2025-02-19 07:38:00,2025-02-19 07:43:36
+ORD 65502,Makati,Matcha,Whole Milk,Medium,GCash,Delivery,230.93,1,7.0,2025-05-24 14:51:00,2025-05-24 14:58:00
+ORD 19272,Pasig,Americano,Oat Milk,Small,GCash,Take Out,122.33,1,9.1,2025-05-17 08:49:00,2025-05-17 08:58:06
+ORD 21096,Pasig,Americano,Soy Milk,Medium,GCash,Take Out,165.29,1,3.3,2025-03-10 12:43:00,2025-03-10 12:46:18
+ORD 73512,Makati,Latte,None,Small,Debit Card,Take Out,251.24,2,11.9,2025-04-21 16:40:00,2025-04-21 16:51:54
+ORD 39236,Manila,Latte,Oat Milk,Medium,Maya,Delivery,209.84,2,9.0,2025-05-07 10:31:00,2025-05-07 10:40:00
+ORD 39437,Quezon City,Americano,Almond Milk,Medium,GCash,Take Out,214.3,2,6.9,2025-03-15 11:11:00,2025-03-15 11:17:54
+ORD 66314,Taguig,Cold Brew,Whole Milk,Large,QRPh,Dine In,266.42,1,6.4,2025-03-23 18:57:00,2025-03-23 19:03:24
+ORD 86391,Taguig,Cappuccino,Almond Milk,Small,QRPh,Take Out,179.88,1,12.1,2025-01-12 14:46:00,2025-01-12 14:58:06
+ORD 72319,Manila,Espresso,Oat Milk,Large,Credit Card,Take Out,148.92,1,10.5,2025-03-10 12:29:00,2025-03-10 12:39:30
+ORD 64940,Taguig,Mocha,Almond Milk,Large,Maya,Delivery,267.16,1,3.3,2025-04-14 20:34:00,2025-04-14 20:37:18
+ORD 72703,Manila,Latte,Soy Milk,Large,GCash,Dine In,189.24,1,4.4,2025-04-07 15:38:00,2025-04-07 15:42:24
+ORD 75863,Makati,Latte,Almond Milk,Large,Maya,Delivery,226.57,1,13.5,2025-06-26 17:49:00,2025-06-26 18:02:30
+ORD 74977,Pasig,Cappuccino,Soy Milk,Medium,Cash,Dine In,207.71,4,4.6,2025-05-28 11:13:00,2025-05-28 11:17:36
+ORD 70008,Pasig,Mocha,Oat Milk,Medium,Debit Card,Dine In,188.07,3,4.6,2025-03-13 19:29:00,2025-03-13 19:33:36
+ORD 56160,Taguig,Americano,Oat Milk,Large,Credit Card,Dine In,313.03,3,4.5,2025-01-13 15:57:00,2025-01-13 16:01:30
+ORD 19111,Manila,Espresso,None,Medium,Debit Card,Delivery,182.42,1,14.1,2025-03-16 09:15:00,2025-03-16 09:29:06
+ORD 76105,Taguig,Mocha,Oat Milk,Medium,Debit Card,Take Out,269.5,1,9.8,2025-06-13 17:13:00,2025-06-13 17:22:48
+ORD 44393,Quezon City,Cappuccino,Almond Milk,Medium,Cash,Dine In,126.44,1,13.7,2025-02-07 09:13:00,2025-02-07 09:26:42
+ORD 73336,Taguig,Latte,None,Medium,Debit Card,Take Out,267.6,1,2.6,2025-01-30 12:47:00,2025-01-30 12:49:36
+ORD 39654,Pasig,Mocha,Soy Milk,Large,Debit Card,Take Out,128.08,1,3.0,2025-01-20 12:04:00,2025-01-20 12:07:00
+ORD 70823,Quezon City,Americano,Almond Milk,Medium,QRPh,Delivery,316.65,3,2.6,2025-06-15 10:56:00,2025-06-15 10:58:36
+ORD 48420,Manila,Latte,Whole Milk,Large,Maya,Dine In,232.44,2,11.9,2025-01-27 08:54:00,2025-01-27 09:05:54
+ORD 19623,Pasig,Cold Brew,Oat Milk,Small,QRPh,Take Out,151.52,1,12.5,2025-01-05 08:42:00,2025-01-05 08:54:30
+ORD 84010,Makati,Cold Brew,Whole Milk,Small,Debit Card,Dine In,149.43,1,10.4,2025-02-23 13:06:00,2025-02-23 13:16:24
+ORD 39004,Quezon City,Latte,Soy Milk,Large,GCash,Take Out,256.99,1,14.0,2025-02-28 13:40:00,2025-02-28 13:54:00
+ORD 35635,Quezon City,Cold Brew,Oat Milk,Large,Debit Card,Take Out,222.71,1,8.5,2025-03-16 10:55:00,2025-03-16 11:03:30
+ORD 99568,Pasig,Cappuccino,Almond Milk,Small,Debit Card,Take Out,311.86,1,12.4,2025-06-10 14:35:00,2025-06-10 14:47:24
+ORD 36011,Quezon City,Latte,None,Small,Credit Card,Dine In,135.11,1,6.8,2025-04-06 09:34:00,2025-04-06 09:40:48
+ORD 73621,Taguig,Espresso,Almond Milk,Large,Maya,Take Out,228.87,1,4.9,2025-03-21 18:43:00,2025-03-21 18:47:54
+ORD 21733,Taguig,Matcha,None,Large,Credit Card,Dine In,268.76,1,9.6,2025-04-14 12:13:00,2025-04-14 12:22:36
+ORD 78551,Makati,Americano,Almond Milk,Medium,Debit Card,Dine In,178.54,1,8.5,2025-03-19 14:49:00,2025-03-19 14:57:30
+ORD 29352,Manila,Cappuccino,Whole Milk,Medium,Cash,Dine In,325.48,1,4.9,2025-02-05 14:56:00,2025-02-05 15:00:54
+ORD 19107,Taguig,Cold Brew,Almond Milk,Large,Maya,Dine In,138.27,1,6.0,2025-02-13 16:44:00,2025-02-13 16:50:00
+ORD 93225,Quezon City,Americano,Whole Milk,Large,GCash,Delivery,267.77,1,5.2,2025-01-22 16:47:00,2025-01-22 16:52:12
+ORD 98446,Quezon City,Cappuccino,Oat Milk,Medium,QRPh,Delivery,138.19,1,5.9,2025-06-05 15:25:00,2025-06-05 15:30:54
+ORD 72471,Quezon City,Espresso,Soy Milk,Large,QRPh,Take Out,281.24,1,2.6,2025-05-05 12:24:00,2025-05-05 12:26:36
+ORD 14096,Makati,Mocha,Almond Milk,Small,Credit Card,Take Out,196.28,4,11.8,2025-05-06 14:52:00,2025-05-06 15:03:48
+ORD 75750,Taguig,Espresso,Oat Milk,Small,Credit Card,Take Out,319.84,1,5.4,2025-05-24 09:43:00,2025-05-24 09:48:24
+ORD 67081,Manila,Cold Brew,Whole Milk,Medium,GCash,Dine In,349.99,2,12.1,2025-03-31 07:53:00,2025-03-31 08:05:06
+ORD 79238,Quezon City,Espresso,Almond Milk,Medium,Cash,Take Out,311.14,1,8.4,2025-04-19 11:08:00,2025-04-19 11:16:24
+ORD 57387,Manila,Cappuccino,Almond Milk,Medium,QRPh,Dine In,178.51,2,14.6,2025-04-27 08:30:00,2025-04-27 08:44:36
+ORD 46679,Taguig,Americano,Whole Milk,Large,Credit Card,Take Out,196.68,2,5.9,2025-06-30 18:55:00,2025-06-30 19:00:54
+ORD 53234,Makati,Cold Brew,None,Large,Cash,Take Out,150.05,1,4.6,2025-04-28 10:30:00,2025-04-28 10:34:36
+ORD 86029,Taguig,Cappuccino,Soy Milk,Medium,Cash,Dine In,302.82,1,4.5,2025-02-07 20:04:00,2025-02-07 20:08:30
+ORD 95262,Taguig,Latte,Soy Milk,Medium,Debit Card,Dine In,299.16,1,14.0,2025-06-10 16:56:00,2025-06-10 17:10:00
+ORD 15092,Manila,Mocha,Almond Milk,Small,QRPh,Dine In,237.14,1,11.1,2025-06-03 12:02:00,2025-06-03 12:13:06
+ORD 54262,Manila,Matcha,None,Medium,GCash,Dine In,152.3,1,9.1,2025-02-05 19:36:00,2025-02-05 19:45:06
+ORD 77288,Pasig,Americano,Whole Milk,Medium,Debit Card,Take Out,154.82,1,6.3,2025-03-16 15:32:00,2025-03-16 15:38:18
+ORD 97444,Manila,Latte,Oat Milk,Medium,Cash,Take Out,163.14,1,8.9,2025-05-31 17:06:00,2025-05-31 17:14:54
+ORD 35514,Quezon City,Mocha,Almond Milk,Small,Cash,Take Out,273.86,1,2.2,2025-01-10 13:07:00,2025-01-10 13:09:12
+ORD 91824,Quezon City,Americano,Whole Milk,Medium,Cash,Take Out,140.97,2,8.3,2025-04-06 19:18:00,2025-04-06 19:26:18
+ORD 87224,Manila,Matcha,Oat Milk,Medium,Cash,Take Out,137.28,2,2.7,2025-06-06 20:14:00,2025-06-06 20:16:42
+ORD 32726,Manila,Latte,Whole Milk,Small,Credit Card,Dine In,224.94,1,4.5,2025-01-23 20:31:00,2025-01-23 20:35:30
+ORD 71814,Quezon City,Matcha,Whole Milk,Medium,Debit Card,Take Out,189.02,3,7.4,2025-03-13 16:04:00,2025-03-13 16:11:24
+ORD 45467,Makati,Mocha,Oat Milk,Large,GCash,Delivery,308.26,1,13.7,2025-05-29 08:37:00,2025-05-29 08:50:42
+ORD 25836,Taguig,Mocha,Almond Milk,Large,Credit Card,Dine In,280.2,1,14.5,2025-06-01 16:37:00,2025-06-01 16:51:30
+ORD 93675,Makati,Matcha,Almond Milk,Medium,Maya,Take Out,228.23,2,13.9,2025-03-16 08:47:00,2025-03-16 09:00:54
+ORD 87059,Pasig,Cold Brew,None,Large,QRPh,Take Out,316.32,1,6.3,2025-06-04 17:15:00,2025-06-04 17:21:18
+ORD 12233,Makati,Cappuccino,None,Large,Debit Card,Dine In,269.85,3,10.4,2025-05-31 13:17:00,2025-05-31 13:27:24
+ORD 10418,Pasig,Cappuccino,None,Medium,QRPh,Delivery,229.68,1,5.9,2025-01-19 13:22:00,2025-01-19 13:27:54
+ORD 18050,Makati,Latte,Almond Milk,Large,Cash,Dine In,345.68,1,7.4,2025-01-30 20:10:00,2025-01-30 20:17:24
+ORD 81809,Pasig,Matcha,Soy Milk,Medium,GCash,Take Out,152.66,4,4.5,2025-03-09 12:14:00,2025-03-09 12:18:30
+ORD 28486,Taguig,Cappuccino,None,Large,GCash,Dine In,127.17,1,3.1,2025-03-24 19:59:00,2025-03-24 20:02:06
+ORD 42997,Manila,Americano,Soy Milk,Large,GCash,Dine In,156.84,1,9.3,2025-04-27 19:01:00,2025-04-27 19:10:18
+ORD 17476,Makati,Latte,Soy Milk,Small,Debit Card,Delivery,274.61,1,10.9,2025-04-21 14:28:00,2025-04-21 14:38:54
+ORD 73822,Manila,Espresso,None,Medium,Debit Card,Take Out,284.69,1,12.0,2025-04-07 07:40:00,2025-04-07 07:52:00
+ORD 52363,Manila,Mocha,Soy Milk,Small,Credit Card,Take Out,160.4,1,10.7,2025-02-12 07:58:00,2025-02-12 08:08:42
+ORD 86043,Pasig,Latte,Soy Milk,Large,Maya,Dine In,209.05,3,3.7,2025-03-25 20:08:00,2025-03-25 20:11:42
+ORD 61689,Taguig,Mocha,Soy Milk,Large,Credit Card,Dine In,259.34,1,14.3,2025-01-09 09:07:00,2025-01-09 09:21:18
+ORD 32782,Makati,Espresso,Whole Milk,Large,Cash,Dine In,331.23,1,2.3,2025-01-10 09:30:00,2025-01-10 09:32:18
+ORD 75499,Manila,Americano,Oat Milk,Small,Credit Card,Take Out,123.89,2,14.1,2025-03-26 16:13:00,2025-03-26 16:27:06
+ORD 39439,Pasig,Cappuccino,Oat Milk,Large,QRPh,Take Out,166.65,1,13.9,2025-01-25 15:00:00,2025-01-25 15:13:54
+ORD 55280,Makati,Americano,Almond Milk,Large,Debit Card,Dine In,275.29,1,9.8,2025-06-20 18:09:00,2025-06-20 18:18:48
+ORD 37312,Makati,Mocha,Oat Milk,Small,Cash,Take Out,177.07,1,2.1,2025-03-16 12:26:00,2025-03-16 12:28:06
+ORD 88055,Pasig,Cold Brew,None,Medium,Debit Card,Take Out,335.42,2,13.7,2025-02-05 10:21:00,2025-02-05 10:34:42
+ORD 84867,Quezon City,Cold Brew,Oat Milk,Large,Credit Card,Take Out,243.13,1,8.1,2025-02-25 16:30:00,2025-02-25 16:38:06
+ORD 50324,Pasig,Latte,Whole Milk,Large,GCash,Dine In,161.06,2,13.0,2025-04-03 16:27:00,2025-04-03 16:40:00
+ORD 93555,Taguig,Cappuccino,Soy Milk,Large,GCash,Take Out,236.15,4,6.5,2025-05-20 11:02:00,2025-05-20 11:08:30
+ORD 71638,Quezon City,Espresso,Oat Milk,Large,Debit Card,Dine In,168.36,1,4.9,2025-02-06 15:15:00,2025-02-06 15:19:54
+ORD 96888,Pasig,Americano,Whole Milk,Large,Cash,Dine In,264.1,1,9.3,2025-01-23 12:25:00,2025-01-23 12:34:18
+ORD 97737,Pasig,Cappuccino,Whole Milk,Small,QRPh,Dine In,273.8,1,2.6,2025-05-11 08:38:00,2025-05-11 08:40:36
+ORD 86678,Makati,Cold Brew,Whole Milk,Large,Credit Card,Take Out,339.4,1,2.2,2025-05-15 20:55:00,2025-05-15 20:57:12
+ORD 49021,Quezon City,Cappuccino,Almond Milk,Medium,Credit Card,Take Out,219.98,1,9.7,2025-04-28 18:46:00,2025-04-28 18:55:42
+ORD 16256,Pasig,Espresso,Soy Milk,Small,GCash,Dine In,335.74,1,11.2,2025-01-18 08:23:00,2025-01-18 08:34:12
+ORD 78385,Manila,Mocha,Soy Milk,Small,Debit Card,Take Out,164.65,3,10.2,2025-05-02 16:38:00,2025-05-02 16:48:12
+ORD 37042,Quezon City,Matcha,None,Large,Maya,Take Out,256.08,1,4.2,2025-05-09 16:27:00,2025-05-09 16:31:12
+ORD 22522,Makati,Mocha,Soy Milk,Large,Debit Card,Delivery,225.53,1,4.5,2025-05-25 10:12:00,2025-05-25 10:16:30
+ORD 14048,Pasig,Latte,Whole Milk,Medium,Maya,Take Out,297.38,2,4.8,2025-06-06 14:54:00,2025-06-06 14:58:48
+ORD 61482,Manila,Mocha,None,Medium,Maya,Take Out,223.89,1,2.4,2025-06-10 08:53:00,2025-06-10 08:55:24
+ORD 90903,Manila,Cappuccino,Whole Milk,Medium,Cash,Dine In,238.75,1,11.0,2025-06-01 08:12:00,2025-06-01 08:23:00
+ORD 84173,Manila,Mocha,Oat Milk,Medium,Credit Card,Dine In,278.83,1,4.1,2025-02-15 09:29:00,2025-02-15 09:33:06
+ORD 31838,Makati,Americano,Almond Milk,Medium,GCash,Delivery,316.82,3,9.1,2025-03-12 18:05:00,2025-03-12 18:14:06
+ORD 92187,Makati,Cappuccino,Soy Milk,Large,Cash,Take Out,173.15,3,4.6,2025-06-28 11:42:00,2025-06-28 11:46:36
+ORD 86146,Taguig,Mocha,Soy Milk,Large,Credit Card,Take Out,269.61,2,6.7,2025-03-09 08:36:00,2025-03-09 08:42:42
+ORD 92828,Pasig,Espresso,Whole Milk,Medium,Credit Card,Take Out,183.1,1,11.0,2025-02-13 19:37:00,2025-02-13 19:48:00
+ORD 30711,Pasig,Cold Brew,None,Large,GCash,Delivery,275.59,1,14.4,2025-02-07 20:46:00,2025-02-07 21:00:24
+ORD 26129,Pasig,Americano,Almond Milk,Medium,Credit Card,Dine In,324.63,3,6.3,2025-01-26 16:49:00,2025-01-26 16:55:18
+ORD 69625,Manila,Cappuccino,None,Small,QRPh,Dine In,135.12,1,3.5,2025-03-07 12:17:00,2025-03-07 12:20:30
+ORD 28321,Pasig,Cold Brew,Whole Milk,Small,QRPh,Take Out,180.91,1,7.1,2025-02-11 11:45:00,2025-02-11 11:52:06
+ORD 99375,Pasig,Americano,Whole Milk,Medium,Debit Card,Take Out,301.27,1,10.9,2025-05-06 16:49:00,2025-05-06 16:59:54
+ORD 59394,Taguig,Cappuccino,Almond Milk,Small,Cash,Take Out,302.52,2,7.1,2025-03-28 11:51:00,2025-03-28 11:58:06
+ORD 54795,Pasig,Cappuccino,None,Small,QRPh,Take Out,322.42,1,6.6,2025-02-16 16:01:00,2025-02-16 16:07:36
+ORD 52858,Taguig,Latte,Oat Milk,Small,Credit Card,Dine In,122.91,1,14.9,2025-01-06 18:09:00,2025-01-06 18:23:54
+ORD 30996,Pasig,Cappuccino,Soy Milk,Medium,GCash,Take Out,301.23,1,9.5,2025-04-07 12:00:00,2025-04-07 12:09:30
+ORD 63656,Pasig,Espresso,Oat Milk,Medium,Debit Card,Delivery,244.76,1,13.8,2025-06-07 18:08:00,2025-06-07 18:21:48
+ORD 15785,Makati,Espresso,Almond Milk,Large,Credit Card,Dine In,175.89,2,12.9,2025-06-17 17:49:00,2025-06-17 18:01:54
+ORD 37240,Quezon City,Espresso,Almond Milk,Large,Debit Card,Take Out,285.67,2,12.3,2025-03-29 15:24:00,2025-03-29 15:36:18
+ORD 26904,Pasig,Cappuccino,None,Small,Cash,Take Out,170.01,1,11.4,2025-04-12 17:24:00,2025-04-12 17:35:24
+ORD 43342,Quezon City,Cappuccino,Whole Milk,Large,QRPh,Take Out,234.63,4,2.2,2025-04-11 16:38:00,2025-04-11 16:40:12
+ORD 24896,Quezon City,Cappuccino,Whole Milk,Medium,Maya,Take Out,150.4,1,13.5,2025-06-25 19:23:00,2025-06-25 19:36:30
+ORD 14381,Taguig,Latte,None,Large,Cash,Delivery,156.58,1,8.8,2025-01-11 12:38:00,2025-01-11 12:46:48
+ORD 52067,Quezon City,Latte,Soy Milk,Medium,Credit Card,Dine In,184.02,1,2.8,2025-06-05 20:19:00,2025-06-05 20:21:48
+ORD 62965,Quezon City,Espresso,Oat Milk,Medium,Debit Card,Take Out,221.81,1,12.0,2025-01-08 19:50:00,2025-01-08 20:02:00
+ORD 21761,Manila,Matcha,Almond Milk,Small,GCash,Take Out,333.63,1,2.7,2025-05-17 14:50:00,2025-05-17 14:52:42
+ORD 30066,Makati,Mocha,None,Large,Maya,Take Out,195.55,1,9.5,2025-05-13 18:02:00,2025-05-13 18:11:30
+ORD 32835,Taguig,Matcha,Soy Milk,Large,Credit Card,Take Out,184.04,2,7.8,2025-01-02 08:41:00,2025-01-02 08:48:48
+ORD 21922,Quezon City,Americano,Whole Milk,Medium,QRPh,Take Out,249.37,1,8.2,2025-06-06 12:58:00,2025-06-06 13:06:12
+ORD 28137,Makati,Cappuccino,Whole Milk,Large,Cash,Take Out,308.47,2,7.2,2025-01-10 17:51:00,2025-01-10 17:58:12
+ORD 75298,Manila,Matcha,Soy Milk,Large,GCash,Take Out,162.57,3,7.9,2025-04-20 12:12:00,2025-04-20 12:19:54
+ORD 83571,Pasig,Cold Brew,Whole Milk,Large,Cash,Take Out,213.86,1,6.6,2025-04-08 18:56:00,2025-04-08 19:02:36
+ORD 93458,Pasig,Espresso,None,Small,Maya,Dine In,202.35,1,9.1,2025-02-14 08:56:00,2025-02-14 09:05:06
+ORD 30157,Pasig,Matcha,Oat Milk,Small,Cash,Delivery,321.19,1,2.5,2025-03-01 19:25:00,2025-03-01 19:27:30
+ORD 39433,Quezon City,Americano,Whole Milk,Small,GCash,Take Out,213.5,1,14.0,2025-03-22 14:03:00,2025-03-22 14:17:00
+ORD 83166,Manila,Espresso,Soy Milk,Medium,GCash,Dine In,248.01,1,14.6,2025-06-10 17:23:00,2025-06-10 17:37:36
+ORD 35641,Pasig,Espresso,Almond Milk,Large,QRPh,Take Out,224.76,1,14.7,2025-02-23 09:55:00,2025-02-23 10:09:42
+ORD 66497,Taguig,Espresso,Soy Milk,Small,QRPh,Dine In,331.11,1,11.9,2025-03-11 15:16:00,2025-03-11 15:27:54
+ORD 68167,Makati,Mocha,None,Medium,Cash,Take Out,231.19,2,5.6,2025-06-15 11:33:00,2025-06-15 11:38:36
+ORD 72330,Makati,Matcha,Oat Milk,Medium,QRPh,Dine In,327.15,1,9.7,2025-03-24 08:46:00,2025-03-24 08:55:42
+ORD 71611,Quezon City,Americano,Whole Milk,Large,Cash,Take Out,202.43,1,10.2,2025-06-02 16:53:00,2025-06-02 17:03:12
+ORD 58231,Makati,Latte,Whole Milk,Small,Credit Card,Dine In,156.79,1,2.2,2025-03-17 18:49:00,2025-03-17 18:51:12
+ORD 92493,Makati,Americano,Whole Milk,Large,GCash,Take Out,187.97,1,13.1,2025-03-16 20:19:00,2025-03-16 20:32:06
+ORD 73932,Pasig,Espresso,Almond Milk,Small,Debit Card,Take Out,168.14,1,14.5,2025-03-10 13:09:00,2025-03-10 13:23:30
+ORD 33480,Taguig,Matcha,Soy Milk,Medium,GCash,Take Out,268.53,2,7.0,2025-01-02 15:16:00,2025-01-02 15:23:00
+ORD 86579,Taguig,Mocha,None,Small,Debit Card,Dine In,193.06,2,12.9,2025-05-08 10:32:00,2025-05-08 10:44:54
+ORD 79599,Makati,Cappuccino,Oat Milk,Large,Maya,Dine In,293.67,1,4.1,2025-03-10 14:05:00,2025-03-10 14:09:06
+ORD 42737,Makati,Espresso,None,Large,Maya,Dine In,333.7,1,8.5,2025-03-01 14:08:00,2025-03-01 14:16:30
+ORD 62288,Makati,Americano,Oat Milk,Medium,QRPh,Dine In,288.65,1,6.9,2025-06-20 16:06:00,2025-06-20 16:12:54
+ORD 54703,Manila,Cappuccino,Oat Milk,Small,Cash,Take Out,258.04,2,14.2,2025-03-17 11:49:00,2025-03-17 12:03:12
+ORD 57221,Makati,Matcha,Oat Milk,Medium,QRPh,Take Out,260.78,2,3.5,2025-06-20 17:21:00,2025-06-20 17:24:30
+ORD 40694,Manila,Espresso,Soy Milk,Medium,GCash,Take Out,287.97,3,7.4,2025-03-15 08:32:00,2025-03-15 08:39:24
+ORD 69559,Makati,Americano,Soy Milk,Small,GCash,Take Out,123.16,2,13.7,2025-05-27 15:16:00,2025-05-27 15:29:42
+ORD 53424,Manila,Cold Brew,Oat Milk,Small,Credit Card,Take Out,181.89,2,6.8,2025-05-08 20:33:00,2025-05-08 20:39:48
+ORD 62835,Quezon City,Cold Brew,Whole Milk,Small,Cash,Take Out,339.15,2,11.6,2025-06-27 20:22:00,2025-06-27 20:33:36
+ORD 64350,Manila,Cold Brew,None,Large,GCash,Take Out,326.08,1,9.9,2025-02-20 11:07:00,2025-02-20 11:16:54
+ORD 27120,Makati,Espresso,Almond Milk,Large,Credit Card,Dine In,326.27,1,7.4,2025-06-07 12:36:00,2025-06-07 12:43:24
+ORD 85958,Manila,Espresso,Oat Milk,Large,Maya,Dine In,290.59,1,14.9,2025-06-20 14:48:00,2025-06-20 15:02:54
+ORD 55033,Makati,Cold Brew,Soy Milk,Small,Maya,Dine In,308.51,1,10.5,2025-03-24 17:39:00,2025-03-24 17:49:30
+ORD 72426,Quezon City,Cappuccino,Whole Milk,Large,Debit Card,Dine In,175.94,1,11.6,2025-02-08 09:02:00,2025-02-08 09:13:36
+ORD 52565,Makati,Americano,Soy Milk,Large,Debit Card,Take Out,212.09,1,6.5,2025-05-18 14:05:00,2025-05-18 14:11:30
+ORD 17086,Quezon City,Espresso,Almond Milk,Large,Credit Card,Dine In,149.55,3,8.0,2025-03-18 20:07:00,2025-03-18 20:15:00
+ORD 43618,Quezon City,Cold Brew,Whole Milk,Large,QRPh,Dine In,128.95,1,4.8,2025-01-20 19:22:00,2025-01-20 19:26:48
+ORD 79541,Pasig,Latte,Soy Milk,Large,QRPh,Take Out,159.38,1,12.7,2025-05-19 07:46:00,2025-05-19 07:58:42
+ORD 30189,Quezon City,Americano,Whole Milk,Medium,Maya,Take Out,215.12,1,5.0,2025-05-12 13:05:00,2025-05-12 13:10:00
+ORD 49598,Makati,Matcha,Oat Milk,Medium,QRPh,Take Out,280.91,1,9.3,2025-05-11 11:18:00,2025-05-11 11:27:18
+ORD 78255,Manila,Matcha,Soy Milk,Medium,Debit Card,Take Out,301.58,3,7.9,2025-01-05 12:00:00,2025-01-05 12:07:54
+ORD 28082,Manila,Matcha,None,Small,Maya,Take Out,162.14,4,12.5,2025-04-25 09:40:00,2025-04-25 09:52:30
+ORD 89996,Makati,Latte,Almond Milk,Medium,Maya,Dine In,282.66,1,5.3,2025-03-06 16:23:00,2025-03-06 16:28:18
+ORD 31828,Pasig,Matcha,None,Medium,Maya,Take Out,339.91,1,14.8,2025-03-05 15:33:00,2025-03-05 15:47:48
+ORD 66682,Makati,Latte,Oat Milk,Large,GCash,Dine In,300.36,1,6.7,2025-02-26 07:59:00,2025-02-26 08:05:42
+ORD 71123,Taguig,Cold Brew,Oat Milk,Large,QRPh,Take Out,185.14,2,11.6,2025-01-20 13:25:00,2025-01-20 13:36:36
+ORD 61489,Pasig,Cappuccino,Soy Milk,Small,GCash,Dine In,335.81,2,6.9,2025-05-08 15:36:00,2025-05-08 15:42:54
+ORD 62027,Manila,Matcha,Oat Milk,Medium,QRPh,Take Out,289.48,3,13.3,2025-02-19 19:30:00,2025-02-19 19:43:18
+ORD 46518,Quezon City,Matcha,Oat Milk,Small,Credit Card,Take Out,333.4,1,6.6,2025-06-10 08:19:00,2025-06-10 08:25:36
+ORD 81227,Quezon City,Espresso,Soy Milk,Large,Credit Card,Take Out,267.88,1,8.4,2025-04-01 12:44:00,2025-04-01 12:52:24
+ORD 92415,Quezon City,Cold Brew,Oat Milk,Medium,GCash,Take Out,235.54,1,8.8,2025-06-07 16:11:00,2025-06-07 16:19:48
+ORD 41873,Manila,Matcha,Oat Milk,Small,Cash,Take Out,326.31,1,12.8,2025-01-01 18:41:00,2025-01-01 18:53:48
+ORD 91505,Manila,Mocha,None,Small,QRPh,Take Out,135.49,1,11.0,2025-06-05 10:22:00,2025-06-05 10:33:00
+ORD 32133,Manila,Cold Brew,Whole Milk,Small,Debit Card,Take Out,273.46,1,13.6,2025-06-19 09:06:00,2025-06-19 09:19:36
+ORD 10405,Quezon City,Mocha,Soy Milk,Large,Credit Card,Take Out,228.91,1,5.9,2025-05-25 16:48:00,2025-05-25 16:53:54
+ORD 95065,Taguig,Cold Brew,Almond Milk,Small,Maya,Take Out,243.79,2,5.8,2025-02-20 19:34:00,2025-02-20 19:39:48
+ORD 51021,Makati,Cappuccino,Whole Milk,Medium,Debit Card,Dine In,149.42,2,14.0,2025-05-01 09:34:00,2025-05-01 09:48:00
+ORD 82820,Pasig,Cappuccino,Soy Milk,Medium,GCash,Take Out,224.92,2,6.1,2025-06-28 12:17:00,2025-06-28 12:23:06
+ORD 24449,Taguig,Americano,None,Small,Credit Card,Dine In,206.36,2,4.9,2025-01-04 15:44:00,2025-01-04 15:48:54
+ORD 31791,Manila,Cappuccino,Almond Milk,Small,Debit Card,Take Out,166.57,1,12.5,2025-02-06 14:03:00,2025-02-06 14:15:30
+ORD 18916,Pasig,Cold Brew,Almond Milk,Medium,Maya,Take Out,228.27,1,5.6,2025-05-11 19:16:00,2025-05-11 19:21:36
+ORD 38399,Manila,Cappuccino,Almond Milk,Large,Cash,Take Out,244.56,1,12.1,2025-05-14 09:41:00,2025-05-14 09:53:06
+ORD 33864,Makati,Espresso,Almond Milk,Large,QRPh,Take Out,268.93,1,14.7,2025-03-24 10:18:00,2025-03-24 10:32:42
+ORD 99431,Taguig,Americano,Almond Milk,Large,Debit Card,Dine In,338.88,2,7.2,2025-04-11 15:26:00,2025-04-11 15:33:12
+ORD 67833,Taguig,Americano,None,Medium,Credit Card,Take Out,273.17,1,9.3,2025-06-21 19:18:00,2025-06-21 19:27:18
+ORD 16956,Pasig,Americano,Whole Milk,Large,Cash,Take Out,307.04,2,6.9,2025-04-23 16:30:00,2025-04-23 16:36:54
+ORD 11482,Taguig,Americano,Almond Milk,Medium,Debit Card,Dine In,240.95,1,10.4,2025-06-29 12:27:00,2025-06-29 12:37:24
+ORD 36038,Quezon City,Latte,Whole Milk,Medium,Debit Card,Dine In,153.85,1,3.1,2025-02-27 12:53:00,2025-02-27 12:56:06
+ORD 71134,Manila,Americano,Almond Milk,Medium,GCash,Dine In,330.73,1,3.7,2025-06-16 13:28:00,2025-06-16 13:31:42
+ORD 71868,Pasig,Cold Brew,Oat Milk,Medium,Maya,Dine In,151.63,1,3.6,2025-02-05 19:10:00,2025-02-05 19:13:36
+ORD 33263,Manila,Cappuccino,Oat Milk,Large,Debit Card,Dine In,168.92,1,3.8,2025-03-29 09:53:00,2025-03-29 09:56:48
+ORD 21877,Manila,Latte,None,Large,QRPh,Dine In,169.01,2,14.3,2025-04-30 14:57:00,2025-04-30 15:11:18
+ORD 67566,Quezon City,Cappuccino,Whole Milk,Medium,Maya,Delivery,242.33,1,11.9,2025-01-31 09:12:00,2025-01-31 09:23:54
+ORD 98400,Quezon City,Latte,Soy Milk,Large,Debit Card,Take Out,258.25,1,9.3,2025-04-06 14:17:00,2025-04-06 14:26:18
+ORD 65417,Makati,Latte,Almond Milk,Large,GCash,Take Out,211.08,1,13.0,2025-01-20 13:16:00,2025-01-20 13:29:00
+ORD 56369,Makati,Mocha,Soy Milk,Large,Debit Card,Dine In,291.2,1,6.3,2025-05-23 11:34:00,2025-05-23 11:40:18
+ORD 35568,Quezon City,Americano,Almond Milk,Small,QRPh,Dine In,151.44,1,14.1,2025-04-25 19:41:00,2025-04-25 19:55:06
+ORD 21234,Manila,Latte,Oat Milk,Medium,Credit Card,Dine In,304.02,4,14.7,2025-06-24 16:58:00,2025-06-24 17:12:42
+ORD 60593,Manila,Cappuccino,None,Large,Debit Card,Dine In,265.5,2,5.9,2025-04-25 09:46:00,2025-04-25 09:51:54
+ORD 92353,Manila,Mocha,Oat Milk,Large,Cash,Take Out,141.69,1,7.0,2025-01-25 12:27:00,2025-01-25 12:34:00
+ORD 25616,Taguig,Cold Brew,Almond Milk,Large,Maya,Dine In,219.84,1,8.1,2025-05-20 12:04:00,2025-05-20 12:12:06
+ORD 54547,Taguig,Americano,Soy Milk,Large,Maya,Dine In,168.04,2,3.2,2025-01-28 18:58:00,2025-01-28 19:01:12
+ORD 60319,Pasig,Cappuccino,Oat Milk,Large,QRPh,Take Out,164.27,1,9.0,2025-03-05 18:40:00,2025-03-05 18:49:00
+ORD 13226,Pasig,Cappuccino,Whole Milk,Medium,Debit Card,Take Out,130.62,1,6.5,2025-03-14 09:56:00,2025-03-14 10:02:30
+ORD 81457,Quezon City,Cold Brew,Whole Milk,Medium,QRPh,Dine In,347.19,1,2.5,2025-01-31 15:44:00,2025-01-31 15:46:30
+ORD 68254,Makati,Matcha,None,Large,QRPh,Dine In,334.19,1,14.4,2025-04-15 10:26:00,2025-04-15 10:40:24
+ORD 95669,Manila,Cappuccino,Almond Milk,Small,Maya,Dine In,313.46,1,13.3,2025-04-17 14:42:00,2025-04-17 14:55:18
+ORD 47186,Pasig,Cold Brew,Oat Milk,Small,QRPh,Take Out,349.32,1,2.7,2025-01-13 12:04:00,2025-01-13 12:06:42
+ORD 98099,Taguig,Espresso,Almond Milk,Small,Credit Card,Take Out,172.4,1,12.9,2025-06-03 20:37:00,2025-06-03 20:49:54
+ORD 46260,Manila,Matcha,None,Small,Credit Card,Take Out,207.97,1,14.8,2025-01-20 11:44:00,2025-01-20 11:58:48
+ORD 27541,Quezon City,Matcha,Almond Milk,Large,GCash,Dine In,326.47,2,6.7,2025-06-06 11:28:00,2025-06-06 11:34:42
+ORD 18405,Makati,Matcha,None,Large,Credit Card,Take Out,328.82,1,4.2,2025-05-20 08:44:00,2025-05-20 08:48:12
+ORD 92052,Pasig,Cappuccino,None,Medium,Maya,Take Out,338.18,1,7.6,2025-06-02 10:48:00,2025-06-02 10:55:36
+ORD 81704,Manila,Espresso,Almond Milk,Large,Debit Card,Take Out,277.29,1,11.5,2025-03-25 13:45:00,2025-03-25 13:56:30
+ORD 51339,Taguig,Matcha,Oat Milk,Small,Credit Card,Take Out,269.06,1,3.4,2025-03-04 08:30:00,2025-03-04 08:33:24
+ORD 39813,Makati,Matcha,Whole Milk,Medium,GCash,Dine In,164.96,1,8.5,2025-03-20 19:40:00,2025-03-20 19:48:30
+ORD 99889,Makati,Cappuccino,Soy Milk,Medium,Debit Card,Dine In,124.03,1,10.4,2025-05-26 17:27:00,2025-05-26 17:37:24
+ORD 47175,Makati,Cold Brew,None,Medium,Debit Card,Take Out,246.41,1,9.7,2025-06-12 20:57:00,2025-06-12 21:06:42
+ORD 31764,Pasig,Americano,Almond Milk,Large,QRPh,Dine In,205.57,1,11.7,2025-03-05 07:57:00,2025-03-05 08:08:42
+ORD 92363,Makati,Mocha,Soy Milk,Large,Credit Card,Dine In,277.64,2,5.8,2025-02-24 19:28:00,2025-02-24 19:33:48
+ORD 91580,Pasig,Americano,None,Small,Cash,Take Out,159.54,1,7.7,2025-05-04 10:33:00,2025-05-04 10:40:42
+ORD 94709,Pasig,Mocha,None,Small,QRPh,Dine In,298.12,1,9.7,2025-05-05 19:40:00,2025-05-05 19:49:42
+ORD 74140,Taguig,Mocha,Oat Milk,Large,GCash,Dine In,305.61,1,10.5,2025-02-13 20:30:00,2025-02-13 20:40:30
+ORD 60135,Manila,Espresso,Almond Milk,Medium,GCash,Dine In,222.69,1,6.3,2025-04-07 17:27:00,2025-04-07 17:33:18
+ORD 86822,Manila,Latte,Soy Milk,Small,QRPh,Take Out,207.87,2,4.3,2025-04-12 20:48:00,2025-04-12 20:52:18
+ORD 28319,Manila,Americano,Soy Milk,Medium,QRPh,Take Out,335.66,1,9.9,2025-02-03 12:17:00,2025-02-03 12:26:54
+ORD 57933,Pasig,Matcha,Soy Milk,Medium,GCash,Dine In,251.34,2,6.3,2025-06-11 14:17:00,2025-06-11 14:23:18
+ORD 85774,Manila,Cappuccino,Almond Milk,Small,GCash,Dine In,241.32,1,10.7,2025-06-19 18:28:00,2025-06-19 18:38:42
+ORD 53269,Makati,Mocha,Oat Milk,Medium,GCash,Dine In,299.39,1,12.1,2025-02-12 14:42:00,2025-02-12 14:54:06
+ORD 54547,Manila,Cappuccino,Soy Milk,Medium,Debit Card,Take Out,348.37,1,14.2,2025-06-01 10:03:00,2025-06-01 10:17:12
+ORD 29976,Makati,Matcha,Soy Milk,Small,GCash,Take Out,164.02,3,14.5,2025-03-17 14:05:00,2025-03-17 14:19:30
+ORD 81761,Taguig,Cappuccino,Almond Milk,Small,QRPh,Delivery,133.64,2,14.5,2025-04-23 07:44:00,2025-04-23 07:58:30
+ORD 97417,Makati,Mocha,Almond Milk,Large,Cash,Dine In,234.6,1,12.8,2025-01-14 15:11:00,2025-01-14 15:23:48
+ORD 80820,Taguig,Cold Brew,Oat Milk,Small,QRPh,Take Out,312.9,1,11.3,2025-01-17 09:34:00,2025-01-17 09:45:18
+ORD 26084,Taguig,Cappuccino,Oat Milk,Small,Credit Card,Dine In,221.22,1,14.1,2025-01-05 19:54:00,2025-01-05 20:08:06
+ORD 80804,Quezon City,Mocha,Oat Milk,Small,Cash,Dine In,313.94,3,8.5,2025-04-09 11:16:00,2025-04-09 11:24:30
+ORD 81799,Makati,Mocha,None,Large,Debit Card,Dine In,334.3,3,14.5,2025-05-23 20:51:00,2025-05-23 21:05:30
+ORD 30399,Quezon City,Mocha,Soy Milk,Medium,Maya,Dine In,333.14,1,2.3,2025-05-24 11:28:00,2025-05-24 11:30:18
+ORD 45580,Quezon City,Americano,None,Small,GCash,Dine In,333.44,1,7.5,2025-02-19 12:21:00,2025-02-19 12:28:30
+ORD 84844,Manila,Matcha,Whole Milk,Small,Cash,Delivery,149.79,2,4.8,2025-05-08 13:02:00,2025-05-08 13:06:48
+ORD 26032,Pasig,Americano,Whole Milk,Large,GCash,Take Out,212.51,2,3.5,2025-01-25 19:07:00,2025-01-25 19:10:30
+ORD 63774,Quezon City,Latte,None,Large,GCash,Delivery,165.3,1,3.9,2025-04-08 13:16:00,2025-04-08 13:19:54
+ORD 59614,Pasig,Espresso,Soy Milk,Small,GCash,Dine In,130.23,1,14.6,2025-06-06 14:48:00,2025-06-06 15:02:36
+ORD 54073,Quezon City,Latte,Oat Milk,Small,Credit Card,Take Out,173.77,1,10.9,2025-01-31 10:55:00,2025-01-31 11:05:54
+ORD 78683,Pasig,Espresso,Oat Milk,Large,Maya,Dine In,167.77,1,7.8,2025-04-21 17:53:00,2025-04-21 18:00:48
+ORD 32248,Pasig,Espresso,Oat Milk,Small,Cash,Take Out,307.43,4,11.9,2025-05-23 14:48:00,2025-05-23 14:59:54
+ORD 27584,Makati,Cold Brew,Oat Milk,Small,GCash,Take Out,133.1,2,12.9,2025-06-15 14:05:00,2025-06-15 14:17:54
+ORD 64893,Manila,Cappuccino,None,Medium,Maya,Delivery,346.61,2,14.8,2025-03-26 18:06:00,2025-03-26 18:20:48
+ORD 39277,Manila,Latte,None,Small,Maya,Take Out,213.74,1,7.9,2025-01-06 19:53:00,2025-01-06 20:00:54
+ORD 24417,Pasig,Americano,None,Large,GCash,Dine In,163.77,2,5.1,2025-02-25 12:04:00,2025-02-25 12:09:06
+ORD 96957,Quezon City,Mocha,Soy Milk,Small,Credit Card,Take Out,244.81,1,10.9,2025-04-15 15:54:00,2025-04-15 16:04:54
+ORD 84706,Quezon City,Mocha,Almond Milk,Medium,GCash,Dine In,295.61,4,9.3,2025-05-13 12:16:00,2025-05-13 12:25:18
+ORD 15826,Quezon City,Americano,None,Small,Maya,Dine In,256.95,1,14.4,2025-02-07 08:11:00,2025-02-07 08:25:24
+ORD 61137,Manila,Cold Brew,None,Small,QRPh,Dine In,234.15,3,2.4,2025-01-26 20:15:00,2025-01-26 20:17:24
+ORD 79085,Quezon City,Americano,None,Large,Maya,Take Out,154.12,3,12.5,2025-01-26 08:53:00,2025-01-26 09:05:30
+ORD 21372,Makati,Cappuccino,None,Medium,Credit Card,Dine In,240.68,1,5.8,2025-05-11 09:29:00,2025-05-11 09:34:48
+ORD 20405,Quezon City,Espresso,Almond Milk,Medium,QRPh,Take Out,133.83,2,7.3,2025-04-28 10:42:00,2025-04-28 10:49:18
+ORD 45712,Manila,Mocha,None,Large,QRPh,Take Out,251.68,2,12.7,2025-06-09 20:41:00,2025-06-09 20:53:42
+ORD 36967,Manila,Cappuccino,Whole Milk,Large,QRPh,Take Out,248.29,3,3.6,2025-01-06 11:57:00,2025-01-06 12:00:36
+ORD 10413,Taguig,Cold Brew,Oat Milk,Small,GCash,Dine In,262.02,4,8.0,2025-01-24 17:33:00,2025-01-24 17:41:00
+ORD 71382,Quezon City,Mocha,Whole Milk,Large,QRPh,Dine In,252.2,1,2.3,2025-03-19 11:17:00,2025-03-19 11:19:18
+ORD 70165,Makati,Matcha,Oat Milk,Medium,Maya,Dine In,166.5,1,14.8,2025-04-30 19:48:00,2025-04-30 20:02:48
+ORD 24591,Quezon City,Latte,Whole Milk,Small,Cash,Dine In,197.65,2,3.5,2025-06-27 16:41:00,2025-06-27 16:44:30
+ORD 49394,Quezon City,Matcha,Soy Milk,Small,Credit Card,Take Out,260.79,2,9.1,2025-02-20 17:42:00,2025-02-20 17:51:06
+ORD 68459,Taguig,Cold Brew,Soy Milk,Small,Debit Card,Take Out,230.61,1,11.2,2025-02-28 07:00:00,2025-02-28 07:11:12
+ORD 89714,Makati,Cappuccino,None,Medium,GCash,Dine In,346.65,1,4.3,2025-05-12 11:23:00,2025-05-12 11:27:18
+ORD 20844,Taguig,Mocha,Whole Milk,Small,Cash,Take Out,167.64,2,5.7,2025-03-28 16:49:00,2025-03-28 16:54:42
+ORD 98018,Makati,Cold Brew,Whole Milk,Medium,Cash,Dine In,250.85,1,14.5,2025-01-17 13:48:00,2025-01-17 14:02:30
+ORD 45285,Makati,Americano,Soy Milk,Large,Maya,Take Out,172.37,1,14.9,2025-03-05 17:46:00,2025-03-05 18:00:54
+ORD 48780,Pasig,Latte,Oat Milk,Large,GCash,Take Out,306.7,3,13.4,2025-06-26 16:37:00,2025-06-26 16:50:24
+ORD 10833,Quezon City,Latte,Soy Milk,Medium,Cash,Dine In,302.34,1,4.5,2025-03-04 11:49:00,2025-03-04 11:53:30
+ORD 24916,Pasig,Americano,Almond Milk,Small,GCash,Take Out,155.51,2,9.2,2025-01-23 19:04:00,2025-01-23 19:13:12
+ORD 66195,Manila,Latte,Whole Milk,Small,Debit Card,Dine In,216.18,1,7.4,2025-04-15 19:02:00,2025-04-15 19:09:24
+ORD 76643,Quezon City,Latte,Almond Milk,Small,GCash,Take Out,334.4,2,2.3,2025-04-22 12:00:00,2025-04-22 12:02:18
+ORD 58579,Pasig,Mocha,None,Medium,QRPh,Take Out,335.53,3,6.7,2025-06-10 10:08:00,2025-06-10 10:14:42
+ORD 65870,Manila,Americano,Oat Milk,Medium,Credit Card,Dine In,267.7,2,12.9,2025-04-17 14:11:00,2025-04-17 14:23:54
+ORD 41407,Manila,Americano,Soy Milk,Small,QRPh,Dine In,193.83,1,7.2,2025-05-21 07:10:00,2025-05-21 07:17:12
+ORD 88434,Makati,Latte,Oat Milk,Small,Debit Card,Take Out,274.13,1,13.9,2025-05-30 14:30:00,2025-05-30 14:43:54
+ORD 89605,Taguig,Matcha,Oat Milk,Large,GCash,Dine In,123.79,1,12.8,2025-04-16 18:10:00,2025-04-16 18:22:48
+ORD 38076,Taguig,Cold Brew,Almond Milk,Medium,GCash,Take Out,344.45,1,8.3,2025-01-29 14:33:00,2025-01-29 14:41:18
+ORD 33306,Quezon City,Cold Brew,Soy Milk,Small,Debit Card,Dine In,267.33,1,2.3,2025-02-28 17:58:00,2025-02-28 18:00:18
+ORD 41526,Pasig,Espresso,Soy Milk,Small,GCash,Dine In,285.69,2,3.9,2025-02-11 17:09:00,2025-02-11 17:12:54
+ORD 46744,Quezon City,Cappuccino,Oat Milk,Medium,GCash,Take Out,329.82,3,10.3,2025-06-20 08:54:00,2025-06-20 09:04:18
+ORD 20998,Pasig,Espresso,None,Medium,Maya,Take Out,328.88,1,10.0,2025-03-10 07:53:00,2025-03-10 08:03:00
+ORD 49577,Manila,Matcha,None,Large,Credit Card,Take Out,245.77,1,10.1,2025-03-23 15:53:00,2025-03-23 16:03:06
+ORD 64731,Quezon City,Americano,Soy Milk,Small,GCash,Take Out,128.81,1,2.8,2025-01-31 11:18:00,2025-01-31 11:20:48
+ORD 33101,Manila,Cold Brew,None,Small,Debit Card,Take Out,256.64,1,8.4,2025-01-19 08:16:00,2025-01-19 08:24:24
+ORD 67765,Quezon City,Matcha,Almond Milk,Large,Debit Card,Take Out,236.26,2,13.5,2025-03-25 09:48:00,2025-03-25 10:01:30
+ORD 78737,Manila,Cappuccino,Soy Milk,Medium,Debit Card,Dine In,269.45,3,13.4,2025-02-10 08:10:00,2025-02-10 08:23:24
+ORD 95993,Quezon City,Latte,None,Medium,GCash,Take Out,264.66,1,11.2,2025-06-17 19:15:00,2025-06-17 19:26:12
+ORD 38836,Quezon City,Espresso,Almond Milk,Small,Credit Card,Dine In,242.07,1,12.7,2025-02-27 07:38:00,2025-02-27 07:50:42
+ORD 99527,Taguig,Cold Brew,Whole Milk,Medium,Credit Card,Take Out,319.05,1,7.0,2025-06-01 14:23:00,2025-06-01 14:30:00
+ORD 28762,Makati,Americano,Almond Milk,Large,GCash,Take Out,322.61,3,5.7,2025-06-01 09:26:00,2025-06-01 09:31:42
+ORD 68428,Taguig,Matcha,Whole Milk,Small,GCash,Dine In,312.34,2,6.6,2025-06-01 18:44:00,2025-06-01 18:50:36
+ORD 40711,Quezon City,Cold Brew,None,Large,Credit Card,Take Out,297.17,2,7.1,2025-01-07 08:10:00,2025-01-07 08:17:06
+ORD 50838,Pasig,Americano,Almond Milk,Small,Credit Card,Dine In,225.35,2,6.6,2025-05-05 18:23:00,2025-05-05 18:29:36
+ORD 69809,Taguig,Latte,Soy Milk,Small,GCash,Take Out,244.62,1,6.4,2025-02-17 19:47:00,2025-02-17 19:53:24
+ORD 37351,Manila,Cold Brew,Oat Milk,Large,Debit Card,Take Out,292.76,2,3.6,2025-04-23 20:58:00,2025-04-23 21:01:36
+ORD 15651,Taguig,Matcha,Whole Milk,Medium,QRPh,Dine In,276.25,3,12.9,2025-06-27 14:25:00,2025-06-27 14:37:54
+ORD 77777,Manila,Mocha,Soy Milk,Small,Maya,Delivery,177.74,2,8.8,2025-05-31 08:48:00,2025-05-31 08:56:48
+ORD 47094,Taguig,Cappuccino,None,Small,GCash,Delivery,181.8,2,10.4,2025-02-11 16:27:00,2025-02-11 16:37:24
+ORD 70309,Manila,Mocha,None,Medium,Maya,Take Out,181.99,1,8.8,2025-02-23 10:44:00,2025-02-23 10:52:48
+ORD 86296,Quezon City,Latte,None,Medium,Cash,Dine In,136.73,2,13.2,2025-02-15 16:59:00,2025-02-15 17:12:12
+ORD 49645,Makati,Espresso,Oat Milk,Medium,QRPh,Dine In,236.06,2,3.4,2025-04-14 07:07:00,2025-04-14 07:10:24
+ORD 61355,Makati,Mocha,None,Medium,Maya,Take Out,324.97,1,14.1,2025-04-03 12:51:00,2025-04-03 13:05:06
+ORD 98424,Quezon City,Americano,Whole Milk,Large,Maya,Dine In,171.57,1,5.1,2025-01-30 15:13:00,2025-01-30 15:18:06
+ORD 31309,Makati,Cappuccino,Almond Milk,Large,Maya,Take Out,185.06,1,11.8,2025-01-10 11:00:00,2025-01-10 11:11:48
+ORD 34428,Manila,Cold Brew,Soy Milk,Small,GCash,Dine In,335.3,1,11.4,2025-01-09 13:44:00,2025-01-09 13:55:24
+ORD 37746,Makati,Espresso,Whole Milk,Medium,Debit Card,Take Out,208.23,1,2.3,2025-01-12 07:48:00,2025-01-12 07:50:18
+ORD 21909,Quezon City,Cold Brew,None,Large,Debit Card,Delivery,262.9,1,5.9,2025-02-01 10:11:00,2025-02-01 10:16:54
+ORD 26507,Taguig,Latte,None,Large,Maya,Dine In,172.07,2,14.2,2025-01-17 10:03:00,2025-01-17 10:17:12
+ORD 14116,Pasig,Cappuccino,Almond Milk,Medium,QRPh,Dine In,123.03,2,7.4,2025-04-21 09:19:00,2025-04-21 09:26:24
+ORD 15455,Taguig,Espresso,Almond Milk,Medium,Maya,Take Out,332.6,1,4.3,2025-02-10 16:21:00,2025-02-10 16:25:18
+ORD 19249,Manila,Espresso,Almond Milk,Large,QRPh,Take Out,186.97,1,2.5,2025-06-13 16:55:00,2025-06-13 16:57:30
+ORD 94668,Quezon City,Americano,Soy Milk,Large,QRPh,Dine In,227.04,1,5.4,2025-06-09 07:07:00,2025-06-09 07:12:24
+ORD 18305,Pasig,Latte,None,Medium,Maya,Dine In,140.87,1,8.2,2025-06-20 08:29:00,2025-06-20 08:37:12
+ORD 20518,Quezon City,Mocha,Almond Milk,Medium,Cash,Take Out,295.79,1,6.2,2025-03-06 08:40:00,2025-03-06 08:46:12
+ORD 28923,Manila,Latte,None,Small,Credit Card,Delivery,125.35,1,4.5,2025-05-02 07:41:00,2025-05-02 07:45:30
+ORD 15682,Quezon City,Matcha,Oat Milk,Small,GCash,Take Out,171.04,2,7.5,2025-01-03 12:09:00,2025-01-03 12:16:30
+ORD 56744,Pasig,Americano,Whole Milk,Small,Debit Card,Take Out,274.84,1,10.1,2025-03-20 15:49:00,2025-03-20 15:59:06
+ORD 44549,Quezon City,Cappuccino,None,Large,Credit Card,Dine In,124.82,1,11.1,2025-06-18 21:00:00,2025-06-18 21:11:06
+ORD 71911,Makati,Cappuccino,Whole Milk,Large,Credit Card,Take Out,146.82,1,4.2,2025-05-01 18:43:00,2025-05-01 18:47:12
+ORD 56331,Quezon City,Americano,None,Medium,Credit Card,Take Out,270.36,1,13.4,2025-03-17 19:33:00,2025-03-17 19:46:24
+ORD 30393,Quezon City,Cold Brew,Soy Milk,Small,Cash,Dine In,348.84,2,14.8,2025-02-13 12:47:00,2025-02-13 13:01:48
+ORD 45654,Taguig,Cappuccino,Whole Milk,Medium,Credit Card,Take Out,145.6,1,4.0,2025-01-19 17:29:00,2025-01-19 17:33:00
+ORD 17906,Pasig,Espresso,Soy Milk,Medium,Cash,Take Out,179.12,1,5.3,2025-03-09 14:51:00,2025-03-09 14:56:18
+ORD 29559,Pasig,Cappuccino,Soy Milk,Medium,QRPh,Dine In,139.14,2,7.9,2025-05-08 11:01:00,2025-05-08 11:08:54
+ORD 52551,Manila,Americano,Almond Milk,Medium,Maya,Take Out,120.1,3,13.2,2025-05-05 09:43:00,2025-05-05 09:56:12
+ORD 79664,Manila,Cold Brew,Whole Milk,Small,Debit Card,Dine In,218.12,3,2.5,2025-06-14 14:55:00,2025-06-14 14:57:30
+ORD 62123,Pasig,Espresso,Soy Milk,Medium,GCash,Take Out,296.37,1,11.4,2025-06-28 19:49:00,2025-06-28 20:00:24
+ORD 24298,Quezon City,Mocha,Almond Milk,Large,Debit Card,Take Out,325.4,3,12.6,2025-05-28 16:40:00,2025-05-28 16:52:36
+ORD 94872,Makati,Matcha,Whole Milk,Small,Cash,Take Out,272.68,1,10.9,2025-02-26 18:59:00,2025-02-26 19:09:54
+ORD 26862,Manila,Americano,Soy Milk,Large,Cash,Dine In,324.31,1,11.0,2025-06-14 14:24:00,2025-06-14 14:35:00
+ORD 41316,Manila,Mocha,Oat Milk,Large,Credit Card,Dine In,128.91,1,7.8,2025-02-06 20:34:00,2025-02-06 20:41:48
+ORD 66435,Manila,Cappuccino,Almond Milk,Small,GCash,Delivery,243.3,1,13.3,2025-05-21 14:23:00,2025-05-21 14:36:18
+ORD 69909,Pasig,Espresso,Almond Milk,Small,Debit Card,Dine In,314.89,1,5.9,2025-04-07 08:08:00,2025-04-07 08:13:54
+ORD 18269,Pasig,Matcha,Soy Milk,Small,GCash,Dine In,303.17,2,7.8,2025-05-18 12:16:00,2025-05-18 12:23:48
+ORD 69431,Taguig,Americano,Soy Milk,Small,Debit Card,Dine In,347.74,1,2.2,2025-02-19 07:08:00,2025-02-19 07:10:12
+ORD 24687,Pasig,Mocha,Soy Milk,Large,Maya,Take Out,336.66,1,3.0,2025-04-27 14:01:00,2025-04-27 14:04:00
+ORD 61156,Makati,Espresso,Whole Milk,Medium,GCash,Take Out,284.58,2,7.4,2025-02-28 14:35:00,2025-02-28 14:42:24
+ORD 57106,Makati,Americano,Soy Milk,Small,GCash,Take Out,214.16,1,13.9,2025-06-22 20:51:00,2025-06-22 21:04:54
+ORD 85258,Makati,Mocha,Whole Milk,Medium,Cash,Dine In,300.24,1,13.9,2025-01-31 20:55:00,2025-01-31 21:08:54
+ORD 54482,Quezon City,Cappuccino,Soy Milk,Large,Cash,Dine In,196.51,1,15.0,2025-04-05 17:49:00,2025-04-05 18:04:00
+ORD 79803,Taguig,Cappuccino,Whole Milk,Small,Maya,Take Out,325.97,1,13.9,2025-03-25 09:17:00,2025-03-25 09:30:54
+ORD 80591,Taguig,Cold Brew,Oat Milk,Medium,Maya,Dine In,279.26,1,9.9,2025-02-10 15:05:00,2025-02-10 15:14:54
+ORD 83345,Makati,Cappuccino,Almond Milk,Large,Cash,Delivery,296.59,1,5.7,2025-02-10 17:13:00,2025-02-10 17:18:42
+ORD 50115,Makati,Matcha,Oat Milk,Medium,Debit Card,Delivery,205.29,1,4.0,2025-02-05 07:45:00,2025-02-05 07:49:00
+ORD 61627,Pasig,Cold Brew,Oat Milk,Large,Credit Card,Take Out,155.38,3,5.8,2025-04-06 16:55:00,2025-04-06 17:00:48
+ORD 38304,Pasig,Mocha,None,Large,Maya,Take Out,314.53,1,3.3,2025-06-25 15:14:00,2025-06-25 15:17:18
+ORD 49522,Quezon City,Americano,None,Large,GCash,Dine In,186.93,1,8.2,2025-03-17 19:47:00,2025-03-17 19:55:12
+ORD 53453,Makati,Latte,Whole Milk,Large,Maya,Dine In,139.48,1,3.3,2025-02-12 16:45:00,2025-02-12 16:48:18
+ORD 56697,Makati,Latte,None,Large,GCash,Dine In,295.47,1,9.0,2025-01-08 19:02:00,2025-01-08 19:11:00
+ORD 57691,Makati,Cold Brew,Soy Milk,Medium,Cash,Dine In,314.05,1,11.9,2025-06-21 07:02:00,2025-06-21 07:13:54
+ORD 83723,Makati,Matcha,None,Medium,GCash,Dine In,151.0,3,4.3,2025-05-17 19:34:00,2025-05-17 19:38:18
+ORD 14845,Pasig,Latte,Soy Milk,Medium,Credit Card,Take Out,287.42,2,14.1,2025-04-01 11:38:00,2025-04-01 11:52:06
+ORD 34949,Taguig,Americano,Soy Milk,Large,Debit Card,Dine In,304.3,2,11.4,2025-03-13 15:43:00,2025-03-13 15:54:24
+ORD 67212,Manila,Espresso,None,Large,Cash,Dine In,200.49,1,9.4,2025-01-24 16:26:00,2025-01-24 16:35:24
+ORD 83363,Taguig,Espresso,Almond Milk,Medium,QRPh,Take Out,241.83,2,4.7,2025-02-25 12:33:00,2025-02-25 12:37:42
+ORD 53074,Pasig,Espresso,Whole Milk,Small,GCash,Dine In,174.3,2,11.2,2025-03-04 13:12:00,2025-03-04 13:23:12
+ORD 81668,Makati,Espresso,Whole Milk,Medium,Credit Card,Dine In,259.24,1,9.0,2025-03-16 13:29:00,2025-03-16 13:38:00
+ORD 30151,Manila,Matcha,None,Large,GCash,Dine In,327.38,1,10.7,2025-05-05 19:34:00,2025-05-05 19:44:42
+ORD 52348,Pasig,Matcha,Soy Milk,Large,Debit Card,Dine In,212.79,1,4.6,2025-06-20 18:48:00,2025-06-20 18:52:36
+ORD 56225,Pasig,Mocha,None,Large,Cash,Delivery,254.81,1,13.6,2025-03-28 13:02:00,2025-03-28 13:15:36
+ORD 22951,Makati,Latte,None,Large,Debit Card,Dine In,157.3,1,10.2,2025-06-13 11:06:00,2025-06-13 11:16:12
+ORD 65236,Quezon City,Latte,Soy Milk,Medium,GCash,Dine In,246.2,2,6.0,2025-03-19 16:50:00,2025-03-19 16:56:00
+ORD 73589,Quezon City,Cappuccino,None,Small,Credit Card,Dine In,250.99,1,5.8,2025-01-03 20:47:00,2025-01-03 20:52:48
+ORD 19268,Pasig,Mocha,Almond Milk,Small,Cash,Delivery,291.51,3,2.2,2025-03-26 07:08:00,2025-03-26 07:10:12
+ORD 78382,Makati,Cold Brew,Soy Milk,Small,Maya,Delivery,206.42,1,9.0,2025-04-25 11:41:00,2025-04-25 11:50:00
+ORD 15479,Quezon City,Matcha,Whole Milk,Medium,GCash,Dine In,124.28,2,6.8,2025-06-03 12:39:00,2025-06-03 12:45:48
+ORD 30329,Pasig,Americano,Oat Milk,Medium,QRPh,Dine In,120.53,1,3.6,2025-03-14 07:42:00,2025-03-14 07:45:36
+ORD 75748,Quezon City,Latte,Almond Milk,Small,QRPh,Take Out,156.11,2,3.5,2025-01-17 20:05:00,2025-01-17 20:08:30
+ORD 10322,Pasig,Mocha,Soy Milk,Large,Maya,Take Out,311.04,4,12.8,2025-02-03 07:41:00,2025-02-03 07:53:48
+ORD 78667,Manila,Cappuccino,Almond Milk,Small,QRPh,Dine In,193.51,2,4.9,2025-01-19 11:03:00,2025-01-19 11:07:54
+ORD 80723,Taguig,Latte,Oat Milk,Small,Credit Card,Dine In,168.5,1,2.1,2025-05-07 11:14:00,2025-05-07 11:16:06
+ORD 32992,Taguig,Espresso,None,Small,Debit Card,Take Out,349.65,1,14.1,2025-01-25 16:24:00,2025-01-25 16:38:06
+ORD 73286,Makati,Espresso,Almond Milk,Medium,QRPh,Take Out,191.59,3,7.7,2025-06-27 18:06:00,2025-06-27 18:13:42
+ORD 42852,Quezon City,Espresso,Oat Milk,Small,GCash,Dine In,281.87,1,6.1,2025-06-12 20:19:00,2025-06-12 20:25:06
+ORD 10282,Makati,Americano,Almond Milk,Large,GCash,Take Out,148.57,1,4.6,2025-05-11 17:11:00,2025-05-11 17:15:36
+ORD 80186,Makati,Espresso,Oat Milk,Medium,Debit Card,Dine In,243.9,1,5.7,2025-05-22 17:51:00,2025-05-22 17:56:42
+ORD 68338,Makati,Espresso,Soy Milk,Small,Maya,Take Out,265.39,1,5.1,2025-03-27 20:46:00,2025-03-27 20:51:06
+ORD 25472,Pasig,Cold Brew,Almond Milk,Small,Cash,Take Out,327.56,1,13.5,2025-04-04 19:12:00,2025-04-04 19:25:30
+ORD 21848,Manila,Cold Brew,Almond Milk,Large,Maya,Dine In,323.97,1,7.8,2025-06-02 08:05:00,2025-06-02 08:12:48
+ORD 67896,Taguig,Cappuccino,Oat Milk,Small,GCash,Take Out,314.83,1,12.3,2025-04-04 17:30:00,2025-04-04 17:42:18
+ORD 45835,Taguig,Mocha,Almond Milk,Medium,GCash,Dine In,340.83,2,2.3,2025-04-26 13:47:00,2025-04-26 13:49:18
+ORD 71369,Taguig,Americano,Whole Milk,Large,GCash,Take Out,289.39,1,9.9,2025-01-25 10:28:00,2025-01-25 10:37:54
+ORD 89384,Manila,Latte,None,Large,Debit Card,Take Out,127.29,1,10.8,2025-01-10 13:36:00,2025-01-10 13:46:48
+ORD 85226,Quezon City,Latte,None,Large,Debit Card,Dine In,173.83,1,4.5,2025-05-30 10:56:00,2025-05-30 11:00:30
+ORD 64242,Manila,Americano,Oat Milk,Small,Maya,Dine In,256.92,2,6.2,2025-04-10 17:53:00,2025-04-10 17:59:12
+ORD 43931,Taguig,Mocha,Almond Milk,Medium,Credit Card,Dine In,293.13,2,3.9,2025-01-20 14:31:00,2025-01-20 14:34:54
+ORD 41482,Manila,Mocha,Whole Milk,Medium,QRPh,Take Out,288.85,2,12.3,2025-04-02 10:20:00,2025-04-02 10:32:18
+ORD 35749,Pasig,Americano,Almond Milk,Small,Debit Card,Dine In,267.18,1,7.8,2025-04-04 18:35:00,2025-04-04 18:42:48
+ORD 87424,Makati,Mocha,None,Medium,Maya,Take Out,262.51,1,3.8,2025-05-20 08:37:00,2025-05-20 08:40:48
+ORD 78625,Makati,Americano,Whole Milk,Medium,Credit Card,Take Out,342.88,2,12.2,2025-03-07 10:06:00,2025-03-07 10:18:12
+ORD 64406,Pasig,Matcha,None,Medium,Cash,Dine In,349.33,1,11.0,2025-04-23 13:12:00,2025-04-23 13:23:00
+ORD 48532,Pasig,Matcha,Almond Milk,Small,Credit Card,Take Out,307.24,3,13.5,2025-03-02 13:48:00,2025-03-02 14:01:30
+ORD 87472,Taguig,Cold Brew,Almond Milk,Large,QRPh,Dine In,323.18,1,10.8,2025-06-09 09:30:00,2025-06-09 09:40:48
+ORD 63056,Pasig,Matcha,None,Small,GCash,Delivery,151.58,1,12.4,2025-06-15 07:59:00,2025-06-15 08:11:24
+ORD 86963,Quezon City,Cappuccino,Soy Milk,Small,Cash,Dine In,140.31,1,10.8,2025-05-28 16:49:00,2025-05-28 16:59:48
+ORD 67021,Quezon City,Cappuccino,Oat Milk,Medium,GCash,Take Out,182.55,1,13.9,2025-04-11 18:17:00,2025-04-11 18:30:54
+ORD 27391,Makati,Latte,Oat Milk,Medium,Credit Card,Take Out,247.34,1,12.7,2025-03-01 08:29:00,2025-03-01 08:41:42
+ORD 89787,Quezon City,Mocha,Whole Milk,Small,Credit Card,Take Out,306.41,2,14.8,2025-06-21 17:55:00,2025-06-21 18:09:48
+ORD 42533,Quezon City,Espresso,Oat Milk,Large,Maya,Take Out,314.84,4,13.7,2025-05-15 17:03:00,2025-05-15 17:16:42
+ORD 27690,Pasig,Americano,Soy Milk,Medium,Debit Card,Dine In,208.56,1,6.9,2025-05-01 12:50:00,2025-05-01 12:56:54
+ORD 95801,Taguig,Matcha,Almond Milk,Large,Cash,Take Out,205.61,1,14.6,2025-05-16 15:15:00,2025-05-16 15:29:36
+ORD 41489,Pasig,Matcha,Oat Milk,Large,Maya,Take Out,146.63,1,11.3,2025-01-20 15:01:00,2025-01-20 15:12:18
+ORD 50424,Quezon City,Cold Brew,Oat Milk,Large,GCash,Take Out,178.69,1,8.7,2025-03-23 14:16:00,2025-03-23 14:24:42
+ORD 19488,Makati,Mocha,Soy Milk,Medium,GCash,Delivery,148.18,1,9.0,2025-06-21 08:40:00,2025-06-21 08:49:00
+ORD 93830,Pasig,Mocha,Soy Milk,Medium,Credit Card,Take Out,283.89,2,3.7,2025-04-30 19:31:00,2025-04-30 19:34:42
+ORD 85749,Pasig,Espresso,Soy Milk,Large,Maya,Dine In,315.0,1,12.2,2025-02-15 11:25:00,2025-02-15 11:37:12
+ORD 65993,Pasig,Espresso,Oat Milk,Small,Maya,Take Out,189.5,1,11.0,2025-05-29 14:18:00,2025-05-29 14:29:00
+ORD 67436,Manila,Cold Brew,Soy Milk,Medium,Credit Card,Dine In,121.4,1,12.8,2025-06-20 18:29:00,2025-06-20 18:41:48
+ORD 43146,Pasig,Americano,Soy Milk,Large,GCash,Take Out,227.25,1,7.6,2025-05-25 09:59:00,2025-05-25 10:06:36
+ORD 18028,Manila,Americano,Oat Milk,Large,Credit Card,Dine In,235.45,1,6.1,2025-05-16 12:43:00,2025-05-16 12:49:06
+ORD 47064,Quezon City,Latte,Soy Milk,Medium,Debit Card,Take Out,189.84,2,14.9,2025-03-19 08:53:00,2025-03-19 09:07:54
+ORD 47108,Manila,Latte,Oat Milk,Small,Debit Card,Take Out,344.52,2,9.8,2025-02-02 08:07:00,2025-02-02 08:16:48
+ORD 15317,Pasig,Matcha,Oat Milk,Large,Credit Card,Take Out,226.08,1,8.0,2025-04-15 13:02:00,2025-04-15 13:10:00
+ORD 85245,Quezon City,Mocha,Soy Milk,Large,GCash,Dine In,224.05,2,7.7,2025-02-16 13:20:00,2025-02-16 13:27:42
+ORD 72417,Taguig,Americano,Soy Milk,Large,GCash,Dine In,138.71,1,4.5,2025-04-04 13:55:00,2025-04-04 13:59:30
+ORD 19279,Pasig,Mocha,None,Large,Debit Card,Delivery,205.4,1,10.9,2025-01-08 13:25:00,2025-01-08 13:35:54
+ORD 80837,Manila,Latte,Almond Milk,Medium,Debit Card,Dine In,324.54,1,14.0,2025-05-03 09:24:00,2025-05-03 09:38:00
+ORD 48430,Pasig,Latte,Soy Milk,Large,Maya,Dine In,236.15,1,9.7,2025-02-03 08:35:00,2025-02-03 08:44:42
+ORD 48398,Quezon City,Espresso,Oat Milk,Small,Maya,Take Out,241.81,2,14.4,2025-06-16 13:25:00,2025-06-16 13:39:24
+ORD 35892,Manila,Latte,Whole Milk,Small,QRPh,Delivery,324.5,1,13.6,2025-01-28 19:18:00,2025-01-28 19:31:36
+ORD 84095,Quezon City,Cappuccino,Almond Milk,Small,Maya,Take Out,294.91,2,11.1,2025-05-30 08:09:00,2025-05-30 08:20:06
+ORD 14925,Makati,Matcha,Almond Milk,Large,GCash,Dine In,125.43,2,8.3,2025-05-28 11:18:00,2025-05-28 11:26:18
+ORD 55152,Manila,Americano,None,Large,Debit Card,Take Out,126.95,1,14.7,2025-03-26 17:13:00,2025-03-26 17:27:42
+ORD 17740,Makati,Espresso,Almond Milk,Medium,GCash,Delivery,296.64,1,10.2,2025-01-21 08:03:00,2025-01-21 08:13:12
+ORD 14804,Taguig,Cold Brew,None,Small,Credit Card,Dine In,177.16,1,11.9,2025-03-31 08:00:00,2025-03-31 08:11:54
+ORD 46710,Taguig,Cappuccino,Almond Milk,Medium,Debit Card,Dine In,211.37,1,13.3,2025-06-20 08:33:00,2025-06-20 08:46:18
+ORD 60617,Taguig,Matcha,Soy Milk,Small,Debit Card,Dine In,124.79,1,9.9,2025-05-15 07:06:00,2025-05-15 07:15:54
+ORD 12629,Quezon City,Latte,Soy Milk,Small,QRPh,Take Out,223.24,2,7.4,2025-04-18 17:57:00,2025-04-18 18:04:24
+ORD 48370,Quezon City,Latte,Almond Milk,Large,QRPh,Dine In,308.97,1,8.0,2025-03-05 09:27:00,2025-03-05 09:35:00
+ORD 46102,Taguig,Cold Brew,None,Small,GCash,Take Out,222.81,1,8.0,2025-03-08 08:53:00,2025-03-08 09:01:00
+ORD 63871,Makati,Mocha,Almond Milk,Small,Credit Card,Take Out,212.58,1,8.7,2025-03-07 09:36:00,2025-03-07 09:44:42
+ORD 78405,Taguig,Cappuccino,Whole Milk,Medium,Cash,Take Out,249.35,2,13.5,2025-01-23 18:30:00,2025-01-23 18:43:30
+ORD 72792,Pasig,Latte,None,Medium,Maya,Dine In,230.77,3,8.1,2025-02-14 12:25:00,2025-02-14 12:33:06
+ORD 26784,Pasig,Mocha,None,Small,Credit Card,Take Out,233.9,2,10.9,2025-01-08 17:08:00,2025-01-08 17:18:54
+ORD 28006,Manila,Cold Brew,None,Medium,Credit Card,Take Out,320.85,2,8.8,2025-02-10 20:58:00,2025-02-10 21:06:48
+ORD 83326,Pasig,Latte,Whole Milk,Small,Debit Card,Take Out,129.46,1,4.0,2025-02-26 16:36:00,2025-02-26 16:40:00
+ORD 65219,Pasig,Matcha,Soy Milk,Medium,GCash,Dine In,251.14,1,7.4,2025-05-12 20:44:00,2025-05-12 20:51:24
+ORD 88207,Manila,Americano,None,Medium,Debit Card,Dine In,130.14,1,5.1,2025-05-14 12:00:00,2025-05-14 12:05:06
+ORD 44351,Manila,Mocha,Soy Milk,Medium,Debit Card,Take Out,241.23,4,3.2,2025-06-04 19:25:00,2025-06-04 19:28:12
+ORD 44277,Pasig,Espresso,Soy Milk,Medium,Debit Card,Take Out,219.63,2,7.4,2025-04-27 08:38:00,2025-04-27 08:45:24
+ORD 32408,Pasig,Matcha,Oat Milk,Large,Maya,Take Out,237.47,1,2.6,2025-06-19 17:21:00,2025-06-19 17:23:36
+ORD 89849,Taguig,Cold Brew,Soy Milk,Medium,Maya,Take Out,238.47,3,12.1,2025-02-12 08:06:00,2025-02-12 08:18:06
+ORD 77395,Makati,Latte,None,Small,Credit Card,Take Out,322.13,2,6.7,2025-02-07 12:36:00,2025-02-07 12:42:42
+ORD 72318,Taguig,Latte,Almond Milk,Large,QRPh,Take Out,252.41,2,13.4,2025-05-01 07:53:00,2025-05-01 08:06:24
+ORD 74488,Makati,Matcha,Soy Milk,Large,Debit Card,Take Out,171.12,1,7.8,2025-01-23 09:18:00,2025-01-23 09:25:48
+ORD 18715,Makati,Cold Brew,Oat Milk,Small,Maya,Take Out,314.49,1,9.7,2025-03-15 19:28:00,2025-03-15 19:37:42
+ORD 48501,Taguig,Matcha,Whole Milk,Medium,QRPh,Dine In,323.04,1,10.9,2025-06-25 09:25:00,2025-06-25 09:35:54
+ORD 71843,Quezon City,Matcha,Oat Milk,Small,Maya,Delivery,318.96,2,10.6,2025-06-30 16:42:00,2025-06-30 16:52:36
+ORD 88790,Quezon City,Matcha,Oat Milk,Small,Cash,Dine In,281.97,2,10.9,2025-06-19 09:06:00,2025-06-19 09:16:54
+ORD 39924,Quezon City,Cappuccino,None,Small,GCash,Dine In,212.51,1,11.4,2025-05-05 12:37:00,2025-05-05 12:48:24
+ORD 98042,Quezon City,Latte,Soy Milk,Medium,QRPh,Take Out,206.5,2,12.6,2025-04-18 14:27:00,2025-04-18 14:39:36
+ORD 31146,Pasig,Cold Brew,Whole Milk,Medium,Maya,Delivery,245.52,1,10.2,2025-03-31 18:35:00,2025-03-31 18:45:12
+ORD 96901,Taguig,Americano,Almond Milk,Small,GCash,Dine In,236.36,2,13.0,2025-06-26 17:40:00,2025-06-26 17:53:00
+ORD 40800,Manila,Americano,Whole Milk,Large,Cash,Dine In,311.27,1,14.9,2025-03-12 13:01:00,2025-03-12 13:15:54
+ORD 76179,Taguig,Espresso,None,Medium,Credit Card,Dine In,336.27,1,4.0,2025-06-09 19:21:00,2025-06-09 19:25:00
+ORD 56213,Pasig,Latte,Almond Milk,Small,GCash,Take Out,221.73,2,3.2,2025-03-18 14:56:00,2025-03-18 14:59:12
+ORD 98762,Taguig,Cappuccino,Soy Milk,Large,Credit Card,Take Out,291.29,1,2.6,2025-02-24 08:26:00,2025-02-24 08:28:36
+ORD 74497,Manila,Cold Brew,Whole Milk,Medium,QRPh,Take Out,282.08,2,2.5,2025-01-21 11:42:00,2025-01-21 11:44:30
+ORD 96863,Manila,Cappuccino,Oat Milk,Medium,Cash,Delivery,161.61,1,2.8,2025-03-02 18:06:00,2025-03-02 18:08:48
+ORD 38938,Taguig,Cold Brew,Oat Milk,Small,GCash,Dine In,199.45,1,7.4,2025-01-28 12:21:00,2025-01-28 12:28:24
+ORD 85620,Taguig,Americano,Almond Milk,Medium,QRPh,Take Out,159.47,1,14.0,2025-05-28 11:22:00,2025-05-28 11:36:00
+ORD 62255,Quezon City,Espresso,Oat Milk,Large,GCash,Delivery,228.44,1,4.9,2025-04-20 11:42:00,2025-04-20 11:46:54
+ORD 31440,Taguig,Cappuccino,Whole Milk,Medium,QRPh,Take Out,204.82,1,11.8,2025-02-23 10:33:00,2025-02-23 10:44:48
+ORD 35305,Quezon City,Cappuccino,Oat Milk,Large,Credit Card,Take Out,233.79,4,2.4,2025-01-19 18:07:00,2025-01-19 18:09:24
+ORD 29541,Taguig,Latte,None,Small,Maya,Take Out,304.05,1,5.9,2025-05-30 11:16:00,2025-05-30 11:21:54
+ORD 74675,Pasig,Latte,Whole Milk,Large,Debit Card,Take Out,222.72,1,11.0,2025-05-30 19:35:00,2025-05-30 19:46:00
+ORD 52465,Taguig,Americano,None,Small,Credit Card,Delivery,349.18,1,2.9,2025-01-07 08:47:00,2025-01-07 08:49:54
+ORD 86796,Quezon City,Matcha,None,Medium,Debit Card,Take Out,200.43,1,4.6,2025-05-10 15:18:00,2025-05-10 15:22:36
+ORD 55317,Manila,Mocha,Whole Milk,Small,Maya,Take Out,168.3,1,13.0,2025-02-06 20:53:00,2025-02-06 21:06:00
+ORD 18152,Taguig,Matcha,Almond Milk,Large,Cash,Take Out,312.6,1,11.7,2025-03-08 09:42:00,2025-03-08 09:53:42
+ORD 99978,Manila,Mocha,Almond Milk,Medium,Debit Card,Dine In,339.04,1,14.8,2025-06-04 16:39:00,2025-06-04 16:53:48
+ORD 78888,Taguig,Latte,Almond Milk,Small,Debit Card,Dine In,348.3,1,6.4,2025-05-07 20:11:00,2025-05-07 20:17:24
+ORD 66386,Pasig,Americano,Almond Milk,Small,QRPh,Dine In,247.96,1,11.4,2025-01-19 15:14:00,2025-01-19 15:25:24
+ORD 67549,Manila,Mocha,Oat Milk,Small,Cash,Take Out,133.14,2,8.2,2025-06-21 07:40:00,2025-06-21 07:48:12
